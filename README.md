@@ -7,16 +7,16 @@
 | Mod | Phiên bản | Ngày phát hành | Bản game khi phát triển | Phân loại |
 | :--- | :---: | :---: | :---: | :---: |
 | [Đa Duyên Đạo Lữ](./%C4%90a%20duy%C3%AAn%20%C4%91%E1%BA%A1o%20l%E1%BB%AF/README.md) | **1.4.0** — V1 | 12/12/2026 | 0.3.1 | 🔞 NSFW / 18+ |
-| [Vạn Bảo Các](./V%E1%BA%A1n%20b%E1%BA%A3o%20c%C3%A1c/CHI_TIET_MOD.md) | **3.5.9** | 12/12/2026 (dự kiến) | 0.3.1* | Kinh thương / quản lý |
-| [Thiên Cơ Phù](./Thi%C3%AAn%20c%C6%A1/CHI_TIET_MOD.md) | **1.2.3** | 12/12/2026 (dự kiến) | Chưa xác nhận | Đổi luật đột phá |
-| [Linh Điền Quản Gia](./Linh%20%C4%91i%E1%BB%81n%20qu%E1%BA%A3n%20gia/CHI_TIET_MOD.md) | **1.2.4** | 12/12/2026 (dự kiến) | Chưa xác nhận | Quản lý động phủ |
+| [Vạn Bảo Các](./V%E1%BA%A1n%20b%E1%BA%A3o%20c%C3%A1c/CHI_TIET_MOD.md) | **3.5.9** | 12/12/2026 | 0.3.1* | Kinh thương / quản lý |
+| [Thiên Cơ Phù](./Thi%C3%AAn%20c%C6%A1/CHI_TIET_MOD.md) | **1.2.3** | 12/12/2026 | Chưa xác nhận | Đổi luật đột phá |
+| [Linh Điền Quản Gia](./Linh%20%C4%91i%E1%BB%81n%20qu%E1%BA%A3n%20gia/CHI_TIET_MOD.md) | **1.2.4** | 12/12/2026 | Chưa xác nhận | Quản lý động phủ |
 
 > [!IMPORTANT]
 > Phiên bản game được ghi ở trên là phiên bản đối chiếu khi phát triển mod, không phải cam kết tương thích với mọi phiên bản game sau này.
 
 Tất cả các bản trên khai báo **Mod API 1**. V1 của Đa Duyên Đạo Lữ là lần công bố công khai đầu tiên, không phải số phiên bản mã nguồn.
 
-\* Vạn Bảo Các có ghi chú đối chiếu game 0.3.1 cho tùy chọn tần suất biến cố. Thiên Cơ Phù và Linh Điền Quản Gia không ghi số phiên bản game trong ZIP; ngày công bố ba mod mới tạm lấy 12/12/2026 theo đợt phát hành này, cần tác giả xác nhận.
+\* Vạn Bảo Các có ghi chú đối chiếu game 0.3.1 cho tùy chọn tần suất biến cố. Thiên Cơ Phù và Linh Điền Quản Gia không ghi số phiên bản game trong ZIP;
 
 ## 📖 Giới thiệu repository
 
