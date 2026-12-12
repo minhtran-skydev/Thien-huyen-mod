@@ -1,4 +1,4 @@
-# 🌸 ĐA DUYÊN ĐẠO LỮ 1.4.0 — ĐẠI CẬP NHẬT V3
+# 🌸 ĐA DUYÊN ĐẠO LỮ 1.4.0 — ĐẠI CẬP NHẬT
 
 > ⚠️ **NSFW / 18+:** Mod có chứa nội dung và hình ảnh dành cho người trưởng thành (18+). Vui lòng cân nhắc trước khi trải nghiệm.
 
@@ -79,7 +79,7 @@ Một tuyến truyện kết hợp khám phá, tu luyện và sự phát triển
 
 | Nội dung | Số lượng |
 | --- | ---: |
-| Tổng sự kiện kịch bản V3 | **312** |
+| Tổng sự kiện kịch bản | **312** |
 | Tổng nút nội dung kịch bản | **6.007** |
 | Nút lựa chọn | 385 |
 | Tài nguyên hình ảnh | 352 |
@@ -95,7 +95,7 @@ Một tuyến truyện kết hợp khám phá, tu luyện và sự phát triển
 
 352 tài nguyên hình ảnh bao gồm CG, chân dung, biểu cảm, bối cảnh và vật phẩm. Ngoài ra còn có các phân cảnh đặc biệt thuộc hệ thống rạn nứt, cứu vãn nhân duyên, chia ly và những sự kiện ẩn đang chờ người chơi khám phá.
 
-*Các số liệu được thống kê từ dữ liệu kịch bản V3 và tài nguyên trong ZIP 1.4.0. Một số nhóm thống kê theo tiêu chí khác nhau nên không cộng dồn thành tổng số sự kiện.*
+*Các số liệu được thống kê từ dữ liệu kịch bản và tài nguyên trong ZIP 1.4.0. Một số nhóm thống kê theo tiêu chí khác nhau nên không cộng dồn thành tổng số sự kiện.*
 
 ---
 
@@ -232,7 +232,7 @@ Khi người chơi đột phá, các nàng cũng sẽ theo kịp cảnh giới c
 
 Hệ thống Duyên, Hoà Hợp, Rạn Nứt và Chia Ly của bốn nhân vật cốt truyện hoạt động độc lập với cơ chế chống ghen mặc định.
 
-Việc sử dụng tính năng chống ghen không đồng nghĩa với việc có thể bỏ qua những điều kiện tình cảm trong cốt truyện V3.
+Việc sử dụng tính năng chống ghen không đồng nghĩa với việc có thể bỏ qua những điều kiện tình cảm trong cốt truyện .
 
 ---
 
@@ -257,7 +257,7 @@ Việc sử dụng tính năng chống ghen không đồng nghĩa với việc c
 4. Chọn file ZIP vừa tải, không cần giải nén.
 5. Cài đặt và bắt đầu trải nghiệm.
 
-**Khuyến khích bắt đầu một kiếp mới để trải nghiệm trọn vẹn cốt truyện V3.** Nên sao lưu tiến độ trước khi cài hoặc cập nhật mod.
+**Khuyến khích bắt đầu một kiếp mới để trải nghiệm trọn vẹn cốt truyện.** Nên sao lưu tiến độ trước khi cài hoặc cập nhật mod.
 
 ### Lưu ý tương thích
 

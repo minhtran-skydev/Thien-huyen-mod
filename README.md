@@ -1,0 +1,89 @@
+# 🏮 Thiên Huyên Mod
+
+> Kho lưu trữ và phát hành các bản mod do **Thiên Huyên** phát triển cho game **Vạn Kiếp Tu Tiên**.
+
+## 📦 Phiên bản hiện tại
+
+| Mod | Phiên bản | Ngày phát hành | Bản game khi phát triển | Phân loại |
+| :--- | :---: | :---: | :---: | :---: |
+| [Đa Duyên Đạo Lữ](./%C4%90a%20duy%C3%AAn%20%C4%91%E1%BA%A1o%20l%E1%BB%AF/) | **1.4.0 — V3** | **12/12/2026** | 0.3.1 | 🔞 NSFW / 18+ |
+
+> [!IMPORTANT]
+> Phiên bản game được ghi ở trên là phiên bản đối chiếu khi phát triển mod, không phải cam kết tương thích với mọi phiên bản game sau này.
+
+## 📖 Giới thiệu repository
+
+**Thiên Huyên Mod** là nơi tập trung các bản phát hành, tài liệu giới thiệu, hướng dẫn cài đặt và thông tin cập nhật của những mod do Thiên Huyên phát triển.
+
+Các mod được thực hiện với mục đích mở rộng trải nghiệm chơi game, bổ sung cốt truyện, nhân vật, hệ thống gameplay và những nội dung mới cho thế giới Vạn Kiếp Tu Tiên.
+
+Đây là dự án mod cộng đồng độc lập, không phải sản phẩm chính thức của nhà phát triển game gốc.
+
+## 📚 Danh sách mod
+
+### 🌸 Đa Duyên Đạo Lữ
+
+Bản mở rộng hệ thống nhân duyên với bốn tuyến truyện độc lập, các sự kiện tình cảm, nhiệm vụ, minigame, chiến đấu và nội dung hậu duyên. Bổ sung hệ thống Duyên, Hoà Hợp, Rạn Nứt – Chia Ly, Duyên Sự Lục và Kho Hồi Ức.
+
+- [Giới thiệu mod](./%C4%90a%20duy%C3%AAn%20%C4%91%E1%BA%A1o%20l%E1%BB%AF/README.md)
+- [Thông tin chi tiết](./%C4%90a%20duy%C3%AAn%20%C4%91%E1%BA%A1o%20l%E1%BB%AF/CHI_TIET_MOD.md)
+- [Thư mục phát hành](./%C4%90a%20duy%C3%AAn%20%C4%91%E1%BA%A1o%20l%E1%BB%AF/)
+
+Các mod khác sẽ được bổ sung vào danh sách khi có bản phát hành.
+
+## 📥 Hướng dẫn cài đặt chung
+
+1. Truy cập thư mục của mod muốn cài đặt và tải tệp ZIP tương ứng.
+2. Sao lưu tiến độ game trước khi cài đặt hoặc cập nhật mod.
+3. Mở [Vạn Kiếp Tu Tiên](https://van-kiep-tu-tien.vuhaiquan2k1.workers.dev/).
+4. Vào **Cấu hình → Mods → Cài mod**.
+5. Chọn tệp ZIP đã tải xuống, không cần giải nén.
+6. Đọc hướng dẫn và các lưu ý riêng của từng mod trước khi bắt đầu chơi.
+
+## ⚠️ Cảnh báo và lưu ý quan trọng
+
+### 🔞 Nội dung dành cho người trưởng thành (NSFW / 18+)
+
+> [!WARNING]
+> Một số mod trong repository, bao gồm Đa Duyên Đạo Lữ, có chứa nội dung, lời thoại hoặc hình ảnh dành cho người trưởng thành. Không phù hợp với người dưới 18 tuổi. Vui lòng đọc nhãn phân loại của từng mod trước khi tải xuống và trải nghiệm.
+
+### Tương thích và dữ liệu lưu
+
+- Game gốc có thể tự động cập nhật, khiến mod hoạt động không đúng hoặc mất tương thích.
+- Mod có thể xung đột với các mod khác, gây lỗi giao diện, sự kiện, tiến độ hoặc dữ liệu lưu.
+- Luôn sao lưu bản lưu game (tệp `.vkt` nếu được hỗ trợ) trước khi cài đặt, cập nhật hoặc gỡ mod. Giữ lại bản sao chưa cài mod nếu có thể.
+- Không mặc định rằng bản lưu từ phiên bản mod cũ sẽ tương thích với phiên bản mới.
+- Chỉ cài mod từ nguồn mà bạn tin tưởng. Mod có thể chạy mã trong game; các bản chỉnh sửa hoặc phát hành lại từ bên thứ ba không được tác giả xác minh.
+- Nếu gặp lỗi nghiêm trọng, hãy ngừng sử dụng mod và khôi phục bản lưu đã sao lưu nếu cần.
+
+## 📜 Tuyên bố miễn trừ trách nhiệm
+
+Các mod được cung cấp **theo hiện trạng (AS IS)**, phục vụ mục đích giải trí và mở rộng trải nghiệm cá nhân. Tác giả không đưa ra bảo đảm rằng mod sẽ không có lỗi, luôn khả dụng hoặc tương thích với mọi phiên bản game, thiết bị, trình duyệt và các mod khác.
+
+Việc tải xuống, cài đặt, cập nhật, chỉnh sửa hoặc sử dụng mod là lựa chọn tự nguyện của người dùng. Người dùng có trách nhiệm đọc cảnh báo, kiểm tra khả năng tương thích và sao lưu dữ liệu trước khi sử dụng.
+
+Trong phạm vi pháp luật hiện hành cho phép, tác giả không chịu trách nhiệm đối với các thiệt hại phát sinh từ việc sử dụng hoặc không thể sử dụng mod, bao gồm mất dữ liệu lưu, gián đoạn quá trình chơi, lỗi hoặc xung đột phần mềm, cũng như hậu quả từ các bản mod bị chỉnh sửa hoặc phân phối bởi bên thứ ba.
+
+Tác giả không cam kết thời hạn cập nhật, sửa lỗi hoặc hỗ trợ liên tục. Nội dung và các bản phát hành có thể được thay đổi hoặc ngừng hỗ trợ.
+
+Tuyên bố này không nhằm loại trừ các trách nhiệm hoặc quyền mà pháp luật không cho phép loại trừ.
+
+## 🖋️ Quyền sở hữu và ghi nhận
+
+Vạn Kiếp Tu Tiên và các tài nguyên thuộc game gốc thuộc về các chủ sở hữu tương ứng. Repository này không đại diện cho, không được mặc định là được bảo trợ bởi và không thay mặt nhà phát triển game gốc.
+
+Việc công khai repository không đồng nghĩa với việc cấp quyền tự do sử dụng lại mọi nội dung hoặc tài nguyên trong đó. Khi sử dụng lại, chỉnh sửa hoặc phân phối, vui lòng tuân thủ giấy phép và quyền của các chủ sở hữu tương ứng; liên hệ tác giả nếu chưa rõ quyền sử dụng.
+
+## 🐞 Báo lỗi và góp ý
+
+Có thể gửi báo lỗi và góp ý qua mục **Issues** của repository nếu được bật. Khi báo lỗi, vui lòng cung cấp phiên bản game, phiên bản mod, tên sự kiện hoặc tính năng bị lỗi, các bước tái hiện, danh sách mod khác đang sử dụng và ảnh chụp màn hình (nếu có).
+
+Không đăng công khai dữ liệu cá nhân hoặc hình ảnh nhạy cảm. Chỉ chia sẻ bản lưu khi cần thiết và sau khi đã kiểm tra thông tin riêng tư trong đó.
+
+---
+
+*Vạn kiếp tu hành, nhất niệm thành duyên.*
+
+Cảm ơn các đạo hữu đã quan tâm và ủng hộ các dự án của Thiên Huyên. ❤️
+
+**— Thiên Huyên**
