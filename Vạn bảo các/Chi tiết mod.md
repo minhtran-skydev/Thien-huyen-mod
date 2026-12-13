@@ -1,22 +1,22 @@
-# 🏮 VẠN BẢO CÁC 3.5.9
+# 🏮 VẠN BẢO CÁC 3.5.10
 
 > Từ một tiệm nhỏ nơi thôn dã đến thương hội lưu danh vạn cổ.
 
 | Thông tin | Chi tiết |
 | --- | --- |
 | Game | Vạn Kiếp Tu Tiên |
-| Phiên bản mod | **3.5.9** |
-| Ngày phát hành tại repository | 12/12/2026 (dự kiến ghi nhận) |
+| Phiên bản mod | **3.5.10** |
+| Ngày phát hành tại repository | 13/12/2026 |
 | Phiên bản game đối chiếu | 0.3.1 |
 | Mod API | 1 |
 | Tác giả | Thiên Huyên |
-| Dung lượng ZIP | 7,587,713 byte |
+| Dung lượng ZIP | 7,587,597 byte |
 | Phân loại | Kinh thương / quản lý |
 
 > [!NOTE]
-> Mã nguồn có ghi chú sử dụng game 0.3.1 cho tùy chọn tần suất biến cố; chưa kiểm thử lại toàn bộ bản 3.5.9 trên game hiện hành. Ngày phát hành là ngày dự kiến công bố tại repository, không phải ngày tạo bản build; sửa lại nếu công bố vào ngày khác.
+> Mã nguồn có ghi chú sử dụng game 0.3.1 cho tùy chọn tần suất biến cố; chưa kiểm thử lại toàn bộ bản 3.5.10 trên game hiện hành.
 
-**[📥 Tải mod 3.5.9](./van_bao_cac.zip)** · **[← Về danh sách mod](../README.md)**
+**[📥 Tải mod 3.5.10](./van_bao_cac.zip)** · **[← Về danh sách mod](../README.md)**
 
 > [!TIP]
 > **Cài bằng link (nên dùng):** trong game vào **Cấu hình → Mods → Cài mod**, dán link dưới vào ô "Dán link tới .zip / .js" rồi bấm **Cài**. Mod cài bằng link có nút **"Kiểm bản mới"** (mở mod trong danh sách Mods): có bản mới thì hiện nút **"Lên bản …"**, bấm là cập nhật, giữ nguyên tùy chọn.
@@ -116,6 +116,11 @@ Mỗi thợ được chọn **thứ tự chế tác riêng**, không còn dùng 
 | Tuần tự | Chế #1 → #2 → #3 rồi quay vòng; bỏ qua món chưa làm được. |
 
 Có thể chọn nhiều phương, dùng nút lên/xuống đổi thứ tự. Số mẻ 0 nghĩa là liên tục, ưu tiên duy trì lượng tồn kho phù hợp thay vì sản xuất vô hạn một món.
+
+### Sửa lỗi ở bản 3.5.10
+
+- Mục **Chức vụ** làm mới ngay sau khi Giao hoặc Cho nghỉ (trước đây vẫn hiện nội dung cũ dù đã giao chức thành công).
+- Sửa hộp **gửi đấu giá hàng loạt** cho cả túi và kho tổng; danh sách tự làm mới khi gửi hoặc rút lô.
 
 ### Sáu chức vụ quản lý
 
