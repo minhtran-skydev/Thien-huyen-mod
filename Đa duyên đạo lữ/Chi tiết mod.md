@@ -19,6 +19,11 @@ Sau một thời gian phát triển và làm lại nội dung, Đa Duyên Đạo
 
 > Phiên bản game 0.3.1 được ghi nhận trong mã nguồn mod (bundle đối chiếu `index-B8S328-o.js`). Game có thể tự cập nhật; khả năng tương thích với các phiên bản khác cần được kiểm tra lại.
 
+> [!TIP]
+> **Cài bằng link (nên dùng):** trong game vào **Cấu hình → Mods → Cài mod**, dán link dưới vào ô "Dán link tới .zip / .js" rồi bấm **Cài**. Mod cài bằng link có nút **"Kiểm bản mới"** (mở mod trong danh sách Mods): có bản mới thì hiện nút **"Lên bản …"**, bấm là cập nhật, giữ nguyên tùy chọn.
+>
+> `https://raw.githubusercontent.com/minhtran-skydev/Thien-huyen-mod/master/%C4%90a%20duy%C3%AAn%20%C4%91%E1%BA%A1o%20l%E1%BB%AF/da_duyen_dao_lu.zip`
+
 ---
 
 ## 📖 I. BỐN MỐI NHÂN DUYÊN
@@ -251,7 +256,7 @@ Việc sử dụng tính năng chống ghen không đồng nghĩa với việc c
 
 **Trang game:** [Vạn Kiếp Tu Tiên](https://van-kiep-tu-tien.vuhaiquan2k1.workers.dev/)
 
-1. Tải xuống [file mod Đa Duyên Đạo Lữ 1.4.0](./da_duyen_dao_lu-1.4.0.zip).
+1. Tải xuống [file mod Đa Duyên Đạo Lữ 1.4.0](./da_duyen_dao_lu.zip).
 2. Mở Vạn Kiếp Tu Tiên.
 3. Vào **Cấu hình → Mods → Cài mod**.
 4. Chọn file ZIP vừa tải, không cần giải nén.

@@ -16,7 +16,12 @@
 > [!NOTE]
 > Mã nguồn có ghi chú sử dụng game 0.3.1 cho tùy chọn tần suất biến cố; chưa kiểm thử lại toàn bộ bản 3.5.9 trên game hiện hành. Ngày phát hành là ngày dự kiến công bố tại repository, không phải ngày tạo bản build; sửa lại nếu công bố vào ngày khác.
 
-**[📥 Tải mod 3.5.9](./van_bao_cac-3.5.9.zip)** · **[← Về danh sách mod](../README.md)**
+**[📥 Tải mod 3.5.9](./van_bao_cac.zip)** · **[← Về danh sách mod](../README.md)**
+
+> [!TIP]
+> **Cài bằng link (nên dùng):** trong game vào **Cấu hình → Mods → Cài mod**, dán link dưới vào ô "Dán link tới .zip / .js" rồi bấm **Cài**. Mod cài bằng link có nút **"Kiểm bản mới"** (mở mod trong danh sách Mods): có bản mới thì hiện nút **"Lên bản …"**, bấm là cập nhật, giữ nguyên tùy chọn.
+>
+> `https://raw.githubusercontent.com/minhtran-skydev/Thien-huyen-mod/master/V%E1%BA%A1n%20b%E1%BA%A3o%20c%C3%A1c/van_bao_cac.zip`
 
 ---
 
@@ -188,7 +193,7 @@ Khuyến nghị: bắt đầu bằng tiệm nhỏ, giữ vốn lưu động, ki�
 ## 📥 Cài đặt và báo lỗi
 
 1. Sao lưu bản lưu game trước khi cài hoặc cập nhật.
-2. Tải [file ZIP](./van_bao_cac-3.5.9.zip), giữ nguyên tệp, không giải nén.
+2. Tải [file ZIP](./van_bao_cac.zip), giữ nguyên tệp, không giải nén.
 3. Mở [Vạn Kiếp Tu Tiên](https://van-kiep-tu-tien.vuhaiquan2k1.workers.dev/) → Cấu hình → Mods → Cài mod → chọn file ZIP.
 4. Đọc các lưu ý riêng ở trên và kiểm tra tính năng trên một bản lưu dự phòng.
 

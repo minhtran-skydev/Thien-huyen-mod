@@ -1,22 +1,27 @@
-# 🌾 LINH ĐIỀN QUẢN GIA 1.2.4
+# 🌾 LINH ĐIỀN QUẢN GIA 1.2.5
 
 > Thuê linh nông chăm linh điền, tự thu hoạch và gieo trồng ngay cả khi bế quan.
 
 | Thông tin | Chi tiết |
 | --- | --- |
 | Game | Vạn Kiếp Tu Tiên |
-| Phiên bản mod | **1.2.4** |
-| Ngày phát hành tại repository | 12/12/2026 (dự kiến ghi nhận) |
-| Phiên bản game đối chiếu | Chưa xác nhận |
+| Phiên bản mod | **1.2.5** |
+| Ngày phát hành tại repository | 13/12/2026 |
+| Phiên bản game đối chiếu | 0.3.3 |
 | Mod API | 1 |
 | Tác giả | Thiên Huyên |
-| Dung lượng ZIP | 12,532 byte |
+| Dung lượng ZIP | 13,171 byte |
 | Phân loại | Quản lý động phủ |
 
 > [!NOTE]
-> Mã nguồn ghi nhận bundle game ngày 11/11/2026, nhưng không ghi số phiên bản game. Chưa xác nhận tương thích với bản game hiện hành. Ngày phát hành là ngày dự kiến công bố tại repository, không phải ngày tạo bản build; sửa lại nếu công bố vào ngày khác.
+> Bản 1.2.5 đối chiếu màn Trận nhãn với game 0.3.3 (13/12/2026). Game có thể tự cập nhật; khả năng tương thích với các bản game sau cần kiểm tra lại.
 
-**[📥 Tải mod 1.2.4](./linh_dien_quan_gia-1.2.4.zip)** · **[← Về danh sách mod](../README.md)**
+**[📥 Tải mod 1.2.5](./linh_dien_quan_gia.zip)** · **[← Về danh sách mod](../README.md)**
+
+> [!TIP]
+> **Cài bằng link (nên dùng):** trong game vào **Cấu hình → Mods → Cài mod**, dán link dưới vào ô "Dán link tới .zip / .js" rồi bấm **Cài**. Mod cài bằng link có nút **"Kiểm bản mới"** (mở mod trong danh sách Mods): có bản mới thì hiện nút **"Lên bản …"**, bấm là cập nhật, giữ nguyên tùy chọn.
+>
+> `https://raw.githubusercontent.com/minhtran-skydev/Thien-huyen-mod/master/Linh%20%C4%91i%E1%BB%81n%20qu%E1%BA%A3n%20gia/linh_dien_quan_gia.zip`
 
 ---
 
@@ -96,18 +101,24 @@ Chu trình gợi ý: linh nông trồng và thu hoạch → kho động phủ �
 
 ## IX. Lưu ý khi cài đặt và sử dụng
 
-Gói mod gồm mã `main.js` và cấu hình `mod.yaml`; không có tài nguyên ảnh riêng. Bản ZIP sử dụng dấu gạch chéo ngược trong tên đường dẫn nội bộ. Nếu game không nhận ZIP, hãy báo lỗi và kiểm tra cách trình cài mod xử lý đường dẫn; tài liệu này không tự sửa gói gốc.
+Gói mod gồm mã `main.js` và cấu hình `mod.yaml`; không có tài nguyên ảnh riêng.
 
 - Không có thiết lập tự nâng cảnh giới linh nông theo người chơi.
 - Thời gian trôi dài vẫn cần đủ quỹ, giống và kho trống.
 - Khi định gỡ mod, nên thu hoạch và quản lý kho trước, sao lưu tiến độ; không mặc định linh nông và hiệu ứng đang hoạt động sẽ được hoàn nguyên.
+
+## X. Cập nhật 1.2.5 (13/12/2026)
+
+- Sửa lỗi thuê linh nông xong không nạp được quỹ ở màn **Trận nhãn**: game đổi nút "Nạp" thành "Nạp quỹ" nên mod không thay được nút; nút của game bị khóa khi chưa đặt trận nào. Nay mod nhận cả nút mới, nạp được kể cả khi chưa có trận.
+- Màn **Trận nhãn** hiện số năm quỹ còn đủ **tính cả lương linh nông** ("Trận + lương linh nông (X/năm): quỹ đủ ~N năm"), thay cho dòng của game chỉ tính phí trận. Phần lương đã trả trước chưa trừ quỹ; linh nông đang ngừng việc không ăn lương.
+- Còn lại: cảnh báo của game khi bế quan ("Quỹ trận nhãn ở … cạn sau …", cho động phủ khác) vẫn chưa tính lương linh nông; hãy xem số năm ở màn Trận nhãn trước khi bế quan dài.
 
 ---
 
 ## 📥 Cài đặt và báo lỗi
 
 1. Sao lưu bản lưu game trước khi cài hoặc cập nhật.
-2. Tải [file ZIP](./linh_dien_quan_gia-1.2.4.zip), giữ nguyên tệp, không giải nén.
+2. Tải [file ZIP](./linh_dien_quan_gia.zip), giữ nguyên tệp, không giải nén.
 3. Mở [Vạn Kiếp Tu Tiên](https://van-kiep-tu-tien.vuhaiquan2k1.workers.dev/) → Cấu hình → Mods → Cài mod → chọn file ZIP.
 4. Đọc các lưu ý riêng ở trên và kiểm tra tính năng trên một bản lưu dự phòng.
 

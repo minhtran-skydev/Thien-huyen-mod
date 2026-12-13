@@ -6,17 +6,17 @@
 
 | Mod | Phiên bản | Ngày phát hành | Bản game khi phát triển | Phân loại |
 | :--- | :---: | :---: | :---: | :---: |
-| [Đa Duyên Đạo Lữ](./%C4%90a%20duy%C3%AAn%20%C4%91%E1%BA%A1o%20l%E1%BB%AF/README.md) | **1.4.0** — V1 | 12/12/2026 | 0.3.1 | 🔞 NSFW / 18+ |
-| [Vạn Bảo Các](./V%E1%BA%A1n%20b%E1%BA%A3o%20c%C3%A1c/CHI_TIET_MOD.md) | **3.5.9** | 12/12/2026 | 0.3.1* | Kinh thương / quản lý |
-| [Thiên Cơ Phù](./Thi%C3%AAn%20c%C6%A1/CHI_TIET_MOD.md) | **1.2.3** | 12/12/2026 | Chưa xác nhận | Đổi luật đột phá |
-| [Linh Điền Quản Gia](./Linh%20%C4%91i%E1%BB%81n%20qu%E1%BA%A3n%20gia/CHI_TIET_MOD.md) | **1.2.4** | 12/12/2026 | Chưa xác nhận | Quản lý động phủ |
+| [Đa Duyên Đạo Lữ](./%C4%90a%20duy%C3%AAn%20%C4%91%E1%BA%A1o%20l%E1%BB%AF/Chi%20ti%E1%BA%BFt%20mod.md) | **1.4.0** — V1 | 12/12/2026 | 0.3.1 | 🔞 NSFW / 18+ |
+| [Vạn Bảo Các](./V%E1%BA%A1n%20b%E1%BA%A3o%20c%C3%A1c/Chi%20ti%E1%BA%BFt%20mod.md) | **3.5.9** | 12/12/2026 | 0.3.1* | Kinh thương / quản lý |
+| [Thiên Cơ Phù](./Thi%C3%AAn%20c%C6%A1/Chi%20ti%E1%BA%BFt%20mod.md) | **1.2.3** | 12/12/2026 | Chưa xác nhận | Đổi luật đột phá |
+| [Linh Điền Quản Gia](./Linh%20%C4%91i%E1%BB%81n%20qu%E1%BA%A3n%20gia/Chi%20ti%E1%BA%BFt%20mod.md) | **1.2.5** | 13/12/2026 | 0.3.3 | Quản lý động phủ |
 
 > [!IMPORTANT]
 > Phiên bản game được ghi ở trên là phiên bản đối chiếu khi phát triển mod, không phải cam kết tương thích với mọi phiên bản game sau này.
 
 Tất cả các bản trên khai báo **Mod API 1**. V1 của Đa Duyên Đạo Lữ là lần công bố công khai đầu tiên, không phải số phiên bản mã nguồn.
 
-\* Vạn Bảo Các có ghi chú đối chiếu game 0.3.1 cho tùy chọn tần suất biến cố. Thiên Cơ Phù và Linh Điền Quản Gia không ghi số phiên bản game trong ZIP;
+\* Vạn Bảo Các có ghi chú đối chiếu game 0.3.1 cho tùy chọn tần suất biến cố. Thiên Cơ Phù không ghi số phiên bản game trong ZIP.
 
 ## 📖 Giới thiệu repository
 
@@ -32,30 +32,30 @@ Các mod được thực hiện với mục đích mở rộng trải nghiệm c
 
 Bản mở rộng hệ thống nhân duyên với bốn tuyến truyện độc lập, các sự kiện tình cảm, nhiệm vụ, minigame, chiến đấu và nội dung hậu duyên. Bổ sung hệ thống Duyên, Hoà Hợp, Rạn Nứt – Chia Ly, Duyên Sự Lục và Kho Hồi Ức.
 
-- [Giới thiệu mod](./%C4%90a%20duy%C3%AAn%20%C4%91%E1%BA%A1o%20l%E1%BB%AF/README.md)
-- [Thông tin chi tiết](./%C4%90a%20duy%C3%AAn%20%C4%91%E1%BA%A1o%20l%E1%BB%AF/CHI_TIET_MOD.md)
+- [Giới thiệu mod](./%C4%90a%20duy%C3%AAn%20%C4%91%E1%BA%A1o%20l%E1%BB%AF/Chi%20ti%E1%BA%BFt%20mod.md)
+- [Thông tin chi tiết](./%C4%90a%20duy%C3%AAn%20%C4%91%E1%BA%A1o%20l%E1%BB%AF/Chi%20ti%E1%BA%BFt%20mod.md)
 - [Thư mục phát hành](./%C4%90a%20duy%C3%AAn%20%C4%91%E1%BA%A1o%20l%E1%BB%AF/)
 
 ### 🏮 Vạn Bảo Các
 
 Xây dựng thương hội từ tiệm nhỏ đến nhiều chi nhánh; tự động mua bán, đấu giá, cầm đồ, xưởng chế tác, nhân sự, biến cố, người quen và di sản xuyên kiếp.
 
-- [Thông tin chi tiết](./V%E1%BA%A1n%20b%E1%BA%A3o%20c%C3%A1c/CHI_TIET_MOD.md)
-- [Tải ZIP 3.5.9](./V%E1%BA%A1n%20b%E1%BA%A3o%20c%C3%A1c/van_bao_cac-3.5.9.zip)
+- [Thông tin chi tiết](./V%E1%BA%A1n%20b%E1%BA%A3o%20c%C3%A1c/Chi%20ti%E1%BA%BFt%20mod.md)
+- [Tải ZIP 3.5.9](./V%E1%BA%A1n%20b%E1%BA%A3o%20c%C3%A1c/van_bao_cac.zip)
 
 ### ☯️ Thiên Cơ Phù
 
 Bốn loại phù và phù phương giúp khởi quẻ xem căn cơ nếu đột phá thành công, hoặc thôi diễn tìm thời điểm quẻ Thượng. Thôi diễn tiêu hao thọ nguyên và có rủi ro thiên khiển; mod đổi luật, Tỉ thí bị khóa.
 
-- [Thông tin chi tiết](./Thi%C3%AAn%20c%C6%A1/CHI_TIET_MOD.md)
-- [Tải ZIP 1.2.3](./Thi%C3%AAn%20c%C6%A1/thien_co-1.2.3.zip)
+- [Thông tin chi tiết](./Thi%C3%AAn%20c%C6%A1/Chi%20ti%E1%BA%BFt%20mod.md)
+- [Tải ZIP 1.2.3](./Thi%C3%AAn%20c%C6%A1/thien_co.zip)
 
 ### 🌾 Linh Điền Quản Gia
 
 Thuê linh nông tự chăm linh điền, thu hoạch và gieo lại, rút ngắn thời gian chín tối đa 80% khi kết hợp các hiệu ứng. Lương trả từ quỹ trận nhãn; hỗ trợ cung ứng linh dược cho xưởng Vạn Bảo Các.
 
-- [Thông tin chi tiết](./Linh%20%C4%91i%E1%BB%81n%20qu%E1%BA%A3n%20gia/CHI_TIET_MOD.md)
-- [Tải ZIP 1.2.4](./Linh%20%C4%91i%E1%BB%81n%20qu%E1%BA%A3n%20gia/linh_dien_quan_gia-1.2.4.zip)
+- [Thông tin chi tiết](./Linh%20%C4%91i%E1%BB%81n%20qu%E1%BA%A3n%20gia/Chi%20ti%E1%BA%BFt%20mod.md)
+- [Tải ZIP 1.2.5](./Linh%20%C4%91i%E1%BB%81n%20qu%E1%BA%A3n%20gia/linh_dien_quan_gia.zip)
 
 ### Kết hợp các mod
 
@@ -66,12 +66,28 @@ Vạn Bảo Các và Linh Điền Quản Gia có cơ chế tích hợp kho nguy�
 
 ## 📥 Hướng dẫn cài đặt chung
 
-1. Truy cập thư mục của mod muốn cài đặt và tải tệp ZIP tương ứng.
-2. Sao lưu tiến độ game trước khi cài đặt hoặc cập nhật mod.
-3. Mở [Vạn Kiếp Tu Tiên](https://van-kiep-tu-tien.vuhaiquan2k1.workers.dev/).
-4. Vào **Cấu hình → Mods → Cài mod**.
-5. Chọn tệp ZIP đã tải xuống, không cần giải nén.
-6. Đọc hướng dẫn và các lưu ý riêng của từng mod trước khi bắt đầu chơi.
+Sao lưu tiến độ game trước khi cài đặt hoặc cập nhật mod.
+
+### Cách 1: cài bằng link (nên dùng, cập nhật dễ)
+
+1. Mở [Vạn Kiếp Tu Tiên](https://van-kiep-tu-tien.vuhaiquan2k1.workers.dev/) → **Cấu hình → Mods → Cài mod**.
+2. Dán link của mod (bảng dưới) vào ô "Dán link tới .zip / .js", bấm **Cài**.
+3. Muốn cập nhật: mở mod trong danh sách Mods → **Kiểm bản mới**. Có bản mới thì bấm **Lên bản …**. Link không đổi giữa các bản.
+
+| Mod | Link cài |
+| :--- | :--- |
+| Linh điền quản gia | `https://raw.githubusercontent.com/minhtran-skydev/Thien-huyen-mod/master/Linh%20%C4%91i%E1%BB%81n%20qu%E1%BA%A3n%20gia/linh_dien_quan_gia.zip` |
+| Thiên cơ | `https://raw.githubusercontent.com/minhtran-skydev/Thien-huyen-mod/master/Thi%C3%AAn%20c%C6%A1/thien_co.zip` |
+| Vạn bảo các | `https://raw.githubusercontent.com/minhtran-skydev/Thien-huyen-mod/master/V%E1%BA%A1n%20b%E1%BA%A3o%20c%C3%A1c/van_bao_cac.zip` |
+| Đa duyên đạo lữ | `https://raw.githubusercontent.com/minhtran-skydev/Thien-huyen-mod/master/%C4%90a%20duy%C3%AAn%20%C4%91%E1%BA%A1o%20l%E1%BB%AF/da_duyen_dao_lu.zip` |
+
+### Cách 2: cài từ tệp ZIP
+
+1. Vào thư mục của mod, tải tệp ZIP (không cần giải nén).
+2. Trong game: **Cấu hình → Mods → Cài mod** → chọn tệp ZIP.
+3. Cập nhật: tải ZIP mới và cài lại (cùng mod thì game tự thay bản cũ).
+
+Đọc hướng dẫn và các lưu ý riêng của từng mod trước khi bắt đầu chơi.
 
 ## ⚠️ Cảnh báo và lưu ý quan trọng
 
