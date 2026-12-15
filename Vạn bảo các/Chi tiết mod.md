@@ -1,22 +1,22 @@
-# 🏮 VẠN BẢO CÁC 3.5.10
+# 🏮 VẠN BẢO CÁC 3.5.11
 
 > Từ một tiệm nhỏ nơi thôn dã đến thương hội lưu danh vạn cổ.
 
 | Thông tin | Chi tiết |
 | --- | --- |
 | Game | Vạn Kiếp Tu Tiên |
-| Phiên bản mod | **3.5.10** |
-| Ngày phát hành tại repository | 13/12/2026 |
+| Phiên bản mod | **3.5.11** |
+| Ngày phát hành tại repository | 15/12/2026 |
 | Phiên bản game đối chiếu | 0.3.1 |
 | Mod API | 1 |
 | Tác giả | Thiên Huyên |
-| Dung lượng ZIP | 7,587,597 byte |
+| Dung lượng ZIP | 7,589,253 byte |
 | Phân loại | Kinh thương / quản lý |
 
 > [!NOTE]
-> Mã nguồn có ghi chú sử dụng game 0.3.1 cho tùy chọn tần suất biến cố; chưa kiểm thử lại toàn bộ bản 3.5.10 trên game hiện hành.
+> Mã nguồn có ghi chú sử dụng game 0.3.1 cho tùy chọn tần suất biến cố; chưa kiểm thử lại toàn bộ bản 3.5.11 trên game hiện hành.
 
-**[📥 Tải mod 3.5.10](./van_bao_cac.zip)** · **[← Về danh sách mod](../README.md)**
+**[📥 Tải mod 3.5.11](./van_bao_cac.zip)** · **[← Về danh sách mod](../README.md)**
 
 > [!TIP]
 > **Cài bằng link (nên dùng):** trong game vào **Cấu hình → Mods → Cài mod**, dán link dưới vào ô "Dán link tới .zip / .js" rồi bấm **Cài**. Mod cài bằng link có nút **"Kiểm bản mới"** (mở mod trong danh sách Mods): có bản mới thì hiện nút **"Lên bản …"**, bấm là cập nhật, giữ nguyên tùy chọn.
@@ -43,7 +43,7 @@ Mod còn có những biến cố kinh thương, tuyến người quen và di s�
 | Nguyên Anh | 4 | Như trên |
 | Hóa Thần | 5 | Như trên |
 
-Tiệm đầu là tiệm chính; các tiệm sau là chi nhánh. Có thể truy cập bằng mục **Vạn Bảo Các** tại nơi chốn hoặc tab **Cửa hàng** trong màn Nhân vật. Bản đồ có đánh dấu tiệm và nút xem vị trí.
+Tiệm đầu là tiệm chính; các tiệm sau là chi nhánh. Có thể truy cập bằng mục **Vạn Bảo Các** tại nơi chốn hoặc tab **Cửa hàng** trong màn Nhân vật. Bản đồ có chiêu bài 寶 đánh dấu tiệm (giữ nguyên cỡ khi thu phóng, vẫn hiện khi game ẩn bớt địa điểm) và nút xem vị trí.
 
 | Nơi mở | Phí niêm yết mặc định (linh thạch) | Phí tiệm đầu khi bật hỗ trợ 90% |
 | --- | ---: | ---: |
@@ -119,7 +119,7 @@ Mỗi thợ được chọn **thứ tự chế tác riêng**, không còn dùng 
 
 Có thể chọn nhiều phương, dùng nút lên/xuống đổi thứ tự. Số mẻ 0 nghĩa là liên tục, ưu tiên duy trì lượng tồn kho phù hợp thay vì sản xuất vô hạn một món.
 
-### Sửa lỗi ở bản 3.5.10
+### Sửa lỗi ở bản 3.5.11
 
 - Mục **Chức vụ** làm mới ngay sau khi Giao hoặc Cho nghỉ (trước đây vẫn hiện nội dung cũ dù đã giao chức thành công).
 - Sửa hộp **gửi đấu giá hàng loạt** cho cả túi và kho tổng; danh sách tự làm mới khi gửi hoặc rút lô.
@@ -190,10 +190,17 @@ Gói mod có **93 tệp hình ảnh**, gồm tranh biến cố, tranh tiệm và
 | Giảm độ khó giao chiến tới Kết Đan | Bật |
 | Hỗ trợ phí lần đầu | Bật |
 | Thông báo | Bật; trên giữa; tự ẩn sau 7 giây |
+| Dấu tiệm trên bản đồ | Chiêu bài + vòng vàng (có thể chọn chỉ vòng hoặc tắt) |
 
 Có thể tùy chỉnh loại thông báo (kết toán, biến cố, tiệm/thế giới, nhân sự, buôn bán và thao tác), vị trí, thời gian hiển thị. Với game 0.3.1, ghi chú mã nguồn yêu cầu **Tải lại** ở màn Mods để áp dụng tùy chọn tần suất.
 
 Khuyến nghị: bắt đầu bằng tiệm nhỏ, giữ vốn lưu động, kiểm tra kho và sổ sách sau các kỳ bế quan dài, đừng bỏ qua việc có hạn ở Trước mắt. Bảo khố phù hợp để giữ món quý không muốn xưởng hoặc đơn hàng sử dụng.
+
+## XIII. Cập nhật 3.5.11 (15/12/2026)
+
+- **Chiêu bài trên bản đồ**: nơi có tiệm treo biển sơn son chữ **寶** trên cột gỗ, quanh icon thành là vòng vàng đôi đính ngọc. Kéo xa vẫn nổi rõ như động phủ, giữ nguyên cỡ khi thu phóng, vẫn hiện cả khi bật giới hạn "Địa điểm quanh mình".
+- Tiệm chính biển to, đỉnh cột treo đồng tiền vàng; chi nhánh biển nhỏ; tiệm tạm ngừng vì loạn biển xám viền đỏ. Chiêu bài nằm phía trên bên trái, không đè cờ động phủ của game.
+- Tùy chọn mới **Dấu tiệm trên bản đồ**: chiêu bài + vòng vàng / chỉ vòng vàng / tắt.
 
 ---
 

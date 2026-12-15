@@ -7,7 +7,7 @@
 | Mod | Phiên bản | Ngày phát hành | Bản game khi phát triển | Phân loại |
 | :--- | :---: | :---: | :---: | :---: |
 | [Đa Duyên Đạo Lữ](./%C4%90a%20duy%C3%AAn%20%C4%91%E1%BA%A1o%20l%E1%BB%AF/Chi%20ti%E1%BA%BFt%20mod.md) | **1.4.0** — V1 | 12/12/2026 | 0.3.1 | 🔞 NSFW / 18+ |
-| [Vạn Bảo Các](./V%E1%BA%A1n%20b%E1%BA%A3o%20c%C3%A1c/Chi%20ti%E1%BA%BFt%20mod.md) | **3.5.10** | 13/12/2026 | 0.3.1* | Kinh thương / quản lý |
+| [Vạn Bảo Các](./V%E1%BA%A1n%20b%E1%BA%A3o%20c%C3%A1c/Chi%20ti%E1%BA%BFt%20mod.md) | **3.5.11** | 15/12/2026 | 0.3.1* | Kinh thương / quản lý |
 | [Thiên Cơ Phù](./Thi%C3%AAn%20c%C6%A1/Chi%20ti%E1%BA%BFt%20mod.md) | **1.2.3** | 12/12/2026 | Chưa xác nhận | Đổi luật đột phá |
 | [Linh Điền Quản Gia](./Linh%20%C4%91i%E1%BB%81n%20qu%E1%BA%A3n%20gia/Chi%20ti%E1%BA%BFt%20mod.md) | **1.3.0** | 15/12/2026 | 0.3.3 | Quản lý động phủ |
 
@@ -38,10 +38,10 @@ Bản mở rộng hệ thống nhân duyên với bốn tuyến truyện độc 
 
 ### 🏮 Vạn Bảo Các
 
-Xây dựng thương hội từ tiệm nhỏ đến nhiều chi nhánh; tự động mua bán, đấu giá, cầm đồ, xưởng chế tác, nhân sự, biến cố, người quen và di sản xuyên kiếp.
+Xây dựng thương hội từ tiệm nhỏ đến nhiều chi nhánh; tự động mua bán, đấu giá, cầm đồ, xưởng chế tác, nhân sự, biến cố, người quen và di sản xuyên kiếp. Chiêu bài 寶 đánh dấu tiệm trên bản đồ.
 
 - [Thông tin chi tiết](./V%E1%BA%A1n%20b%E1%BA%A3o%20c%C3%A1c/Chi%20ti%E1%BA%BFt%20mod.md)
-- [Tải ZIP 3.5.10](./V%E1%BA%A1n%20b%E1%BA%A3o%20c%C3%A1c/van_bao_cac.zip)
+- [Tải ZIP 3.5.11](./V%E1%BA%A1n%20b%E1%BA%A3o%20c%C3%A1c/van_bao_cac.zip)
 
 ### ☯️ Thiên Cơ Phù
 
