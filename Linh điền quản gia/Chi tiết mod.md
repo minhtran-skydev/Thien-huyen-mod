@@ -10,7 +10,7 @@
 | Phiên bản game đối chiếu | 0.3.3 |
 | Mod API | 1 |
 | Tác giả | Thiên Huyên |
-| Dung lượng ZIP | 25,440 byte |
+| Dung lượng ZIP | 26,454 byte |
 | Phân loại | Quản lý động phủ |
 
 > [!NOTE]
@@ -80,7 +80,7 @@ Danh sách trồng mặc định dựa trên cây đang có ở linh điền lú
 
 ## VI. Danh sách trồng và cách trồng
 
-Thẻ **Trồng gì** chia hai nhóm: **Đang trồng** (thứ tự = ưu tiên, đổi bằng nút ↑ ↓ / Lên đầu) và **Không trồng** (tick để thêm). Sửa xong bấm **Lưu** ở thanh dưới đáy; chưa bấm Lưu thì linh nông vẫn làm theo cài đặt cũ. Danh sách sửa được **từ xa**, không cần đứng tại động phủ đó.
+Thẻ **Trồng gì** chia hai nhóm: **Đang trồng** (thứ tự = ưu tiên; giữ tay kéo ⠿ rồi kéo lên / xuống để đổi chỗ, hoặc dùng nút ↑ ↓ / Lên đầu) và **Không trồng** (tick để thêm). Sửa xong bấm **Lưu** ở thanh dưới đáy; chưa bấm Lưu thì linh nông vẫn làm theo cài đặt cũ. Danh sách sửa được **từ xa**, không cần đứng tại động phủ đó.
 
 Khung **Cách trồng** (bấm để mở / gập):
 
@@ -144,7 +144,7 @@ Gói mod gồm mã `main.js` và cấu hình `mod.yaml`; không có tài nguyên
 
 ## XII. Cập nhật 1.3.0 (15/12/2026)
 
-- **Giao diện mới**: hàng chọn động phủ có chấm tình trạng, ba thẻ Tổng quan / Trồng gì / Động phủ chính, khung cách trồng gập được, hộp thuê dạng thẻ ứng viên; dùng được trên điện thoại.
+- **Giao diện mới**: hàng chọn động phủ có chấm tình trạng, ba thẻ Tổng quan / Trồng gì / Động phủ chính, khung cách trồng gập được, hộp thuê dạng thẻ ứng viên, kéo thả ⠿ để đổi thứ tự cây trồng; dùng được trên điện thoại.
 - **Tích lũy trước**, mục tiêu riêng từng loại, **đủ thì ngừng**, **luôn giữ lại N cây**, **áp cài đặt cho mọi động phủ**, sửa danh sách từ xa, đổi thứ tự ưu tiên, báo trước khi quỹ sắp cạn, ghi lý do luống trống.
 - **Động phủ chính** thay cho cách "gom cây dư" cũ: cây thu hoạch về thẳng động phủ chính, thiếu giống thì lấy từ đó. Sửa lỗi một động phủ báo "thiếu giống" (một loại không bao giờ được trồng lại) dù nơi gom còn nhiều.
 - Giữ các sửa của 1.2.5 (nút Nạp quỹ ở màn Trận nhãn, số năm quỹ tính cả lương).
