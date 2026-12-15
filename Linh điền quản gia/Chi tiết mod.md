@@ -10,7 +10,7 @@
 | Phiên bản game đối chiếu | 0.3.3 |
 | Mod API | 1 |
 | Tác giả | Thiên Huyên |
-| Dung lượng ZIP | 26,454 byte |
+| Dung lượng ZIP | 27,366 byte |
 | Phân loại | Quản lý động phủ |
 
 > [!NOTE]
@@ -144,7 +144,7 @@ Gói mod gồm mã `main.js` và cấu hình `mod.yaml`; không có tài nguyên
 
 ## XII. Cập nhật 1.3.0 (15/12/2026)
 
-- **Giao diện mới**: hàng chọn động phủ có chấm tình trạng, ba thẻ Tổng quan / Trồng gì / Động phủ chính, khung cách trồng gập được, hộp thuê dạng thẻ ứng viên, kéo thả ⠿ để đổi thứ tự cây trồng; dùng được trên điện thoại.
+- **Giao diện mới**: hàng chọn động phủ có chấm tình trạng, ba thẻ Tổng quan / Trồng gì / Động phủ chính, khung cách trồng gập được, hộp thuê dạng thẻ ứng viên, kéo thả ⠿ để đổi thứ tự cây trồng; tối ưu cho điện thoại dọc và ngang (chọn động phủ vuốt ngang, nút to dễ bấm, thanh Lưu dính đáy).
 - **Tích lũy trước**, mục tiêu riêng từng loại, **đủ thì ngừng**, **luôn giữ lại N cây**, **áp cài đặt cho mọi động phủ**, sửa danh sách từ xa, đổi thứ tự ưu tiên, báo trước khi quỹ sắp cạn, ghi lý do luống trống.
 - **Động phủ chính** thay cho cách "gom cây dư" cũ: cây thu hoạch về thẳng động phủ chính, thiếu giống thì lấy từ đó. Sửa lỗi một động phủ báo "thiếu giống" (một loại không bao giờ được trồng lại) dù nơi gom còn nhiều.
 - Giữ các sửa của 1.2.5 (nút Nạp quỹ ở màn Trận nhãn, số năm quỹ tính cả lương).
