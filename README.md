@@ -71,15 +71,32 @@ Sao lưu tiến độ game trước khi cài đặt hoặc cập nhật mod.
 ### Cách 1: cài bằng link (nên dùng, cập nhật dễ)
 
 1. Mở [Vạn Kiếp Tu Tiên](https://van-kiep-tu-tien.vuhaiquan2k1.workers.dev/) → **Cấu hình → Mods → Cài mod**.
-2. Dán link của mod (bảng dưới) vào ô "Dán link tới .zip / .js", bấm **Cài**.
+2. Bấm nút copy ở góc phải khung link của mod (bên dưới), dán vào ô "Dán link tới .zip / .js", bấm **Cài**.
 3. Muốn cập nhật: mở mod trong danh sách Mods → **Kiểm bản mới**. Có bản mới thì bấm **Lên bản …**. Link không đổi giữa các bản.
 
-| Mod | Link cài |
-| :--- | :--- |
-| Linh điền quản gia | `https://raw.githubusercontent.com/minhtran-skydev/Thien-huyen-mod/master/Linh%20%C4%91i%E1%BB%81n%20qu%E1%BA%A3n%20gia/linh_dien_quan_gia.zip` |
-| Thiên cơ | `https://raw.githubusercontent.com/minhtran-skydev/Thien-huyen-mod/master/Thi%C3%AAn%20c%C6%A1/thien_co.zip` |
-| Vạn bảo các | `https://raw.githubusercontent.com/minhtran-skydev/Thien-huyen-mod/master/V%E1%BA%A1n%20b%E1%BA%A3o%20c%C3%A1c/van_bao_cac.zip` |
-| Đa duyên đạo lữ | `https://raw.githubusercontent.com/minhtran-skydev/Thien-huyen-mod/master/%C4%90a%20duy%C3%AAn%20%C4%91%E1%BA%A1o%20l%E1%BB%AF/da_duyen_dao_lu.zip` |
+**Linh điền quản gia**
+
+```text
+https://raw.githubusercontent.com/minhtran-skydev/Thien-huyen-mod/master/Linh%20%C4%91i%E1%BB%81n%20qu%E1%BA%A3n%20gia/linh_dien_quan_gia.zip
+```
+
+**Thiên cơ**
+
+```text
+https://raw.githubusercontent.com/minhtran-skydev/Thien-huyen-mod/master/Thi%C3%AAn%20c%C6%A1/thien_co.zip
+```
+
+**Vạn bảo các**
+
+```text
+https://raw.githubusercontent.com/minhtran-skydev/Thien-huyen-mod/master/V%E1%BA%A1n%20b%E1%BA%A3o%20c%C3%A1c/van_bao_cac.zip
+```
+
+**Đa duyên đạo lữ**
+
+```text
+https://raw.githubusercontent.com/minhtran-skydev/Thien-huyen-mod/master/%C4%90a%20duy%C3%AAn%20%C4%91%E1%BA%A1o%20l%E1%BB%AF/da_duyen_dao_lu.zip
+```
 
 ### Cách 2: cài từ tệp ZIP
 
