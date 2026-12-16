@@ -1,22 +1,22 @@
-# 🌾 LINH ĐIỀN QUẢN GIA 1.3.1
+# 🌾 LINH ĐIỀN QUẢN GIA 1.3.2
 
 > Thuê linh nông chăm linh điền, tự thu hoạch và gieo trồng ngay cả khi bế quan.
 
 | Thông tin | Chi tiết |
 | --- | --- |
 | Game | Vạn Kiếp Tu Tiên |
-| Phiên bản mod | **1.3.1** |
+| Phiên bản mod | **1.3.2** |
 | Ngày phát hành tại repository | 16/12/2026 |
 | Phiên bản game đối chiếu | 0.3.3 |
 | Mod API | 1 |
 | Tác giả | Thiên Huyên |
-| Dung lượng ZIP | 27,481 byte |
+| Dung lượng ZIP | 27,672 byte |
 | Phân loại | Quản lý động phủ |
 
 > [!NOTE]
-> Bản 1.3.1 đối chiếu màn Trận nhãn với game 0.3.3. Game có thể tự cập nhật; khả năng tương thích với các bản game sau cần kiểm tra lại.
+> Bản 1.3.2 đối chiếu màn Trận nhãn với game 0.3.3. Game có thể tự cập nhật; khả năng tương thích với các bản game sau cần kiểm tra lại.
 
-**[📥 Tải mod 1.3.1](./linh_dien_quan_gia.zip)** · **[← Về danh sách mod](../README.md)**
+**[📥 Tải mod 1.3.2](./linh_dien_quan_gia.zip)** · **[← Về danh sách mod](../README.md)**
 
 > [!TIP]
 > **Cài bằng link (nên dùng):** trong game vào **Cấu hình → Mods → Cài mod**, dán link dưới vào ô "Dán link tới .zip / .js" rồi bấm **Cài**. Mod cài bằng link có nút **"Kiểm bản mới"** (mở mod trong danh sách Mods): có bản mới thì hiện nút **"Lên bản …"**, bấm là cập nhật, giữ nguyên tùy chọn.
@@ -142,7 +142,12 @@ Gói mod gồm mã `main.js` và cấu hình `mod.yaml`; không có tài nguyên
 - Thời gian trôi dài vẫn cần đủ quỹ, giống và kho trống.
 - Khi định gỡ mod, nên thu hoạch và quản lý kho trước, sao lưu tiến độ; không mặc định linh nông và hiệu ứng đang hoạt động sẽ được hoàn nguyên.
 
-## XII. Cập nhật 1.3.1 (16/12/2026)
+## XII. Cập nhật 1.3.2 (16/12/2026)
+
+- Sửa tiếp lỗi hộp **Thuê linh nông** tràn khung: cập nhật mod mà chưa tải lại trang thì giao diện vẫn dùng kiểu cũ; nay tự áp kiểu mới.
+- Nút "Tìm người khác" chuyển lên đầu hộp Thuê, không cần cuộn xuống cuối.
+
+### 1.3.1 (16/12/2026)
 
 - Sửa lỗi hộp **Thuê linh nông** tràn ra ngoài khung, che mất nút "Tìm người khác" và nút Đóng khi có nhiều ứng viên; hộp giờ cuộn được.
 
