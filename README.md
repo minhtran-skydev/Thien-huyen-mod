@@ -75,7 +75,7 @@ Sao lưu tiến độ game trước khi cài đặt hoặc cập nhật mod.
 3. Muốn cập nhật: mở mod trong danh sách Mods → **Kiểm bản mới**. Có bản mới thì bấm **Lên bản …**. Link không đổi giữa các bản.
 
 > [!NOTE]
-> **Từ 16/12/2026 mod tải từ máy chủ mới (Cloudflare R2), nhanh hơn và không giới hạn dung lượng.** Ai đã cài bằng link cũ (`raw.githubusercontent.com/…`) thì cài lại một lần bằng link mới bên dưới, tiến độ trong save giữ nguyên. Link cũ sẽ ngừng cập nhật sau một thời gian.
+> **Từ 16/12/2026 mod tải từ máy chủ mới (Cloudflare R2), nhanh hơn và không giới hạn dung lượng.** Ai đã cài bằng link cũ (`raw.githubusercontent.com/…`) vẫn dùng tiếp được, link cũ vẫn được cập nhật song song, không cần cài lại.
 
 **Linh điền quản gia**
 
