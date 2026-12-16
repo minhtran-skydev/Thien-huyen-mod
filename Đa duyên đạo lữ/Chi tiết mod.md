@@ -1,4 +1,4 @@
-# 🌸 ĐA DUYÊN ĐẠO LỮ 1.4.1
+# 🌸 ĐA DUYÊN ĐẠO LỮ 1.4.2
 
 > ⚠️ **NSFW / 18+:** Mod có chứa nội dung và hình ảnh dành cho người trưởng thành (18+). Vui lòng cân nhắc trước khi trải nghiệm.
 
@@ -10,7 +10,7 @@ Sau một thời gian phát triển và làm lại nội dung, Đa Duyên Đạo
 | --- | --- |
 | Game | Vạn Kiếp Tu Tiên |
 | Tên mod | Đa Duyên Đạo Lữ |
-| Phiên bản mod | **1.4.1** |
+| Phiên bản mod | **1.4.2** |
 | Phiên bản game đối chiếu khi phát triển | **0.3.1** |
 | Mod API | 1 |
 | Tác giả | Thiên Huyên |
@@ -255,11 +255,16 @@ Việc sử dụng tính năng chống ghen không đồng nghĩa với việc c
 
 ---
 
-## 🆕 Cập nhật 1.4.1 (16/12/2026)
+## 🆕 Cập nhật 1.4.2 (16/12/2026)
+
+- Sửa lỗi có chuyện đang chờ (Duyên Sự Lục chỉ đường) mà tới nơi không gặp nàng, nàng cũng không tự tìm tới: xảy ra khi nàng đang bị mod khác giữ (vd được Vạn Bảo Các thuê). Nay vẫn gặp nàng như bình thường, không ảnh hưởng việc của mod kia.
+- Tùy chọn mới **Vẫn gặp nàng khi mod khác đang giữ** (mặc định bật). Tắt = luật cũ.
+- Cài bằng link: mở mod trong danh sách Mods → **Kiểm bản mới** → **Lên bản 1.4.2**. Save cũ dùng tiếp được.
+
+## Cập nhật 1.4.1 (16/12/2026)
 
 - Sửa lỗi một cảnh thường nhật (vd "Bánh Bao chạy trước") lặp lại quá nhiều: các cảnh thường nhật lặp lại của cùng một nàng nay cách nhau ít nhất 1 năm (trước đây mỗi cảnh tự tính giờ riêng nên Hoan Hoan gần như năm nào cũng tìm tới).
 - Tùy chọn mới **Tần suất Duyên Thường Nhật (×)** trong màn Mods: 1 = bình thường, 0,5 = gặp thưa gấp đôi, 0 = tắt hẳn. Không ảnh hưởng truyện chính, đạo đồ, Hoà hợp, Hậu Duyên.
-- Cài bằng link: mở mod trong danh sách Mods → **Kiểm bản mới** → **Lên bản 1.4.1**. Save cũ dùng tiếp được.
 
 ---
 
