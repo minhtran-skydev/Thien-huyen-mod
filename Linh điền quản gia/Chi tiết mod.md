@@ -22,7 +22,7 @@
 > **Cài bằng link (nên dùng):** trong game vào **Cấu hình → Mods → Cài mod**, dán link dưới vào ô "Dán link tới .zip / .js" rồi bấm **Cài**. Mod cài bằng link có nút **"Kiểm bản mới"** (mở mod trong danh sách Mods): có bản mới thì hiện nút **"Lên bản …"**, bấm là cập nhật, giữ nguyên tùy chọn.
 >
 > ```text
-> https://raw.githubusercontent.com/minhtran-skydev/Thien-huyen-mod/master/Linh%20%C4%91i%E1%BB%81n%20qu%E1%BA%A3n%20gia/linh_dien_quan_gia.zip
+> https://pub-77a053fe84d64584924b3f5407564bb9.r2.dev/linh_dien_quan_gia.zip
 > ```
 
 ---

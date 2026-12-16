@@ -22,7 +22,7 @@
 > **Cài bằng link (nên dùng):** trong game vào **Cấu hình → Mods → Cài mod**, dán link dưới vào ô "Dán link tới .zip / .js" rồi bấm **Cài**. Mod cài bằng link có nút **"Kiểm bản mới"** (mở mod trong danh sách Mods): có bản mới thì hiện nút **"Lên bản …"**, bấm là cập nhật, giữ nguyên tùy chọn.
 >
 > ```text
-> https://raw.githubusercontent.com/minhtran-skydev/Thien-huyen-mod/master/V%E1%BA%A1n%20b%E1%BA%A3o%20c%C3%A1c/van_bao_cac.zip
+> https://pub-77a053fe84d64584924b3f5407564bb9.r2.dev/van_bao_cac.zip
 > ```
 
 ---

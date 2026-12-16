@@ -23,7 +23,7 @@ Sau một thời gian phát triển và làm lại nội dung, Đa Duyên Đạo
 > **Cài bằng link (nên dùng):** trong game vào **Cấu hình → Mods → Cài mod**, dán link dưới vào ô "Dán link tới .zip / .js" rồi bấm **Cài**. Mod cài bằng link có nút **"Kiểm bản mới"** (mở mod trong danh sách Mods): có bản mới thì hiện nút **"Lên bản …"**, bấm là cập nhật, giữ nguyên tùy chọn.
 >
 > ```text
-> https://raw.githubusercontent.com/minhtran-skydev/Thien-huyen-mod/master/%C4%90a%20duy%C3%AAn%20%C4%91%E1%BA%A1o%20l%E1%BB%AF/da_duyen_dao_lu.zip
+> https://pub-77a053fe84d64584924b3f5407564bb9.r2.dev/da_duyen_dao_lu.zip
 > ```
 
 ---
