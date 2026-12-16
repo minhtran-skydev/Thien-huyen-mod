@@ -9,7 +9,7 @@
 | [Đa Duyên Đạo Lữ](./%C4%90a%20duy%C3%AAn%20%C4%91%E1%BA%A1o%20l%E1%BB%AF/Chi%20ti%E1%BA%BFt%20mod.md) | **1.4.2** — V1 | 16/12/2026 | 0.3.1 | 🔞 NSFW / 18+ |
 | [Vạn Bảo Các](./V%E1%BA%A1n%20b%E1%BA%A3o%20c%C3%A1c/Chi%20ti%E1%BA%BFt%20mod.md) | **3.5.11** | 15/12/2026 | 0.3.1* | Kinh thương / quản lý |
 | [Thiên Cơ Phù](./Thi%C3%AAn%20c%C6%A1/Chi%20ti%E1%BA%BFt%20mod.md) | **1.2.3** | 12/12/2026 | Chưa xác nhận | Đổi luật đột phá |
-| [Linh Điền Quản Gia](./Linh%20%C4%91i%E1%BB%81n%20qu%E1%BA%A3n%20gia/Chi%20ti%E1%BA%BFt%20mod.md) | **1.3.0** | 15/12/2026 | 0.3.3 | Quản lý động phủ |
+| [Linh Điền Quản Gia](./Linh%20%C4%91i%E1%BB%81n%20qu%E1%BA%A3n%20gia/Chi%20ti%E1%BA%BFt%20mod.md) | **1.3.1** | 16/12/2026 | 0.3.3 | Quản lý động phủ |
 
 > [!IMPORTANT]
 > Phiên bản game được ghi ở trên là phiên bản đối chiếu khi phát triển mod, không phải cam kết tương thích với mọi phiên bản game sau này.
@@ -55,7 +55,7 @@ Bốn loại phù và phù phương giúp khởi quẻ xem căn cơ nếu đột
 Thuê linh nông tự chăm linh điền, thu hoạch và gieo lại luân phiên, rút ngắn thời gian chín tối đa 80% khi kết hợp các hiệu ứng. Tích lũy theo mục tiêu, giữ lại giống, gom thu hoạch về một động phủ chính (thiếu giống thì lấy từ đó). Lương trả từ quỹ trận nhãn; hỗ trợ cung ứng linh dược cho xưởng Vạn Bảo Các.
 
 - [Thông tin chi tiết](./Linh%20%C4%91i%E1%BB%81n%20qu%E1%BA%A3n%20gia/Chi%20ti%E1%BA%BFt%20mod.md)
-- [Tải ZIP 1.3.0](./Linh%20%C4%91i%E1%BB%81n%20qu%E1%BA%A3n%20gia/linh_dien_quan_gia.zip)
+- [Tải ZIP 1.3.1](./Linh%20%C4%91i%E1%BB%81n%20qu%E1%BA%A3n%20gia/linh_dien_quan_gia.zip)
 
 ### Kết hợp các mod
 
