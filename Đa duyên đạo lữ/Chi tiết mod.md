@@ -1,4 +1,4 @@
-# 🌸 ĐA DUYÊN ĐẠO LỮ 1.4.0 — ĐẠI CẬP NHẬT
+# 🌸 ĐA DUYÊN ĐẠO LỮ 1.4.1
 
 > ⚠️ **NSFW / 18+:** Mod có chứa nội dung và hình ảnh dành cho người trưởng thành (18+). Vui lòng cân nhắc trước khi trải nghiệm.
 
@@ -10,7 +10,7 @@ Sau một thời gian phát triển và làm lại nội dung, Đa Duyên Đạo
 | --- | --- |
 | Game | Vạn Kiếp Tu Tiên |
 | Tên mod | Đa Duyên Đạo Lữ |
-| Phiên bản mod | **1.4.0** |
+| Phiên bản mod | **1.4.1** |
 | Phiên bản game đối chiếu khi phát triển | **0.3.1** |
 | Mod API | 1 |
 | Tác giả | Thiên Huyên |
@@ -250,7 +250,16 @@ Việc sử dụng tính năng chống ghen không đồng nghĩa với việc c
 - Không bắt buộc phải hoàn thành sự kiện chính tuyến trong một khoảng thời gian cố định, ngoại trừ những tình huống đặc biệt có giới hạn riêng.
 - Có thể điều chỉnh thời gian chờ giữa các hồi truyện chính.
 - Có thể tắt sự kiện Duyên Thường Nhật khi Duyên đạt tối đa.
+- Có thể chỉnh tần suất Duyên Thường Nhật (×0 – ×3, 0 = tắt hẳn).
 - Khi đã hoàn thành Chuyện chính của cả bốn nàng ở kiếp trước, người chơi có thể lựa chọn bỏ qua chính tuyến ở kiếp sau và tiếp tục trải nghiệm Hậu Duyên.
+
+---
+
+## 🆕 Cập nhật 1.4.1 (16/12/2026)
+
+- Sửa lỗi một cảnh thường nhật (vd "Bánh Bao chạy trước") lặp lại quá nhiều: các cảnh thường nhật lặp lại của cùng một nàng nay cách nhau ít nhất 1 năm (trước đây mỗi cảnh tự tính giờ riêng nên Hoan Hoan gần như năm nào cũng tìm tới).
+- Tùy chọn mới **Tần suất Duyên Thường Nhật (×)** trong màn Mods: 1 = bình thường, 0,5 = gặp thưa gấp đôi, 0 = tắt hẳn. Không ảnh hưởng truyện chính, đạo đồ, Hoà hợp, Hậu Duyên.
+- Cài bằng link: mở mod trong danh sách Mods → **Kiểm bản mới** → **Lên bản 1.4.1**. Save cũ dùng tiếp được.
 
 ---
 
