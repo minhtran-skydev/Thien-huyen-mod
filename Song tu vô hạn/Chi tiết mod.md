@@ -10,7 +10,7 @@
 | Phiên bản game đối chiếu | 0.3.4 |
 | Mod API | 1 |
 | Tác giả | Thiên Huyên |
-| Dung lượng ZIP | 2,130 byte |
+| Dung lượng ZIP | 2,291 byte |
 | Phân loại | Đổi luật song tu |
 
 **[📥 Tải mod 1.0.0](./song_tu_vo_han.zip)** · **[← Về danh sách mod](../README.md)**
@@ -38,7 +38,7 @@ Mod đổi luật: khi bật, **Tỉ thí bị khóa**.
 
 | Tùy chọn | Giá trị | Mặc định |
 | --- | --- | --- |
-| Thời gian mỗi lần song tu (năm) | 0 – 5, bước 0,05 | 1 (như game) |
+| Thời gian mỗi lần song tu (năm) | 0 – 5, bước 0,1 | 1 (như game) |
 
 0,1 năm ≈ 36 ngày; **0** = song tu không tốn thời gian. Đổi xong có tác dụng ngay, không cần tải lại trang.
 
