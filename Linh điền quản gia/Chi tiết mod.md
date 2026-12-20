@@ -1,22 +1,24 @@
-# 🌾 LINH ĐIỀN QUẢN GIA 1.3.2
+# 🌾 ĐỘNG PHỦ QUẢN GIA 1.4.0
 
-> Thuê linh nông chăm linh điền, tự thu hoạch và gieo trồng ngay cả khi bế quan.
+> Tên cũ: **Linh Điền Quản Gia** (đổi tên từ 1.4.0, vẫn là cùng một mod, cập nhật đè được, giữ nguyên người đang thuê).
+>
+> Thuê quản gia trông động phủ: chăm linh điền, thu cá ở ao, nhặt trứng ở chuồng, ủ rượu sao trà, làm việc vặt sơn trang, ngay cả khi bế quan.
 
 | Thông tin | Chi tiết |
 | --- | --- |
 | Game | Vạn Kiếp Tu Tiên |
-| Phiên bản mod | **1.3.2** |
-| Ngày phát hành tại repository | 16/12/2026 |
-| Phiên bản game đối chiếu | 0.3.3 |
+| Phiên bản mod | **1.4.0** |
+| Ngày phát hành tại repository | 21/12/2026 |
+| Phiên bản game đối chiếu | 0.3.4 (có Sơn trang) |
 | Mod API | 1 |
 | Tác giả | Thiên Huyên |
-| Dung lượng ZIP | 27,672 byte |
+| Dung lượng ZIP | 35,666 byte |
 | Phân loại | Quản lý động phủ |
 
 > [!NOTE]
-> Bản 1.3.2 đối chiếu màn Trận nhãn với game 0.3.3. Game có thể tự cập nhật; khả năng tương thích với các bản game sau cần kiểm tra lại.
+> Bản 1.4.0 đối chiếu Sơn trang (ao linh ngư, chuồng linh cầm, ủ chế) và màn Trận nhãn với game 0.3.4. Game có thể tự cập nhật; khả năng tương thích với các bản game sau cần kiểm tra lại.
 
-**[📥 Tải mod 1.3.2](./linh_dien_quan_gia.zip)** · **[← Về danh sách mod](../README.md)**
+**[📥 Tải mod 1.4.0](./linh_dien_quan_gia.zip)** · **[← Về danh sách mod](../README.md)**
 
 > [!TIP]
 > **Cài bằng link (nên dùng):** trong game vào **Cấu hình → Mods → Cài mod**, dán link dưới vào ô "Dán link tới .zip / .js" rồi bấm **Cài**. Mod cài bằng link có nút **"Kiểm bản mới"** (mở mod trong danh sách Mods): có bản mới thì hiện nút **"Lên bản …"**, bấm là cập nhật, giữ nguyên tùy chọn.
@@ -29,23 +31,30 @@
 
 ## I. Giới thiệu
 
-Linh Điền Quản Gia tự động hóa việc chăm sóc linh điền trong động phủ. Mỗi động phủ thuê được một linh nông, có thể thu linh dược chín vào kho, tự trồng lại theo danh sách, rút ngắn thời gian sinh trưởng và làm việc trong lúc người chơi đi xa hoặc bế quan.
+Động Phủ Quản Gia tự động hóa việc trông coi động phủ. Mỗi động phủ thuê được một **quản gia** có ba tài:
 
-Linh nông cần lương và giống có sẵn; đây không phải hệ thống tự tạo linh dược miễn phí.
+- **Linh nông**: thu linh dược chín vào kho, tự trồng lại theo danh sách, rút ngắn thời gian sinh trưởng (như Linh Điền Quản Gia cũ).
+- **Dưỡng ngư**: tự thu cá ở ao linh ngư, rút ngắn số năm ra thêm một con.
+- **Tạp vụ**: tỉ lệ làm được mỗi việc vặt của sơn trang mỗi mùa.
+
+Quản gia còn nhặt trứng / lông ở chuồng linh cầm và ủ rượu, sao trà. Mọi việc làm cả trong lúc người chơi đi xa hoặc bế quan.
+
+Quản gia cần lương, giống và con giống có sẵn; đây không phải hệ thống tự tạo đồ miễn phí.
 
 ## II. Mở màn quản lý
 
-Có ba chỗ mở màn **Linh Điền Quản Gia**:
+Có ba chỗ mở màn **Động Phủ Quản Gia**:
 
-- Màn **Động phủ** → lựa chọn **Linh nông**.
-- Màn **Trận nhãn** → nút **Quản lý** ở dòng linh nông.
-- Nút nổi **Mod** → ô **Linh nông** (hiện số linh nông, có dấu "!" khi có người ngừng việc hoặc kho đầy).
+- Màn **Động phủ** → lựa chọn **Quản gia**.
+- Màn **Trận nhãn** → nút **Quản lý** ở dòng quản gia.
+- Nút nổi **Mod** → ô **Quản gia** (hiện số linh nông, có dấu "!" khi có người ngừng việc hoặc kho đầy).
 
 Màn quản lý gồm:
 
 - **Hàng chọn động phủ** ở trên cùng (khi có từ 2 động phủ): mỗi ô ghi tên động phủ, dấu ⌂ là nơi đang đứng, chấm màu cho biết tình trạng linh nông (xanh: đang làm, vàng: quỹ sắp cạn, đỏ: ngừng việc hoặc kho đầy).
 - Thẻ **Tổng quan**: linh nông (tên, cảnh giới, lương, nút Gia hạn / Cho nghỉ hoặc Thuê), quỹ trận nhãn (số quỹ, chi mỗi năm, thanh số năm còn đủ, nút Nạp quỹ) và linh điền (từng luống, thời gian còn lại, luống trống kèm lý do).
 - Thẻ **Trồng gì**: danh sách trồng và cách trồng.
+- Thẻ **Sơn trang**: ao linh ngư, chuồng linh cầm, việc vặt, cài ủ chế cho từng vò / chảo.
 - Thẻ **Động phủ chính**: chọn động phủ nhận cây thu hoạch (khi có từ 2 động phủ).
 
 Giao diện dùng được trên điện thoại (dọc và ngang).
@@ -102,13 +111,31 @@ Dục linh trận phụ thuộc tương quan phẩm trận với phẩm cây, ch
 
 Linh nông sẽ chăm lại các luống cũ chưa chín một lần sau thời gian làm việc tương ứng: Luyện Khí 1 năm, Trúc Cơ 2 năm, Kết Đan 3 năm, Nguyên Anh 4 năm, Hóa Thần 5 năm. Mức giảm áp dụng lên thời gian còn lại, không phải tính lại toàn bộ thời gian đã trôi qua.
 
+## VII-b. Sơn trang (từ 1.4.0)
+
+Ao, chuồng, chỗ ủ phải khai trước trong màn **Sơn trang** của game (động phủ → Sơn trang); con giống cũng tự thả ở đó. Quản gia lo phần còn lại, sản vật cất vào **kho động phủ** (hoặc động phủ chính nếu đã chọn).
+
+| Tài | Luyện Khí | Trúc Cơ | Kết Đan | Nguyên Anh | Hóa Thần |
+| --- | --- | --- | --- | --- | --- |
+| Dưỡng ngư (rút ngắn) | 0–20% | 5–30% | 10–35% | 15–40% | 20–50% |
+| Tạp vụ (tỉ lệ làm được) | 30–60% | 40–70% | 50–80% | 60–90% | 70–100% |
+| Nuôi cá tới phẩm | Huyền | Địa | Thiên | Tiên | Tiên |
+
+- **Ao linh ngư**: cá thường ra thêm một con mỗi năm, cá hiếm lâu hơn theo phẩm (tới hàng trăm năm). Quản gia thu đều đặn và rút ngắn chu kỳ theo % dưỡng ngư. Cá vượt phẩm quản gia nuôi được thì để yên, người chơi tự thu.
+- **Chuồng linh cầm**: một lứa mỗi năm (trứng gà, lông vịt, lông hạc), quản gia nhặt về kho, không rút ngắn.
+- Game chỉ giữ tối đa 3 ổ, đầy thì phần ra thêm mất. Quản gia đếm đủ số lứa nên **bế quan lâu cũng không mất**. Người chơi vẫn tự thu ở Sơn trang được, không bị cộng trùng.
+- **Ủ chế**: mỗi vò / chảo chọn một công thức và **số mẻ** (0 = ủ mãi, cứ đủ nguyên liệu là ủ). Mẻ xong thì cất vào kho rồi ủ lại ngay. Nguyên liệu lấy ở kho động phủ, **chỉ lấy phần vượt mức tích lũy / giữ giống** của linh nông. Mẻ người chơi tự ủ cũng được quản gia cất và ủ lại; chọn "Không ủ" thì chỉ cất.
+- **Việc vặt** (tưới, đuổi sâu, rắc cốc, vớt lá, bắt sâm oa): mỗi mùa quản gia làm từng việc với tỉ lệ tạp vụ, trượt thì việc đó mất.
+- **Trụ sở đã bật "Giao đệ tử / người nhà chăm"** của game: quản gia để game lo linh điền (gieo, thu, tưới, đuổi sâu), chỉ lo ao, chuồng, ủ chế và việc vặt còn lại.
+- Người đã thuê từ bản cũ được roll bù dưỡng ngư và tạp vụ một lần khi lên 1.4.0.
+
 ## VIII. Nhiều động phủ và động phủ chính
 
 Mỗi động phủ có thể có một linh nông riêng. Việc thuê, đổi ứng viên, gia hạn, cho nghỉ và nạp quỹ phải đứng tại đúng động phủ; danh sách trồng thì sửa từ xa được.
 
 Khi có từ 2 động phủ, có thể chọn một **động phủ chính** ở thẻ cùng tên:
 
-- Linh nông ở các động phủ khác đưa **toàn bộ** cây thu hoạch thẳng về kho động phủ chính.
+- Quản gia ở các động phủ khác đưa **toàn bộ** cây thu hoạch và sản vật sơn trang thẳng về kho động phủ chính.
 - Khi gieo lại, giống lấy ở kho tại chỗ trước; tại chỗ hết thì lấy ở kho động phủ chính. Nhờ vậy không còn cảnh một động phủ "hết giống" trong khi kho chính còn nhiều.
 - Kho động phủ chính hết chỗ cho loại mới thì cây để lại tại chỗ (có báo một lần).
 - Không chọn động phủ chính thì cây ở lại động phủ trồng ra.
@@ -142,7 +169,15 @@ Gói mod gồm mã `main.js` và cấu hình `mod.yaml`; không có tài nguyên
 - Thời gian trôi dài vẫn cần đủ quỹ, giống và kho trống.
 - Khi định gỡ mod, nên thu hoạch và quản lý kho trước, sao lưu tiến độ; không mặc định linh nông và hiệu ứng đang hoạt động sẽ được hoàn nguyên.
 
-## XII. Cập nhật 1.3.2 (16/12/2026)
+## XII. Cập nhật 1.4.0 (21/12/2026)
+
+- **Đổi tên thành Động Phủ Quản Gia.** Vẫn là mod cũ (cùng id), cập nhật đè được, người đang thuê giữ nguyên.
+- Quản gia có thêm hai tài **dưỡng ngư** và **tạp vụ**; lo **ao linh ngư, chuồng linh cầm, ủ chế, việc vặt** của Sơn trang mới trong game. Thẻ mới **Sơn trang** trong màn quản lý.
+- Trụ sở giao đệ tử / người nhà chăm thì quản gia để game lo linh điền.
+- Luống quản gia gieo hiện đúng giai đoạn lớn trong Sơn trang của game.
+- Sửa lỗi hiếm: thu hoạch rơi đúng lúc sang năm thì có thể bỏ sót lương năm đó.
+
+### 1.3.2 (16/12/2026)
 
 - Sửa tiếp lỗi hộp **Thuê linh nông** tràn khung: cập nhật mod mà chưa tải lại trang thì giao diện vẫn dùng kiểu cũ; nay tự áp kiểu mới.
 - Nút "Tìm người khác" chuyển lên đầu hộp Thuê, không cần cuộn xuống cuối.
