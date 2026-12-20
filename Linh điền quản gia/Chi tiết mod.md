@@ -1,4 +1,4 @@
-# 🌾 ĐỘNG PHỦ QUẢN GIA 1.4.0
+# 🌾 ĐỘNG PHỦ QUẢN GIA 1.4.1
 
 > Tên cũ: **Linh Điền Quản Gia** (đổi tên từ 1.4.0, vẫn là cùng một mod, cập nhật đè được, giữ nguyên người đang thuê).
 >
@@ -7,18 +7,18 @@
 | Thông tin | Chi tiết |
 | --- | --- |
 | Game | Vạn Kiếp Tu Tiên |
-| Phiên bản mod | **1.4.0** |
+| Phiên bản mod | **1.4.1** |
 | Ngày phát hành tại repository | 21/12/2026 |
 | Phiên bản game đối chiếu | 0.3.4 (có Sơn trang) |
 | Mod API | 1 |
 | Tác giả | Thiên Huyên |
-| Dung lượng ZIP | 35,666 byte |
+| Dung lượng ZIP | 37,121 byte |
 | Phân loại | Quản lý động phủ |
 
 > [!NOTE]
-> Bản 1.4.0 đối chiếu Sơn trang (ao linh ngư, chuồng linh cầm, ủ chế) và màn Trận nhãn với game 0.3.4. Game có thể tự cập nhật; khả năng tương thích với các bản game sau cần kiểm tra lại.
+> Bản 1.4.1 đối chiếu Sơn trang (ao linh ngư, chuồng linh cầm, ủ chế) và màn Trận nhãn với game 0.3.4. Game có thể tự cập nhật; khả năng tương thích với các bản game sau cần kiểm tra lại.
 
-**[📥 Tải mod 1.4.0](./linh_dien_quan_gia.zip)** · **[← Về danh sách mod](../README.md)**
+**[📥 Tải mod 1.4.1](./linh_dien_quan_gia.zip)** · **[← Về danh sách mod](../README.md)**
 
 > [!TIP]
 > **Cài bằng link (nên dùng):** trong game vào **Cấu hình → Mods → Cài mod**, dán link dưới vào ô "Dán link tới .zip / .js" rồi bấm **Cài**. Mod cài bằng link có nút **"Kiểm bản mới"** (mở mod trong danh sách Mods): có bản mới thì hiện nút **"Lên bản …"**, bấm là cập nhật, giữ nguyên tùy chọn.
@@ -113,7 +113,7 @@ Linh nông sẽ chăm lại các luống cũ chưa chín một lần sau thời 
 
 ## VII-b. Sơn trang (từ 1.4.0)
 
-Ao, chuồng, chỗ ủ phải khai trước trong màn **Sơn trang** của game (động phủ → Sơn trang); con giống cũng tự thả ở đó. Quản gia lo phần còn lại, sản vật cất vào **kho động phủ** (hoặc động phủ chính nếu đã chọn).
+Ao, chuồng, chỗ ủ phải khai trước trong màn **Sơn trang** của game (động phủ → Sơn trang). Con giống thả ở Sơn trang của game, hoặc (từ 1.4.1) chọn ngay ở thẻ **Sơn trang** của mod: cá / linh cầm lấy trong **kho động phủ** (thiếu thì kho động phủ chính), thả từ xa được; nút **Rút về kho** đưa con về kho. Quản gia lo phần còn lại, sản vật cất vào **kho động phủ** (hoặc động phủ chính nếu đã chọn).
 
 | Tài | Luyện Khí | Trúc Cơ | Kết Đan | Nguyên Anh | Hóa Thần |
 | --- | --- | --- | --- | --- | --- |
@@ -169,7 +169,11 @@ Gói mod gồm mã `main.js` và cấu hình `mod.yaml`; không có tài nguyên
 - Thời gian trôi dài vẫn cần đủ quỹ, giống và kho trống.
 - Khi định gỡ mod, nên thu hoạch và quản lý kho trước, sao lưu tiến độ; không mặc định linh nông và hiệu ứng đang hoạt động sẽ được hoàn nguyên.
 
-## XII. Cập nhật 1.4.0 (21/12/2026)
+## XII. Cập nhật 1.4.1 (21/12/2026)
+
+- Thẻ **Sơn trang**: ô trống ở ao / chuồng có hộp chọn cá, linh cầm đang có trong kho động phủ (cả động phủ chính) và nút **Thả**; con đang nuôi có nút **Rút về kho**. Không lấy đồ trong túi.
+
+### 1.4.0 (21/12/2026)
 
 - **Đổi tên thành Động Phủ Quản Gia.** Vẫn là mod cũ (cùng id), cập nhật đè được, người đang thuê giữ nguyên.
 - Quản gia có thêm hai tài **dưỡng ngư** và **tạp vụ**; lo **ao linh ngư, chuồng linh cầm, ủ chế, việc vặt** của Sơn trang mới trong game. Thẻ mới **Sơn trang** trong màn quản lý.
