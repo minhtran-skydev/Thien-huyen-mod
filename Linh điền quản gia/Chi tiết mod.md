@@ -1,4 +1,4 @@
-# 🌾 ĐỘNG PHỦ QUẢN GIA 1.4.1
+# 🌾 ĐỘNG PHỦ QUẢN GIA 1.4.2
 
 > Tên cũ: **Linh Điền Quản Gia** (đổi tên từ 1.4.0, vẫn là cùng một mod, cập nhật đè được, giữ nguyên người đang thuê).
 >
@@ -7,18 +7,18 @@
 | Thông tin | Chi tiết |
 | --- | --- |
 | Game | Vạn Kiếp Tu Tiên |
-| Phiên bản mod | **1.4.1** |
-| Ngày phát hành tại repository | 21/12/2026 |
+| Phiên bản mod | **1.4.2** |
+| Ngày phát hành tại repository | 22/12/2026 |
 | Phiên bản game đối chiếu | 0.3.4 (có Sơn trang) |
 | Mod API | 1 |
 | Tác giả | Thiên Huyên |
-| Dung lượng ZIP | 37,121 byte |
+| Dung lượng ZIP | 37,966 byte |
 | Phân loại | Quản lý động phủ |
 
 > [!NOTE]
-> Bản 1.4.1 đối chiếu Sơn trang (ao linh ngư, chuồng linh cầm, ủ chế) và màn Trận nhãn với game 0.3.4. Game có thể tự cập nhật; khả năng tương thích với các bản game sau cần kiểm tra lại.
+> Bản 1.4.2 đối chiếu Sơn trang (ao linh ngư, chuồng linh cầm, ủ chế) và màn Trận nhãn với game 0.3.4. Game có thể tự cập nhật; khả năng tương thích với các bản game sau cần kiểm tra lại.
 
-**[📥 Tải mod 1.4.1](./linh_dien_quan_gia.zip)** · **[← Về danh sách mod](../README.md)**
+**[📥 Tải mod 1.4.2](./linh_dien_quan_gia.zip)** · **[← Về danh sách mod](../README.md)**
 
 > [!TIP]
 > **Cài bằng link (nên dùng):** trong game vào **Cấu hình → Mods → Cài mod**, dán link dưới vào ô "Dán link tới .zip / .js" rồi bấm **Cài**. Mod cài bằng link có nút **"Kiểm bản mới"** (mở mod trong danh sách Mods): có bản mới thì hiện nút **"Lên bản …"**, bấm là cập nhật, giữ nguyên tùy chọn.
@@ -125,7 +125,7 @@ Ao, chuồng, chỗ ủ phải khai trước trong màn **Sơn trang** của gam
 - **Chuồng linh cầm**: một lứa mỗi năm (trứng gà, lông vịt, lông hạc), quản gia nhặt về kho, không rút ngắn.
 - Game chỉ giữ tối đa 3 ổ, đầy thì phần ra thêm mất. Quản gia đếm đủ số lứa nên **bế quan lâu cũng không mất**. Người chơi vẫn tự thu ở Sơn trang được, không bị cộng trùng.
 - **Ủ chế**: mỗi vò / chảo chọn một công thức và **số mẻ** (0 = ủ mãi, cứ đủ nguyên liệu là ủ). Mẻ xong thì cất vào kho rồi ủ lại ngay. Nguyên liệu lấy ở kho động phủ, **chỉ lấy phần vượt mức tích lũy / giữ giống** của linh nông. Mẻ người chơi tự ủ cũng được quản gia cất và ủ lại; chọn "Không ủ" thì chỉ cất.
-- **Việc vặt** (tưới, đuổi sâu, rắc cốc, vớt lá, bắt sâm oa): mỗi mùa quản gia làm từng việc với tỉ lệ tạp vụ, trượt thì việc đó mất.
+- **Việc vặt** (tưới, đuổi sâu, rắc cốc, vớt lá, bắt sâm oa): mỗi mùa quản gia làm từng việc với tỉ lệ tạp vụ, trượt thì việc đó mất. Từ 1.4.2 có hộp **Không nhận đồ** (chung mọi động phủ): tích món nào (Sơn Sâm, cá / trứng / lông thêm từ vớt lá, rắc cốc) thì quản gia vẫn làm việc nhưng bỏ đồ, không cất vào kho; ao / chuồng ra lứa đều vẫn thu.
 - **Trụ sở đã bật "Giao đệ tử / người nhà chăm"** của game: quản gia để game lo linh điền (gieo, thu, tưới, đuổi sâu), chỉ lo ao, chuồng, ủ chế và việc vặt còn lại.
 - Người đã thuê từ bản cũ được roll bù dưỡng ngư và tạp vụ một lần khi lên 1.4.0.
 
@@ -169,7 +169,11 @@ Gói mod gồm mã `main.js` và cấu hình `mod.yaml`; không có tài nguyên
 - Thời gian trôi dài vẫn cần đủ quỹ, giống và kho trống.
 - Khi định gỡ mod, nên thu hoạch và quản lý kho trước, sao lưu tiến độ; không mặc định linh nông và hiệu ứng đang hoạt động sẽ được hoàn nguyên.
 
-## XII. Cập nhật 1.4.1 (21/12/2026)
+## XII. Cập nhật 1.4.2 (22/12/2026)
+
+- Thẻ **Sơn trang → Việc vặt** có hộp **Không nhận đồ** (chung mọi động phủ): chọn món không muốn nhận từ việc vặt (Sơn Sâm từ bắt sâm oa, cá / trứng / lông thêm từ vớt lá, rắc cốc). Quản gia vẫn làm việc nhưng bỏ đồ, kho không còn đầy "rễ cây". Ao / chuồng ra lứa đều vẫn thu như thường.
+
+### 1.4.1 (21/12/2026)
 
 - Thẻ **Sơn trang**: ô trống ở ao / chuồng có hộp chọn cá, linh cầm đang có trong kho động phủ (cả động phủ chính) và nút **Thả**; con đang nuôi có nút **Rút về kho**. Không lấy đồ trong túi.
 
