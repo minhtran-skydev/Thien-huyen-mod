@@ -1,4 +1,4 @@
-# 🌸 ĐA DUYÊN ĐẠO LỮ 1.4.2
+# 🌸 ĐA DUYÊN ĐẠO LỮ 1.4.5
 
 > ⚠️ **NSFW / 18+:** Mod có chứa nội dung và hình ảnh dành cho người trưởng thành (18+). Vui lòng cân nhắc trước khi trải nghiệm.
 
@@ -10,14 +10,14 @@ Sau một thời gian phát triển và làm lại nội dung, Đa Duyên Đạo
 | --- | --- |
 | Game | Vạn Kiếp Tu Tiên |
 | Tên mod | Đa Duyên Đạo Lữ |
-| Phiên bản mod | **1.4.2** |
-| Phiên bản game đối chiếu khi phát triển | **0.3.1** |
+| Phiên bản mod | **1.4.5** |
+| Phiên bản game đối chiếu khi phát triển | **0.3.4b** |
 | Mod API | 1 |
 | Tác giả | Thiên Huyên |
 | Dung lượng | Khoảng 63,5 MB |
 | Nhãn nội dung | NSFW / 18+ |
 
-> Phiên bản game 0.3.1 được ghi nhận trong mã nguồn mod (bundle đối chiếu `index-B8S328-o.js`). Game có thể tự cập nhật; khả năng tương thích với các phiên bản khác cần được kiểm tra lại.
+> Phiên bản game 0.3.4b được ghi nhận trong mã nguồn mod (bundle đối chiếu `index-zXM2MbiO.js`). Game có thể tự cập nhật; khả năng tương thích với các phiên bản khác cần được kiểm tra lại.
 
 > [!TIP]
 > **Cài bằng link (nên dùng):** trong game vào **Cấu hình → Mods → Cài mod**, dán link dưới vào ô "Dán link tới .zip / .js" rồi bấm **Cài**. Mod cài bằng link có nút **"Kiểm bản mới"** (mở mod trong danh sách Mods): có bản mới thì hiện nút **"Lên bản …"**, bấm là cập nhật, giữ nguyên tùy chọn.
@@ -255,7 +255,14 @@ Việc sử dụng tính năng chống ghen không đồng nghĩa với việc c
 
 ---
 
-## 🆕 Cập nhật 1.4.2 (16/12/2026)
+## 🆕 Cập nhật 1.4.5 (23/12/2026)
+
+- **Các nàng không còn chết oan.** Thanh Hoà, Kỷ Hoan Hoan, Mặc Diễm, Phượng Tuyết Ly (cả khi đã rời tuyến) không còn bỏ mạng vì gặp nạn, xung kích cảnh giới thất bại, bị kẻ khác hạ thủ hay các biến cố khác của thế giới. Thay vào đó nàng **trọng thương 15 năm**, nhật ký ghi "… nhưng may mắn giữ được mạng, đang trọng thương."
+- Nàng vẫn có thể ra đi khi **hết thọ nguyên**, hoặc khi **chính ngươi ra tay** (kể cả nhánh Diệt sát của Mặc Diễm).
+- Nàng đã mất từ trước trong save cũ không sống lại.
+- Cài bằng link: mở mod trong danh sách Mods → **Kiểm bản mới** → **Lên bản 1.4.5**. Save cũ dùng tiếp được.
+
+## Cập nhật 1.4.2 (16/12/2026)
 
 - Sửa lỗi có chuyện đang chờ (Duyên Sự Lục chỉ đường) mà tới nơi không gặp nàng, nàng cũng không tự tìm tới: xảy ra khi nàng đang bị mod khác giữ (vd được Vạn Bảo Các thuê). Nay vẫn gặp nàng như bình thường, không ảnh hưởng việc của mod kia.
 - Tùy chọn mới **Vẫn gặp nàng khi mod khác đang giữ** (mặc định bật). Tắt = luật cũ.
