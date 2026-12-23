@@ -1,4 +1,4 @@
-# 🌸 ĐA DUYÊN ĐẠO LỮ 1.4.5
+# 🌸 ĐA DUYÊN ĐẠO LỮ 1.4.6
 
 > ⚠️ **NSFW / 18+:** Mod có chứa nội dung và hình ảnh dành cho người trưởng thành (18+). Vui lòng cân nhắc trước khi trải nghiệm.
 
@@ -10,7 +10,7 @@ Sau một thời gian phát triển và làm lại nội dung, Đa Duyên Đạo
 | --- | --- |
 | Game | Vạn Kiếp Tu Tiên |
 | Tên mod | Đa Duyên Đạo Lữ |
-| Phiên bản mod | **1.4.5** |
+| Phiên bản mod | **1.4.6** |
 | Phiên bản game đối chiếu khi phát triển | **0.3.4b** |
 | Mod API | 1 |
 | Tác giả | Thiên Huyên |
@@ -255,7 +255,12 @@ Việc sử dụng tính năng chống ghen không đồng nghĩa với việc c
 
 ---
 
-## 🆕 Cập nhật 1.4.5 (23/12/2026)
+## 🆕 Cập nhật 1.4.6 (23/12/2026)
+
+- Mod mở rộng (đang thử) giờ mở được cảnh dài trong hộp hội thoại của Đa Duyên: chữ nhiều đoạn, bấm chữ để đi tiếp, tranh của mod đó chiếm trọn khung. Cốt truyện và các nàng của Đa Duyên không đổi.
+- Cài bằng link: mở mod trong danh sách Mods → **Kiểm bản mới** → **Lên bản 1.4.6**. Save cũ dùng tiếp được.
+
+## Cập nhật 1.4.5 (23/12/2026)
 
 - **Các nàng không còn chết oan.** Thanh Hoà, Kỷ Hoan Hoan, Mặc Diễm, Phượng Tuyết Ly (cả khi đã rời tuyến) không còn bỏ mạng vì gặp nạn, xung kích cảnh giới thất bại, bị kẻ khác hạ thủ hay các biến cố khác của thế giới. Thay vào đó nàng **trọng thương 15 năm**, nhật ký ghi "… nhưng may mắn giữ được mạng, đang trọng thương."
 - Nàng vẫn có thể ra đi khi **hết thọ nguyên**, hoặc khi **chính ngươi ra tay** (kể cả nhánh Diệt sát của Mặc Diễm).
