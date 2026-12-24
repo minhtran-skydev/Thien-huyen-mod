@@ -11,6 +11,7 @@
 | [Thiên Cơ Phù](./Thi%C3%AAn%20c%C6%A1/Chi%20ti%E1%BA%BFt%20mod.md) | **1.2.3** | 12/12/2026 | Chưa xác nhận | Đổi luật đột phá |
 | [Động Phủ Quản Gia](./Linh%20%C4%91i%E1%BB%81n%20qu%E1%BA%A3n%20gia/Chi%20ti%E1%BA%BFt%20mod.md) (tên cũ Linh Điền Quản Gia) | **1.4.2** | 22/12/2026 | 0.3.4 | Quản lý động phủ |
 | [Song Tu Vô Hạn](./Song%20tu%20v%C3%B4%20h%E1%BA%A1n/Chi%20ti%E1%BA%BFt%20mod.md) | **1.0.0** | 21/12/2026 | 0.3.4 | Đổi luật song tu |
+| [Hảo Cảm Thần Tốc](./H%E1%BA%A3o%20c%E1%BA%A3m%20th%E1%BA%A7n%20t%E1%BB%91c/Chi%20ti%E1%BA%BFt%20mod.md) | **1.0.0** | 24/12/2026 | 0.3.4b | Đổi luật hảo cảm |
 
 > [!IMPORTANT]
 > Phiên bản game được ghi ở trên là phiên bản đối chiếu khi phát triển mod, không phải cam kết tương thích với mọi phiên bản game sau này.
@@ -65,6 +66,13 @@ Bỏ hạn "5 năm mới song tu một lần": song tu với đạo lữ lúc n�
 - [Thông tin chi tiết](./Song%20tu%20v%C3%B4%20h%E1%BA%A1n/Chi%20ti%E1%BA%BFt%20mod.md)
 - [Tải ZIP 1.0.0](./Song%20tu%20v%C3%B4%20h%E1%BA%A1n/song_tu_vo_han.zip)
 
+### 💗 Hảo Cảm Thần Tốc
+
+Hảo cảm NPC tăng gấp 10 (chỉnh được 1–100 ở màn Mods): trò chuyện +1 thành +10, tặng quà, luận đạo, sự kiện cũng nhân theo; bị trừ thì như game. Trò chuyện, tặng quà không còn dừng ở 40 hảo cảm, kết bằng hữu không cần quen 5 năm (tắt được). Mod đổi luật, Tỉ thí bị khóa.
+
+- [Thông tin chi tiết](./H%E1%BA%A3o%20c%E1%BA%A3m%20th%E1%BA%A7n%20t%E1%BB%91c/Chi%20ti%E1%BA%BFt%20mod.md)
+- [Tải ZIP 1.0.0](./H%E1%BA%A3o%20c%E1%BA%A3m%20th%E1%BA%A7n%20t%E1%BB%91c/hao_cam_than_toc.zip)
+
 ### Kết hợp các mod
 
 Vạn Bảo Các và Linh Điền Quản Gia có cơ chế tích hợp kho nguyên liệu phục vụ xưởng. Chưa có bảo đảm mọi tổ hợp mod khác đều tương thích; nên thử trên bản lưu dự phòng.
@@ -113,6 +121,12 @@ https://pub-77a053fe84d64584924b3f5407564bb9.r2.dev/da_duyen_dao_lu.zip
 
 ```text
 https://pub-77a053fe84d64584924b3f5407564bb9.r2.dev/song_tu_vo_han.zip
+```
+
+**Hảo cảm thần tốc**
+
+```text
+https://pub-77a053fe84d64584924b3f5407564bb9.r2.dev/hao_cam_than_toc.zip
 ```
 
 ### Cách 2: cài từ tệp ZIP
