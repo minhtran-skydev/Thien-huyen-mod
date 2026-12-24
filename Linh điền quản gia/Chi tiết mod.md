@@ -1,4 +1,4 @@
-# 🌾 ĐỘNG PHỦ QUẢN GIA 1.4.2
+# 🌾 ĐỘNG PHỦ QUẢN GIA 1.4.3
 
 > Tên cũ: **Linh Điền Quản Gia** (đổi tên từ 1.4.0, vẫn là cùng một mod, cập nhật đè được, giữ nguyên người đang thuê).
 >
@@ -7,18 +7,18 @@
 | Thông tin | Chi tiết |
 | --- | --- |
 | Game | Vạn Kiếp Tu Tiên |
-| Phiên bản mod | **1.4.2** |
-| Ngày phát hành tại repository | 22/12/2026 |
+| Phiên bản mod | **1.4.3** |
+| Ngày phát hành tại repository | 24/12/2026 |
 | Phiên bản game đối chiếu | 0.3.4 (có Sơn trang) |
 | Mod API | 1 |
 | Tác giả | Thiên Huyên |
-| Dung lượng ZIP | 37,966 byte |
+| Dung lượng ZIP | 38,388 byte |
 | Phân loại | Quản lý động phủ |
 
 > [!NOTE]
-> Bản 1.4.2 đối chiếu Sơn trang (ao linh ngư, chuồng linh cầm, ủ chế) và màn Trận nhãn với game 0.3.4. Game có thể tự cập nhật; khả năng tương thích với các bản game sau cần kiểm tra lại.
+> Bản 1.4.3 đối chiếu Sơn trang (ao linh ngư, chuồng linh cầm, ủ chế) và màn Trận nhãn với game 0.3.4. Game có thể tự cập nhật; khả năng tương thích với các bản game sau cần kiểm tra lại.
 
-**[📥 Tải mod 1.4.2](./linh_dien_quan_gia.zip)** · **[← Về danh sách mod](../README.md)**
+**[📥 Tải mod 1.4.3](./linh_dien_quan_gia.zip)** · **[← Về danh sách mod](../README.md)**
 
 > [!TIP]
 > **Cài bằng link (nên dùng):** trong game vào **Cấu hình → Mods → Cài mod**, dán link dưới vào ô "Dán link tới .zip / .js" rồi bấm **Cài**. Mod cài bằng link có nút **"Kiểm bản mới"** (mở mod trong danh sách Mods): có bản mới thì hiện nút **"Lên bản …"**, bấm là cập nhật, giữ nguyên tùy chọn.
@@ -169,7 +169,12 @@ Gói mod gồm mã `main.js` và cấu hình `mod.yaml`; không có tài nguyên
 - Thời gian trôi dài vẫn cần đủ quỹ, giống và kho trống.
 - Khi định gỡ mod, nên thu hoạch và quản lý kho trước, sao lưu tiến độ; không mặc định linh nông và hiệu ứng đang hoạt động sẽ được hoàn nguyên.
 
-## XII. Cập nhật 1.4.2 (22/12/2026)
+## XII. Cập nhật 1.4.3 (24/12/2026)
+
+- Sửa số năm còn lại của cây tự trồng ở động phủ có **Dục linh trận**: màn quản gia nay hiện đúng như màn Sơn trang của game (trước đây hiện dài hơn, vd 60 thay vì 42 năm). Chỉ sai số hiển thị, cây vẫn chín đúng hạn.
+- Sửa lỗi **chăm lại cây cũ** tính Dục linh trận hai lần, làm cây chín sớm hơn mức đúng. Cây đã được chăm lại từ bản trước giữ nguyên năm chín.
+
+### 1.4.2 (22/12/2026)
 
 - Thẻ **Sơn trang → Việc vặt** có hộp **Không nhận đồ** (chung mọi động phủ): chọn món không muốn nhận từ việc vặt (Sơn Sâm từ bắt sâm oa, cá / trứng / lông thêm từ vớt lá, rắc cốc). Quản gia vẫn làm việc nhưng bỏ đồ, kho không còn đầy "rễ cây". Ao / chuồng ra lứa đều vẫn thu như thường.
 

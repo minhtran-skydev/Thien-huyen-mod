@@ -9,7 +9,7 @@
 | [Đa Duyên Đạo Lữ](./%C4%90a%20duy%C3%AAn%20%C4%91%E1%BA%A1o%20l%E1%BB%AF/Chi%20ti%E1%BA%BFt%20mod.md) | **1.4.6** — V1 | 23/12/2026 | 0.3.4b | 🔞 NSFW / 18+ |
 | [Vạn Bảo Các](./V%E1%BA%A1n%20b%E1%BA%A3o%20c%C3%A1c/Chi%20ti%E1%BA%BFt%20mod.md) | **3.5.11** | 15/12/2026 | 0.3.1* | Kinh thương / quản lý |
 | [Thiên Cơ Phù](./Thi%C3%AAn%20c%C6%A1/Chi%20ti%E1%BA%BFt%20mod.md) | **1.2.3** | 12/12/2026 | Chưa xác nhận | Đổi luật đột phá |
-| [Động Phủ Quản Gia](./Linh%20%C4%91i%E1%BB%81n%20qu%E1%BA%A3n%20gia/Chi%20ti%E1%BA%BFt%20mod.md) (tên cũ Linh Điền Quản Gia) | **1.4.2** | 22/12/2026 | 0.3.4 | Quản lý động phủ |
+| [Động Phủ Quản Gia](./Linh%20%C4%91i%E1%BB%81n%20qu%E1%BA%A3n%20gia/Chi%20ti%E1%BA%BFt%20mod.md) (tên cũ Linh Điền Quản Gia) | **1.4.3** | 24/12/2026 | 0.3.4 | Quản lý động phủ |
 | [Song Tu Vô Hạn](./Song%20tu%20v%C3%B4%20h%E1%BA%A1n/Chi%20ti%E1%BA%BFt%20mod.md) | **1.0.0** | 21/12/2026 | 0.3.4 | Đổi luật song tu |
 | [Hảo Cảm Thần Tốc](./H%E1%BA%A3o%20c%E1%BA%A3m%20th%E1%BA%A7n%20t%E1%BB%91c/Chi%20ti%E1%BA%BFt%20mod.md) | **1.0.0** | 24/12/2026 | 0.3.4b | Đổi luật hảo cảm |
 
@@ -57,7 +57,7 @@ Bốn loại phù và phù phương giúp khởi quẻ xem căn cơ nếu đột
 Thuê quản gia trông động phủ. **Từ 1.4.0** quản gia lo cả Sơn trang mới của game: tự thu cá ở ao linh ngư (rút ngắn chu kỳ theo tài dưỡng ngư), nhặt trứng / lông ở chuồng (thả cá, linh cầm từ kho động phủ ngay trong màn mod), ủ rượu sao trà theo số mẻ đặt trước, làm việc vặt mỗi mùa (chọn được món không nhận, vd Sơn Sâm); bế quan lâu không mất phần ổ đầy. Linh điền như cũ: tự chăm linh điền, thu hoạch và gieo lại luân phiên, rút ngắn thời gian chín tối đa 80% khi kết hợp các hiệu ứng. Tích lũy theo mục tiêu, giữ lại giống, gom thu hoạch về một động phủ chính (thiếu giống thì lấy từ đó). Lương trả từ quỹ trận nhãn; hỗ trợ cung ứng linh dược cho xưởng Vạn Bảo Các.
 
 - [Thông tin chi tiết](./Linh%20%C4%91i%E1%BB%81n%20qu%E1%BA%A3n%20gia/Chi%20ti%E1%BA%BFt%20mod.md)
-- [Tải ZIP 1.4.2](./Linh%20%C4%91i%E1%BB%81n%20qu%E1%BA%A3n%20gia/linh_dien_quan_gia.zip)
+- [Tải ZIP 1.4.3](./Linh%20%C4%91i%E1%BB%81n%20qu%E1%BA%A3n%20gia/linh_dien_quan_gia.zip)
 
 ### 💞 Song Tu Vô Hạn
 
