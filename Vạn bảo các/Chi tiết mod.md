@@ -1,22 +1,22 @@
-# 🏮 VẠN BẢO CÁC 3.5.11
+# 🏮 VẠN BẢO CÁC 3.5.12
 
 > Từ một tiệm nhỏ nơi thôn dã đến thương hội lưu danh vạn cổ.
 
 | Thông tin | Chi tiết |
 | --- | --- |
 | Game | Vạn Kiếp Tu Tiên |
-| Phiên bản mod | **3.5.11** |
-| Ngày phát hành tại repository | 15/12/2026 |
-| Phiên bản game đối chiếu | 0.3.1 |
+| Phiên bản mod | **3.5.12** |
+| Ngày phát hành tại repository | 25/12/2026 |
+| Phiên bản game đối chiếu | 0.3.5 |
 | Mod API | 1 |
 | Tác giả | Thiên Huyên |
-| Dung lượng ZIP | 7,589,253 byte |
+| Dung lượng ZIP | 7,595,373 byte |
 | Phân loại | Kinh thương / quản lý |
 
 > [!NOTE]
-> Mã nguồn có ghi chú sử dụng game 0.3.1 cho tùy chọn tần suất biến cố; chưa kiểm thử lại toàn bộ bản 3.5.11 trên game hiện hành.
+> Bản 3.5.12 đã chạy thử trên bản web của game 0.3.5, ở cỡ màn máy tính và điện thoại. Chưa thử trên điện thoại thật.
 
-**[📥 Tải mod 3.5.11](./van_bao_cac.zip)** · **[← Về danh sách mod](../README.md)**
+**[📥 Tải mod 3.5.12](./van_bao_cac.zip)** · **[← Về danh sách mod](../README.md)**
 
 > [!TIP]
 > **Cài bằng link (nên dùng):** trong game vào **Cấu hình → Mods → Cài mod**, dán link dưới vào ô "Dán link tới .zip / .js" rồi bấm **Cài**. Mod cài bằng link có nút **"Kiểm bản mới"** (mở mod trong danh sách Mods): có bản mới thì hiện nút **"Lên bản …"**, bấm là cập nhật, giữ nguyên tùy chọn.
@@ -73,7 +73,7 @@ Tiền thuê và sửa tiệm bị giới hạn theo doanh thu năm; không bán
 
 - Tìm vật phẩm ở các kho từ Tổng quan; tích trữ cả nguyên liệu Tiên/Thần theo cơ chế của Các.
 - Đơn đặt hàng đến từ quý nhân, tông môn, quan phủ hoặc thương đoàn; có mức Dễ, Vừa, Khó.
-- Dùng nút **Gom cho đơn** để chuẩn bị vật phẩm. Khi giao tay, hệ thống có thể lấy thêm phần thiếu từ túi người chơi (không tính món khóa).
+- Dùng nút **Gom cho đơn** để chuẩn bị vật phẩm. Khi giao tay, hệ thống có thể lấy thêm phần thiếu từ túi người chơi (không tính món khóa). Đơn nhận cả đồ tự luyện có hạng và pháp khí tự luyện; đồ hạng Thượng chỉ bị lấy khi bấm **Giao cả đồ hạng Thượng**.
 - Chưởng quỹ có thể hỗ trợ tự nhận đơn theo cơ chế nhân sự.
 
 ## V. Uy danh, uy tín và Đấu giá hội
@@ -156,7 +156,7 @@ Tùy chọn giảm độ khó giao chiến bật mặc định tới hết Kết
 - Tiệm tại nơi chiến tranh hoặc bị vây có thể tạm ngừng; có sự kiện Dẹp loạn. Nơi thành phế tích thì đóng tiệm và hoàn 70% tiền đã bỏ ra theo cơ chế mod.
 - Tông môn trong đơn hàng là tông môn thật; bảo vật trấn phái của phái bị diệt có thể xuất hiện ở Đấu giá hội.
 - Khí vận tác động đến xác suất chuyện tốt/xấu.
-- Dựng truyền tống trận tại tiệm ở nơi chưa có trận công, thuộc phẩm Hoàng, Huyền, Địa. Phí dựng Hoàng mặc định: thôn 100, trấn 200, thành 500, kinh đô 1.000 linh thạch; Huyền ×2, Địa ×3. Đi giữa các trận hợp lệ; hai đầu thuộc người chơi giảm 50% phí.
+- Dựng truyền tống trận tại tiệm ở nơi chưa có trận công, thuộc phẩm Hoàng, Huyền, Địa. Phí dựng Hoàng mặc định: thôn 100, trấn 200, thành 500, kinh đô 1.000 linh thạch; Huyền ×2, Địa ×3. Đi giữa các trận hợp lệ; hai đầu thuộc người chơi giảm 50% phí. Nơi đến có cổng thu phí thì dừng ở cổng như khi đi bộ.
 - Kiếp sau có thể gặp dấu vết của Vạn Bảo Các từ thời không khác và nhận một phần nhỏ bảo khố qua tuyến di sản.
 
 ## X. Chí bảo của Vạn Bảo Các
@@ -192,11 +192,38 @@ Gói mod có **93 tệp hình ảnh**, gồm tranh biến cố, tranh tiệm và
 | Thông báo | Bật; trên giữa; tự ẩn sau 7 giây |
 | Dấu tiệm trên bản đồ | Chiêu bài + vòng vàng (có thể chọn chỉ vòng hoặc tắt) |
 
-Có thể tùy chỉnh loại thông báo (kết toán, biến cố, tiệm/thế giới, nhân sự, buôn bán và thao tác), vị trí, thời gian hiển thị. Với game 0.3.1, ghi chú mã nguồn yêu cầu **Tải lại** ở màn Mods để áp dụng tùy chọn tần suất.
+Có thể tùy chỉnh loại thông báo (kết toán, biến cố, tiệm/thế giới, nhân sự, buôn bán và thao tác), vị trí, thời gian hiển thị. Đổi tần suất biến cố xong thì bấm **Tải lại** ở màn Mods để áp dụng.
 
 Khuyến nghị: bắt đầu bằng tiệm nhỏ, giữ vốn lưu động, kiểm tra kho và sổ sách sau các kỳ bế quan dài, đừng bỏ qua việc có hạn ở Trước mắt. Bảo khố phù hợp để giữ món quý không muốn xưởng hoặc đơn hàng sử dụng.
 
-## XIII. Cập nhật 3.5.11 (15/12/2026)
+## XIII. Cập nhật 3.5.12 (25/12/2026)
+
+Bản này sửa các lỗi phát sinh khi game lên 0.3.5 và một số lỗi có từ trước. Nên cập nhật nếu đang dùng 3.5.11.
+
+**Hai lỗi người chơi báo**
+
+- **Dữ liệu lưu quá lớn** (nhật ký mod báo `modData … KB, nên giữ dưới 64 KB`): khi dữ liệu dài, nhật ký, Tiệm sử, sổ khách và bảng giá được nén lại. Save chơi lâu giảm còn khoảng một phần ba, không mất mục nào. Sau khi cập nhật, dữ liệu tự nhỏ lại ở lần thao tác với tiệm hoặc lần kết toán năm đầu tiên.
+- **Game tự tắt mod** (nhật ký mod báo `Lỗi ở hiệu ứng van_bao_cac_… : ctx chỉ đọc`): đã sửa.
+
+**Người quen chốn cũ**
+
+- Người quen ở hoang dã, linh mạch, di tích giờ hiện ở **Trước mắt**. Người ở trong bí cảnh đang đóng thì bấm gặp từ khung Vạn Bảo Các.
+- Tuyến nữ tán tu không còn kẹt khi nàng lên Nguyên Anh, hoặc khi nàng giữ món đắt quá túi tiền. Đan chừa cho nàng không bị chở sang tiệm khác bán.
+- Cảnh nàng hỏi về chuyến hàng sắp đi và các đoạn sau đó giờ hiện được (trước đây gần như không bao giờ ra). Cảnh này có khi bạn gửi hàng từ kho tổng lúc đang đứng ở tiệm gửi.
+- Cảnh **Ghé thăm cùng nhau** trong chuyện gói thuốc hiện được cả khi hai người ở khác nơi.
+- Hai người quen ở cùng một nơi không còn bị lẫn tên trong hội thoại.
+
+**Buôn bán và đi lại**
+
+- Đơn đặt hàng nhận đồ tự luyện có hạng và pháp khí tự luyện.
+- Truyền tống tới nơi có cổng thu phí thì dừng ở cổng, không vào thẳng trong thành.
+- Độ ế của chợ, trận truyền tống của phe thù địch và bậc nghề của thợ tính đúng theo game mới.
+- Bảng giá tự dọn những mã không còn dùng. Khối **Vào tiệm** cập nhật số ngay.
+
+> [!IMPORTANT]
+> Save đã lưu bằng 3.5.12 thì đừng mở lại bằng 3.5.11: bản cũ sẽ hiện thiếu nhật ký, sổ khách, bảng giá và cất hàng đang bày về kho tổng. Cập nhật lại lên 3.5.12 thì dữ liệu hiện đủ như trước.
+
+### Bản trước: 3.5.11 (15/12/2026)
 
 - **Chiêu bài trên bản đồ**: nơi có tiệm treo biển sơn son chữ **寶** trên cột gỗ, quanh icon thành là vòng vàng đôi đính ngọc. Kéo xa vẫn nổi rõ như động phủ, giữ nguyên cỡ khi thu phóng, vẫn hiện cả khi bật giới hạn "Địa điểm quanh mình".
 - Tiệm chính biển to, đỉnh cột treo đồng tiền vàng; chi nhánh biển nhỏ; tiệm tạm ngừng vì loạn biển xám viền đỏ. Chiêu bài nằm phía trên bên trái, không đè cờ động phủ của game.
