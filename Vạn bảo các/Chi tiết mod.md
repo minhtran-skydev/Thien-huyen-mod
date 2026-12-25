@@ -1,22 +1,22 @@
-# 🏮 VẠN BẢO CÁC 3.5.12
+# 🏮 VẠN BẢO CÁC 3.5.13
 
 > Từ một tiệm nhỏ nơi thôn dã đến thương hội lưu danh vạn cổ.
 
 | Thông tin | Chi tiết |
 | --- | --- |
 | Game | Vạn Kiếp Tu Tiên |
-| Phiên bản mod | **3.5.12** |
+| Phiên bản mod | **3.5.13** |
 | Ngày phát hành tại repository | 25/12/2026 |
 | Phiên bản game đối chiếu | 0.3.5 |
 | Mod API | 1 |
 | Tác giả | Thiên Huyên |
-| Dung lượng ZIP | 7,595,373 byte |
+| Dung lượng ZIP | 7,598,812 byte |
 | Phân loại | Kinh thương / quản lý |
 
 > [!NOTE]
-> Bản 3.5.12 đã chạy thử trên bản web của game 0.3.5, ở cỡ màn máy tính và điện thoại. Chưa thử trên điện thoại thật.
+> Bản 3.5.13 đã chạy thử trên bản web của game 0.3.5, ở cỡ màn máy tính và điện thoại. Chưa thử trên điện thoại thật.
 
-**[📥 Tải mod 3.5.12](./van_bao_cac.zip)** · **[← Về danh sách mod](../README.md)**
+**[📥 Tải mod 3.5.13](./van_bao_cac.zip)** · **[← Về danh sách mod](../README.md)**
 
 > [!TIP]
 > **Cài bằng link (nên dùng):** trong game vào **Cấu hình → Mods → Cài mod**, dán link dưới vào ô "Dán link tới .zip / .js" rồi bấm **Cài**. Mod cài bằng link có nút **"Kiểm bản mới"** (mở mod trong danh sách Mods): có bản mới thì hiện nút **"Lên bản …"**, bấm là cập nhật, giữ nguyên tùy chọn.
@@ -147,7 +147,7 @@ Các biến cố có nhiều hướng xử lý: đối thủ thương hội, hà
 
 Biến cố thường nằm trong bể sự kiện của game, không tự tăng số lần rút sự kiện; chỉ xuất hiện ở nơi có tiệm, thường có thời gian chờ 6 năm. Biến cố một lần không lặp lại. Các việc cần giải quyết, chặng tiếp của chuỗi, đối thủ hoặc mốc uy danh được ghim ở **Trước mắt**.
 
-**Người quen chốn cũ:** những tuyến câu chuyện theo NPC thật, như người cầm kiếm khi trọng thương, gói thuốc của đan sư, kiện hàng thời chiến và nữ tán tu trở lại qua nhiều năm tu hành. Nội dung hiện ở thẻ người, Trước mắt hoặc Tiệm sử, không thêm vào bể biến cố thường. Có sơ đồ cây sự kiện và hộp chi tiết từng bước đã trải qua.
+**Người quen chốn cũ:** những tuyến câu chuyện theo NPC thật, như người cầm kiếm khi trọng thương, gói thuốc gửi cho người bị thương, kiện hàng thời chiến và nữ tán tu trở lại qua nhiều năm tu hành. Nội dung hiện ở thẻ người, Trước mắt hoặc Tiệm sử, không thêm vào bể biến cố thường. Có sơ đồ cây sự kiện và hộp chi tiết từng bước đã trải qua.
 
 Tùy chọn giảm độ khó giao chiến bật mặc định tới hết Kết Đan. Từ Nguyên Anh, từng biến cố có quy tắc chọn địch riêng. Tần suất biến cố thường có thể chỉnh 0–10 lần; đặt 0 không tắt chuyện người quen và biến cố lớn.
 
@@ -196,9 +196,33 @@ Có thể tùy chỉnh loại thông báo (kết toán, biến cố, tiệm/th�
 
 Khuyến nghị: bắt đầu bằng tiệm nhỏ, giữ vốn lưu động, kiểm tra kho và sổ sách sau các kỳ bế quan dài, đừng bỏ qua việc có hạn ở Trước mắt. Bảo khố phù hợp để giữ món quý không muốn xưởng hoặc đơn hàng sử dụng.
 
-## XIII. Cập nhật 3.5.12 (25/12/2026)
+## XIII. Cập nhật 3.5.13 (25/12/2026)
 
-Bản này sửa các lỗi phát sinh khi game lên 0.3.5 và một số lỗi có từ trước. Nên cập nhật nếu đang dùng 3.5.11.
+Đang dùng 3.5.11 thì bản này gồm luôn mọi sửa lỗi của 3.5.12 (xem mục Bản trước bên dưới).
+
+**Gói thuốc giấy xanh dễ gặp hơn**
+
+- Trước đây chỉ khách cũ của tiệm mới gửi nên gần như không ai gặp. Giờ mọi người đã quen đều gửi được khi có người thân hoặc bạn đang trọng thương, ưu tiên đan sư rồi tới khách cũ.
+- Gói luôn đi kèm một đơn đặt hàng cần linh dược, và hai gói cách nhau ít nhất 10 năm. Đơn cần linh dược không nhiều nên đây vẫn là chuyện hiếm.
+
+**Nữ tán tu dành dụm mua pháp bảo**
+
+- Nàng chưa đủ tiền mua món đã nhờ giữ thì mỗi năm để dành thêm, lâu nhất 10 năm là đủ, miễn món còn ở quầy. Giá giữ như lúc hẹn; bạn hạ mức giá bán của món đó thì nàng cũng được giảm.
+- Đủ tiền thì có thông báo, bạn tới tiệm mở **Trước mắt** để bán. Thẻ người và sổ khách ghi nàng đã để dành được bao nhiêu.
+
+**Sửa lỗi**
+
+- Tiệm bày cả nghìn loại hàng vẫn có thể bị game nhắc `modData … KB` ở bản 3.5.12. Giờ bảng hàng cũng được xếp gọn khi cần: tiệm thử với 1.520 loại hàng giảm từ khoảng 87.000 xuống dưới 22.000 ký tự, không mất món nào.
+- Cảnh chọn pháp bảo và tiếng gõ cửa sau hiện đủ hội thoại và đoạn kết, không còn đóng ngay khi bấm.
+- Nút lựa chọn dài tự xuống dòng, không còn bị cắt chữ.
+- Tiệm sử không ghi lặp dòng về gói thuốc.
+
+> [!IMPORTANT]
+> Đã chơi bằng 3.5.13 thì đừng mở lại save bằng bản cũ hơn. Bản 3.5.11 sẽ hiện thiếu nhật ký, sổ khách, bảng giá và cất hàng đang bày về kho tổng. Tiệm có cả nghìn loại hàng thì 3.5.11 tạm không thấy hàng, còn 3.5.12 báo phải cập nhật. Cập nhật lại lên 3.5.13 thì dữ liệu hiện đủ như trước.
+
+### Bản trước: 3.5.12 (25/12/2026)
+
+Sửa các lỗi phát sinh khi game lên 0.3.5 và một số lỗi có từ trước.
 
 **Hai lỗi người chơi báo**
 
@@ -219,9 +243,6 @@ Bản này sửa các lỗi phát sinh khi game lên 0.3.5 và một số lỗi 
 - Truyền tống tới nơi có cổng thu phí thì dừng ở cổng, không vào thẳng trong thành.
 - Độ ế của chợ, trận truyền tống của phe thù địch và bậc nghề của thợ tính đúng theo game mới.
 - Bảng giá tự dọn những mã không còn dùng. Khối **Vào tiệm** cập nhật số ngay.
-
-> [!IMPORTANT]
-> Save đã lưu bằng 3.5.12 thì đừng mở lại bằng 3.5.11: bản cũ sẽ hiện thiếu nhật ký, sổ khách, bảng giá và cất hàng đang bày về kho tổng. Cập nhật lại lên 3.5.12 thì dữ liệu hiện đủ như trước.
 
 ### Bản trước: 3.5.11 (15/12/2026)
 
