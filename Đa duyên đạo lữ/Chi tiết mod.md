@@ -1,4 +1,4 @@
-# 🌸 ĐA DUYÊN ĐẠO LỮ 1.4.8
+# 🌸 ĐA DUYÊN ĐẠO LỮ 1.4.9
 
 > ⚠️ **NSFW / 18+:** Mod có chứa nội dung và hình ảnh dành cho người trưởng thành (18+). Vui lòng cân nhắc trước khi trải nghiệm.
 
@@ -10,14 +10,14 @@ Sau một thời gian phát triển và làm lại nội dung, Đa Duyên Đạo
 | --- | --- |
 | Game | Vạn Kiếp Tu Tiên |
 | Tên mod | Đa Duyên Đạo Lữ |
-| Phiên bản mod | **1.4.8** |
+| Phiên bản mod | **1.4.9** |
 | Phiên bản game đối chiếu khi phát triển | **0.3.5** |
 | Mod API | 1 |
 | Tác giả | Thiên Huyên |
 | Dung lượng | Khoảng 63,5 MB |
 | Nhãn nội dung | NSFW / 18+ |
 
-> Bản 1.4.8 đã chạy thử trên game web 0.3.5k (bundle `index-Bbow3mxL.js`). Game có thể tự cập nhật; khả năng tương thích với các phiên bản khác cần được kiểm tra lại.
+> Bản 1.4.9 đã chạy thử trên game web 0.3.5l (bundle `index-QdH9p6Is.js`). Game có thể tự cập nhật; khả năng tương thích với các phiên bản khác cần được kiểm tra lại.
 
 > [!TIP]
 > **Cài bằng link (nên dùng):** trong game vào **Cấu hình → Mods → Cài mod**, dán link dưới vào ô "Dán link tới .zip / .js" rồi bấm **Cài**. Mod cài bằng link có nút **"Kiểm bản mới"** (mở mod trong danh sách Mods): có bản mới thì hiện nút **"Lên bản …"**, bấm là cập nhật, giữ nguyên tùy chọn.
@@ -255,7 +255,16 @@ Việc sử dụng tính năng chống ghen không đồng nghĩa với việc c
 
 ---
 
-## 🆕 Cập nhật 1.4.8 (27/12/2026)
+## 🆕 Cập nhật 1.4.9 (27/12/2026)
+
+- **Cảnh cầu tự trong Hậu Duyên chắc chắn có con.** Cảnh này chỉ có một lần, nên không còn bị hụt vì nàng đang bận, đang dưỡng thương hay vừa cầu tự. Muốn có thêm con thì dùng Cầu tự của game. Trường hợp vẫn không có: người chơi là nữ (game không cho hai người cùng giới), hoặc đã có tin vui.
+- **Cảnh phụ không còn che truyện chính.** Trước đây ở một nơi mỗi nàng chỉ hiện một cảnh, nên có khi cảnh tình cảm hay kết duyên của Thanh Hoà bị một cảnh phụ che mất. Nay truyện chính, tình cảm, đạo đồ và cảnh phụ hiện riêng.
+- **Các nàng luôn tới chỗ hẹn**, kể cả khi đang đi việc riêng hoặc làm việc cho mod khác. Tùy chọn "Vẫn gặp nàng khi mod khác đang giữ" đã bỏ vì nay lúc nào cũng gặp được.
+- **Bốn nàng không còn bị kéo vào chuyện không hợp thân phận** (vd Kỷ Hoan Hoan với "Vườn thuốc bị trộm"), và không còn dính sự kiện ly tán, phản bội của game.
+- **Bỏ giới hạn số đạo lữ** trong mục đạo lữ, danh sách mở nhẹ hơn khi có nhiều đạo lữ.
+- Cài bằng link: mở mod trong danh sách Mods → **Kiểm bản mới** → **Lên bản 1.4.9**. Save cũ dùng tiếp được.
+
+## Cập nhật 1.4.8 (27/12/2026)
 
 - **Sửa lỗi kẹt ở các trận trong cốt truyện** (vd "Đồng minh bất đắc dĩ" của Mặc Diễm): bấm Ra tay mà báo "Chưa mở được trận ở đây" khi cảnh giới của ngươi cao hơn Hóa Thần do cài mod thêm cảnh giới. Nay luôn có đối thủ để đánh; cảnh đang kẹt trong save cũ vẫn chờ ở "Trước mắt", cập nhật xong vào đánh tiếp được.
 - Trận vẫn không mở được vì lý do khác thì thông báo ghi rõ nguyên nhân, chụp lại gửi tác giả là tra được.
