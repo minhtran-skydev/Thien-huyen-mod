@@ -10,7 +10,7 @@
 | Phiên bản game đối chiếu | 0.3.5 |
 | Mod API | 1 |
 | Tác giả | Thiên Huyên |
-| Dung lượng ZIP | 7,605,623 byte |
+| Dung lượng ZIP | 7,606,144 byte |
 | Phân loại | Kinh thương / quản lý |
 
 > [!NOTE]
@@ -224,7 +224,7 @@ Khuyến nghị: bắt đầu bằng tiệm nhỏ, giữ vốn lưu động, ki�
 - **Luyện chế dùng được đồ trong Các**: màn luyện chế của game tính cả kho tổng và Bảo khố, không cần về tiệm lấy đồ.
 - **Lò riêng** ở tiệm có xưởng: nơi kín, có sẵn lò Huyền phẩm cho mượn.
 - **Đơn đòi hạng Thượng**: một số đơn hàng đòi đúng hạng Thượng của món xưởng chế được. Số món ít hơn, thưởng tính theo giá hạng Thượng, hạng khác không giao thay được.
-- Đứng ở nơi có tiệm thì khung **Vạn Bảo Các** lên đầu các khung mod và mở sẵn.
+- Đứng ở nơi có tiệm thì khung **Vạn Bảo Các** nằm trên cùng màn nơi chốn, trước mục Trước mắt, vào là thấy nút **Vào tiệm**.
 
 ### Bản trước: 3.5.13 (25/12/2026)
 
