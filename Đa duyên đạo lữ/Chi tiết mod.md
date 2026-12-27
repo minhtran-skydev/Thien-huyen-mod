@@ -263,6 +263,9 @@ Việc sử dụng tính năng chống ghen không đồng nghĩa với việc c
   - ngay trước cảnh ngỏ lòng, kết duyên, hoặc ngã rẽ của Mặc Diễm;
   - thử rạn nứt giữa hai nàng tự chọn, để chia ly hoặc cứu vãn.
 - **Không mất tiến độ:** tu vi, đồ đạc, năm tháng, con cái giữ nguyên, bốn nàng vẫn là đạo lữ. Diệt sát hay chia ly khi chơi lại chỉ xảy ra trong truyện. Bấm **Trở về hiện tại** để lấy lại tiến độ cũ.
+- **Kho hồi ức giữ mọi cảnh đã xem:** cảnh mới xem khi chơi lại vẫn còn sau khi trở về, bấm vào để đọc lại. Thêm nhóm **Rạn nứt** gồm cảnh rạn nứt, cứu vãn, chia ly và lời từ biệt, chỉ hiện những cảnh đã xem.
+- **Sửa lỗi kiếp sau không có Hậu Duyên:** kiếp mới bắt đầu lúc 12 tuổi nên game không cho nối đạo lữ. Giờ mod chờ tới 18 tuổi rồi tự nối lại. Kiếp đang chơi bị lỗi này mà chưa gặp nàng nào thì cũng được nối.
+- Nhân vật chưa đủ 18 tuổi thì cảnh tình cảm và tuyến Mặc Diễm chưa mở.
 - Mốc trước các cảnh lớn chỉ được lưu từ bản này. Ai viên mãn từ trước thì lúc đầu có "Từ đầu truyện" và "Thử rạn nứt".
 - Đang ở trong động phủ thì cảnh truyện không mở được, hãy ra ngoài.
 - Cài bằng link: mở mod trong danh sách Mods → **Kiểm bản mới** → **Lên bản 1.5.0**. Save cũ dùng tiếp được.
