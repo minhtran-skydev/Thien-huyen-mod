@@ -1,22 +1,22 @@
-# 🏮 VẠN BẢO CÁC 3.5.13
+# 🏮 VẠN BẢO CÁC 3.6.0
 
 > Từ một tiệm nhỏ nơi thôn dã đến thương hội lưu danh vạn cổ.
 
 | Thông tin | Chi tiết |
 | --- | --- |
 | Game | Vạn Kiếp Tu Tiên |
-| Phiên bản mod | **3.5.13** |
-| Ngày phát hành tại repository | 25/12/2026 |
+| Phiên bản mod | **3.6.0** |
+| Ngày phát hành tại repository | 27/12/2026 |
 | Phiên bản game đối chiếu | 0.3.5 |
 | Mod API | 1 |
 | Tác giả | Thiên Huyên |
-| Dung lượng ZIP | 7,598,812 byte |
+| Dung lượng ZIP | 7,605,623 byte |
 | Phân loại | Kinh thương / quản lý |
 
 > [!NOTE]
-> Bản 3.5.13 đã chạy thử trên bản web của game 0.3.5, ở cỡ màn máy tính và điện thoại. Chưa thử trên điện thoại thật.
+> Bản 3.6.0 đã chạy thử trên bản web của game 0.3.5, ở cỡ màn máy tính và điện thoại. Chưa thử trên điện thoại thật.
 
-**[📥 Tải mod 3.5.13](./van_bao_cac.zip)** · **[← Về danh sách mod](../README.md)**
+**[📥 Tải mod 3.6.0](./van_bao_cac.zip)** · **[← Về danh sách mod](../README.md)**
 
 > [!TIP]
 > **Cài bằng link (nên dùng):** trong game vào **Cấu hình → Mods → Cài mod**, dán link dưới vào ô "Dán link tới .zip / .js" rồi bấm **Cài**. Mod cài bằng link có nút **"Kiểm bản mới"** (mở mod trong danh sách Mods): có bản mới thì hiện nút **"Lên bản …"**, bấm là cập nhật, giữ nguyên tùy chọn.
@@ -108,6 +108,27 @@ Thuê đan sư, phù sư, khí sư, trận sư với cấp nghề từ Đồ t�
 
 Thợ có thể sử dụng phương họ đã biết, phương người chơi đã học hoặc quyển phương gửi trong xưởng, miễn đúng nghề và đủ bậc. Giao việc theo số mẻ hoặc liên tục, chuẩn bị nguyên liệu và linh thạch cần thiết.
 
+### Hạng của món thợ làm ra (từ bản 3.6.0)
+
+Mẻ thành cho ra món hạng Hạ, Trung hoặc Thượng. Món càng thấp hơn sức thợ thì càng dễ ra Thượng:
+
+| Món thấp hơn sức thợ | Hạ | Trung | Thượng |
+| --- | ---: | ---: | ---: |
+| Đúng mức cao nhất thợ làm được | 35% | 60% | 5% |
+| 1 phẩm | 22% | 66% | 12% |
+| 2 phẩm | 12% | 70% | 18% |
+| 3 phẩm | 8% | 66% | 26% |
+| 4 phẩm | 5% | 60% | 35% |
+| 5 phẩm | 3% | 53% | 44% |
+| 6 phẩm | 2% | 46% | 52% |
+
+Thợ có dòng **Thượng thủ** ra Thượng nhiều hơn nữa. Hộp **Giao việc** ghi sẵn tỉ lệ hạng của từng phương. Mức giữ kho tính chung cả ba hạng. Món game không chia hạng thì chỉ có thành hoặc hỏng.
+
+### Tự luyện chế bằng nguyên liệu của Các (từ bản 3.6.0)
+
+- **Màn luyện chế của game**, mở ở đâu cũng tính cả kho tổng và Bảo khố. Đốt lò lấy trong túi trước, thiếu mới lấy kho tổng rồi tới Bảo khố. Phần kho tổng đang giữ cho đơn hàng thì không lấy. Nâng cấp và phân giải vẫn chỉ dùng đồ trong túi.
+- **Lò riêng**: đứng ở tiệm có xưởng, bấm **Vào lò riêng luyện chế** ở khung nơi chốn, hoặc vào **Chế tác → Xưởng**. Nơi kín nên không có mùi đan. Xưởng cho mượn lò Huyền phẩm; đeo lò tốt hơn thì dùng lò của bạn. Vẽ phù và khắc trận vẫn cần bút của mình.
+
 ### Điểm mới ở bản 3.5.9
 
 Mỗi thợ được chọn **thứ tự chế tác riêng**, không còn dùng một thiết lập chung:
@@ -189,14 +210,23 @@ Gói mod có **93 tệp hình ảnh**, gồm tranh biến cố, tranh tiệm và
 | Tần suất biến cố thường | ×1 |
 | Giảm độ khó giao chiến tới Kết Đan | Bật |
 | Hỗ trợ phí lần đầu | Bật |
+| Luyện chế dùng nguyên liệu trong kho | Bật |
 | Thông báo | Bật; trên giữa; tự ẩn sau 7 giây |
 | Dấu tiệm trên bản đồ | Chiêu bài + vòng vàng (có thể chọn chỉ vòng hoặc tắt) |
 
 Có thể tùy chỉnh loại thông báo (kết toán, biến cố, tiệm/thế giới, nhân sự, buôn bán và thao tác), vị trí, thời gian hiển thị. Đổi tần suất biến cố xong thì bấm **Tải lại** ở màn Mods để áp dụng.
 
-Khuyến nghị: bắt đầu bằng tiệm nhỏ, giữ vốn lưu động, kiểm tra kho và sổ sách sau các kỳ bế quan dài, đừng bỏ qua việc có hạn ở Trước mắt. Bảo khố phù hợp để giữ món quý không muốn xưởng hoặc đơn hàng sử dụng.
+Khuyến nghị: bắt đầu bằng tiệm nhỏ, giữ vốn lưu động, kiểm tra kho và sổ sách sau các kỳ bế quan dài, đừng bỏ qua việc có hạn ở Trước mắt. Bảo khố phù hợp để giữ món quý không muốn xưởng hoặc đơn hàng sử dụng. Khi bạn tự luyện chế, nguyên liệu trong Bảo khố vẫn được dùng tới; không muốn thì tắt **Luyện chế dùng nguyên liệu trong kho**.
 
-## XIII. Cập nhật 3.5.13 (25/12/2026)
+## XIII. Cập nhật 3.6.0 (27/12/2026)
+
+- **Thợ xưởng ra món có hạng** Hạ / Trung / Thượng. Thợ bậc cao chế món thấp thì dễ ra Thượng (bảng ở mục VII).
+- **Luyện chế dùng được đồ trong Các**: màn luyện chế của game tính cả kho tổng và Bảo khố, không cần về tiệm lấy đồ.
+- **Lò riêng** ở tiệm có xưởng: nơi kín, có sẵn lò Huyền phẩm cho mượn.
+- **Đơn đòi hạng Thượng**: một số đơn hàng đòi đúng hạng Thượng của món xưởng chế được. Số món ít hơn, thưởng tính theo giá hạng Thượng, hạng khác không giao thay được.
+- Đứng ở nơi có tiệm thì khung **Vạn Bảo Các** lên đầu các khung mod và mở sẵn.
+
+### Bản trước: 3.5.13 (25/12/2026)
 
 Đang dùng 3.5.11 thì bản này gồm luôn mọi sửa lỗi của 3.5.12 (xem mục Bản trước bên dưới).
 
