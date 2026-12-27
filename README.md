@@ -12,6 +12,7 @@
 | [Động Phủ Quản Gia](./Linh%20%C4%91i%E1%BB%81n%20qu%E1%BA%A3n%20gia/Chi%20ti%E1%BA%BFt%20mod.md) (tên cũ Linh Điền Quản Gia) | **1.4.3** | 24/12/2026 | 0.3.4 | Quản lý động phủ |
 | [Song Tu Vô Hạn](./Song%20tu%20v%C3%B4%20h%E1%BA%A1n/Chi%20ti%E1%BA%BFt%20mod.md) | **1.0.0** | 21/12/2026 | 0.3.4 | Đổi luật song tu |
 | [Hảo Cảm Thần Tốc](./H%E1%BA%A3o%20c%E1%BA%A3m%20th%E1%BA%A7n%20t%E1%BB%91c/Chi%20ti%E1%BA%BFt%20mod.md) | **1.0.1** | 28/12/2026 | 0.3.5l | Đổi luật hảo cảm |
+| [Cầu Tự Như Ý](./C%E1%BA%A7u%20t%E1%BB%B1%20nh%C6%B0%20%C3%BD/Chi%20ti%E1%BA%BFt%20mod.md) | **1.0.0** | 28/12/2026 | 0.3.5l | Đổi luật cầu tự |
 
 > [!IMPORTANT]
 > Phiên bản game được ghi ở trên là phiên bản đối chiếu khi phát triển mod, không phải cam kết tương thích với mọi phiên bản game sau này.
@@ -73,6 +74,13 @@ Hảo cảm NPC tăng gấp 10 (chỉnh được 1–100 ở màn Mods): trò ch
 - [Thông tin chi tiết](./H%E1%BA%A3o%20c%E1%BA%A3m%20th%E1%BA%A7n%20t%E1%BB%91c/Chi%20ti%E1%BA%BFt%20mod.md)
 - [Tải ZIP 1.0.1](./H%E1%BA%A3o%20c%E1%BA%A3m%20th%E1%BA%A7n%20t%E1%BB%91c/hao_cam_than_toc.zip)
 
+### 👶 Cầu Tự Như Ý
+
+Tăng tỉ lệ có con khi Cầu tự với đạo lữ, chỉnh riêng từng cảnh giới ở màn Mods (vd Hóa Thần 3% thành 30%), và nới giới hạn tuổi cầu tự từ 40% lên 90% thọ nguyên (chỉnh được, có mức không giới hạn). Dùng chung được với Đa Duyên Đạo Lữ; mod đổi luật, Tỉ thí bị khóa.
+
+- [Thông tin chi tiết](./C%E1%BA%A7u%20t%E1%BB%B1%20nh%C6%B0%20%C3%BD/Chi%20ti%E1%BA%BFt%20mod.md)
+- [Tải ZIP 1.0.0](./C%E1%BA%A7u%20t%E1%BB%B1%20nh%C6%B0%20%C3%BD/cau_tu_nhu_y.zip)
+
 ### Kết hợp các mod
 
 Vạn Bảo Các và Linh Điền Quản Gia có cơ chế tích hợp kho nguyên liệu phục vụ xưởng. Chưa có bảo đảm mọi tổ hợp mod khác đều tương thích; nên thử trên bản lưu dự phòng.
@@ -127,6 +135,12 @@ https://pub-77a053fe84d64584924b3f5407564bb9.r2.dev/song_tu_vo_han.zip
 
 ```text
 https://pub-77a053fe84d64584924b3f5407564bb9.r2.dev/hao_cam_than_toc.zip
+```
+
+**Cầu tự như ý**
+
+```text
+https://pub-77a053fe84d64584924b3f5407564bb9.r2.dev/cau_tu_nhu_y.zip
 ```
 
 ### Cách 2: cài từ tệp ZIP
