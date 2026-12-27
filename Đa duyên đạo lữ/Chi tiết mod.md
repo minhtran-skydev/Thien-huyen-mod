@@ -1,4 +1,4 @@
-# 🌸 ĐA DUYÊN ĐẠO LỮ 1.4.6
+# 🌸 ĐA DUYÊN ĐẠO LỮ 1.4.8
 
 > ⚠️ **NSFW / 18+:** Mod có chứa nội dung và hình ảnh dành cho người trưởng thành (18+). Vui lòng cân nhắc trước khi trải nghiệm.
 
@@ -10,14 +10,14 @@ Sau một thời gian phát triển và làm lại nội dung, Đa Duyên Đạo
 | --- | --- |
 | Game | Vạn Kiếp Tu Tiên |
 | Tên mod | Đa Duyên Đạo Lữ |
-| Phiên bản mod | **1.4.6** |
-| Phiên bản game đối chiếu khi phát triển | **0.3.4b** |
+| Phiên bản mod | **1.4.8** |
+| Phiên bản game đối chiếu khi phát triển | **0.3.5** |
 | Mod API | 1 |
 | Tác giả | Thiên Huyên |
 | Dung lượng | Khoảng 63,5 MB |
 | Nhãn nội dung | NSFW / 18+ |
 
-> Phiên bản game 0.3.4b được ghi nhận trong mã nguồn mod (bundle đối chiếu `index-zXM2MbiO.js`). Game có thể tự cập nhật; khả năng tương thích với các phiên bản khác cần được kiểm tra lại.
+> Bản 1.4.8 đã chạy thử trên game web 0.3.5k (bundle `index-Bbow3mxL.js`). Game có thể tự cập nhật; khả năng tương thích với các phiên bản khác cần được kiểm tra lại.
 
 > [!TIP]
 > **Cài bằng link (nên dùng):** trong game vào **Cấu hình → Mods → Cài mod**, dán link dưới vào ô "Dán link tới .zip / .js" rồi bấm **Cài**. Mod cài bằng link có nút **"Kiểm bản mới"** (mở mod trong danh sách Mods): có bản mới thì hiện nút **"Lên bản …"**, bấm là cập nhật, giữ nguyên tùy chọn.
@@ -255,7 +255,15 @@ Việc sử dụng tính năng chống ghen không đồng nghĩa với việc c
 
 ---
 
-## 🆕 Cập nhật 1.4.6 (23/12/2026)
+## 🆕 Cập nhật 1.4.8 (27/12/2026)
+
+- **Sửa lỗi kẹt ở các trận trong cốt truyện** (vd "Đồng minh bất đắc dĩ" của Mặc Diễm): bấm Ra tay mà báo "Chưa mở được trận ở đây" khi cảnh giới của ngươi cao hơn Hóa Thần do cài mod thêm cảnh giới. Nay luôn có đối thủ để đánh; cảnh đang kẹt trong save cũ vẫn chờ ở "Trước mắt", cập nhật xong vào đánh tiếp được.
+- Trận vẫn không mở được vì lý do khác thì thông báo ghi rõ nguyên nhân, chụp lại gửi tác giả là tra được.
+- **Các nàng hiện ảnh toàn thân khi vào trận**, cả khi là đồng minh lẫn đối thủ, thay cho bóng mực chung của game.
+- Bổ sung API cho mod mở rộng (gồm phần của bản 1.4.7, không phát hành riêng).
+- Cài bằng link: mở mod trong danh sách Mods → **Kiểm bản mới** → **Lên bản 1.4.8**. Save cũ dùng tiếp được.
+
+## Cập nhật 1.4.6 (23/12/2026)
 
 - Mod mở rộng (đang thử) giờ mở được cảnh dài trong hộp hội thoại của Đa Duyên: chữ nhiều đoạn, bấm chữ để đi tiếp, tranh của mod đó chiếm trọn khung. Cốt truyện và các nàng của Đa Duyên không đổi.
 - Cài bằng link: mở mod trong danh sách Mods → **Kiểm bản mới** → **Lên bản 1.4.6**. Save cũ dùng tiếp được.
