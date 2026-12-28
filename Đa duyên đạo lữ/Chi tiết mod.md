@@ -1,4 +1,4 @@
-# 🌸 ĐA DUYÊN ĐẠO LỮ 1.5.1
+# 🌸 ĐA DUYÊN ĐẠO LỮ 1.5.2
 
 > ⚠️ **NSFW / 18+:** Mod có chứa nội dung và hình ảnh dành cho người trưởng thành (18+). Vui lòng cân nhắc trước khi trải nghiệm.
 
@@ -10,14 +10,14 @@ Sau một thời gian phát triển và làm lại nội dung, Đa Duyên Đạo
 | --- | --- |
 | Game | Vạn Kiếp Tu Tiên |
 | Tên mod | Đa Duyên Đạo Lữ |
-| Phiên bản mod | **1.5.1** |
+| Phiên bản mod | **1.5.2** |
 | Phiên bản game đối chiếu khi phát triển | **0.3.5** |
 | Mod API | 1 |
 | Tác giả | Thiên Huyên |
 | Dung lượng | Khoảng 63,5 MB |
 | Nhãn nội dung | NSFW / 18+ |
 
-> Bản 1.5.1 đã chạy thử trên game web 0.3.5o (bundle `index-D0dpn3VP.js`). Game có thể tự cập nhật; khả năng tương thích với các phiên bản khác cần được kiểm tra lại.
+> Bản 1.5.2 đã chạy thử trên game web 0.3.5o (bundle `index-D0dpn3VP.js`). Game có thể tự cập nhật; khả năng tương thích với các phiên bản khác cần được kiểm tra lại.
 
 > [!TIP]
 > **Cài bằng link (nên dùng):** trong game vào **Cấu hình → Mods → Cài mod**, dán link dưới vào ô "Dán link tới .zip / .js" rồi bấm **Cài**. Mod cài bằng link có nút **"Kiểm bản mới"** (mở mod trong danh sách Mods): có bản mới thì hiện nút **"Lên bản …"**, bấm là cập nhật, giữ nguyên tùy chọn.
@@ -256,13 +256,19 @@ Việc sử dụng tính năng chống ghen không đồng nghĩa với việc c
 
 ---
 
-## 🆕 Cập nhật 1.5.1 (29/12/2026)
+## 🆕 Cập nhật 1.5.2 (29/12/2026)
+
+- **Cảnh thường nhật nay tăng Duyên:** mỗi lần xem được **+1**, mỗi cảnh tối đa 3 lần trong một kiếp. Cảnh chỉ xem được một lần thì +1. Chọn hoãn thì không cộng.
+- Cảnh đã xem từ trước không cộng bù. Cảnh lặp lại đã xem rồi còn được cộng 2 lần nữa.
+- Cài bằng link: mở mod trong danh sách Mods → **Kiểm bản mới** → **Lên bản 1.5.2**. Save cũ dùng tiếp được.
+
+## Cập nhật 1.5.1 (29/12/2026)
 
 - **Duyên Sự Lục chỉ đâu, cảnh hiện ở đó.** Trước đây có nơi tới rồi mà mục Trước mắt trống, ví dụ "Dạ yến" của Mặc Diễm ở U Hùng Sào. Giờ sào huyệt, linh mạch, khoáng mạch, quan ải và động phủ của ngươi đều mở được cảnh.
 - **Di tích đang đóng không phải đợi nữa:** việc khảo sát như "Dấu gốm bên lò" của Thanh Hoà làm được ngay, giống các cảnh truyện.
 - **Nàng đứng chờ khi có chuyện:** nàng đang đi lịch luyện mà có chuyện truyện chờ ngươi thì sẽ ở lại nơi đó. Các cảnh ngỏ lòng, kết duyên cũng vậy. Cảnh Hậu Duyên thì nàng vẫn đi lại như thường.
 - **Duyên Sự Lục nói rõ hơn:** đứng đúng chỗ mà chưa gặp được thì ghi lý do (phải vào thành, phải xem cảnh khác trước…). Việc nàng nhờ đã xong thì chỉ đúng nơi cần tới.
-- Cài bằng link: mở mod trong danh sách Mods → **Kiểm bản mới** → **Lên bản 1.5.1**. Save cũ dùng tiếp được.
+- Cài bằng link: mở mod trong danh sách Mods → **Kiểm bản mới** → **Lên bản mới**. Save cũ dùng tiếp được.
 
 ## Cập nhật 1.5.0 (28/12/2026)
 
