@@ -1,4 +1,4 @@
-# 🌸 ĐA DUYÊN ĐẠO LỮ 1.5.2
+# 🌸 ĐA DUYÊN ĐẠO LỮ 1.5.3
 
 > ⚠️ **NSFW / 18+:** Mod có chứa nội dung và hình ảnh dành cho người trưởng thành (18+). Vui lòng cân nhắc trước khi trải nghiệm.
 
@@ -10,14 +10,14 @@ Sau một thời gian phát triển và làm lại nội dung, Đa Duyên Đạo
 | --- | --- |
 | Game | Vạn Kiếp Tu Tiên |
 | Tên mod | Đa Duyên Đạo Lữ |
-| Phiên bản mod | **1.5.2** |
-| Phiên bản game đối chiếu khi phát triển | **0.3.5** |
+| Phiên bản mod | **1.5.3** |
+| Phiên bản game đối chiếu khi phát triển | **0.3.6a** |
 | Mod API | 1 |
 | Tác giả | Thiên Huyên |
 | Dung lượng | Khoảng 63,5 MB |
 | Nhãn nội dung | NSFW / 18+ |
 
-> Bản 1.5.2 đã chạy thử trên game web 0.3.5o (bundle `index-D0dpn3VP.js`). Game có thể tự cập nhật; khả năng tương thích với các phiên bản khác cần được kiểm tra lại.
+> Bản 1.5.3 đã chạy thử trên game web 0.3.6a (bundle `index-C6ZGH6Jd.js`). Game có thể tự cập nhật; khả năng tương thích với các phiên bản khác cần được kiểm tra lại.
 
 > [!TIP]
 > **Cài bằng link (nên dùng):** trong game vào **Cấu hình → Mods → Cài mod**, dán link dưới vào ô "Dán link tới .zip / .js" rồi bấm **Cài**. Mod cài bằng link có nút **"Kiểm bản mới"** (mở mod trong danh sách Mods): có bản mới thì hiện nút **"Lên bản …"**, bấm là cập nhật, giữ nguyên tùy chọn.
@@ -256,11 +256,22 @@ Việc sử dụng tính năng chống ghen không đồng nghĩa với việc c
 
 ---
 
-## 🆕 Cập nhật 1.5.2 (29/12/2026)
+## 🆕 Cập nhật 1.5.3 (29/12/2026)
+
+- **Sửa lỗi không hàn gắn được mối duyên rạn nứt.** Trước đây nếu một trong hai nàng là Phượng Tuyết Ly hoặc Mặc Diễm thì cảnh hoà giải không bao giờ mở, hết hai năm là chia ly. Save đang rạn nứt mà nàng chưa rời đi thì cập nhật xong là cứu được.
+  - Tới nơi nàng đang rạn nứt với ngươi ở, xem mục **Trước mắt**. Có ba cảnh nối nhau: "Chuyện chưa nói hết", "Ngồi lại cùng nhau", "Một lời hứa".
+  - Cần Duyên hai nàng đủ 100, hảo cảm từ 90. Cảnh đầu ra sau khoảng 30 ngày, cảnh cuối sau cảnh thứ hai khoảng 60 ngày. Bế quan không tính ngày. Cảnh cuối chỉ được trả lời một lần.
+  - Duyên Sự Lục không còn ghi "Đã trọn mối duyên" khi còn một mối đang rạn nứt.
+- **Cảnh thường nhật chưa xem ra trước.** Trước đây hay lặp lại vài cảnh đầu, ví dụ của Kỷ Hoan Hoan. Cảnh chưa xem vẫn ra được một lần dù Duyên đã đầy. Tắt được ở tùy chọn **Ưu tiên cảnh Thường nhật chưa xem**.
+- **Song tu ở mục đạo lữ có màn chuyển cảnh**, một nàng hay nhiều nàng đều có. Hộp kết quả hiện các CG đã mở, tu vi thêm và cặp nào vừa tăng Hoà hợp.
+- **Duyên Sự Lục hiện Hoà hợp giữa từng cặp** khi cả hai nàng đã là đạo lữ.
+- Cài bằng link: mở mod trong danh sách Mods → **Kiểm bản mới** → **Lên bản 1.5.3**. Save cũ dùng tiếp được.
+
+## Cập nhật 1.5.2 (29/12/2026)
 
 - **Cảnh thường nhật nay tăng Duyên:** mỗi lần xem được **+1**, mỗi cảnh tối đa 3 lần trong một kiếp. Cảnh chỉ xem được một lần thì +1. Chọn hoãn thì không cộng.
 - Cảnh đã xem từ trước không cộng bù. Cảnh lặp lại đã xem rồi còn được cộng 2 lần nữa.
-- Cài bằng link: mở mod trong danh sách Mods → **Kiểm bản mới** → **Lên bản 1.5.2**. Save cũ dùng tiếp được.
+- Cài bằng link: mở mod trong danh sách Mods → **Kiểm bản mới** → **Lên bản mới**. Save cũ dùng tiếp được.
 
 ## Cập nhật 1.5.1 (29/12/2026)
 
