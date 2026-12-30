@@ -18,7 +18,7 @@
 > [!NOTE]
 > Bản 1.4.3 đối chiếu Sơn trang (ao linh ngư, chuồng linh cầm, ủ chế) và màn Trận nhãn với game 0.3.4. Game có thể tự cập nhật; khả năng tương thích với các bản game sau cần kiểm tra lại.
 
-**[📥 Tải mod 1.4.3](./linh_dien_quan_gia.zip)** · **[← Về danh sách mod](../README.md)**
+**[📥 Tải mod 1.4.3](./linh_dien_quan_gia.zip)** · **[📜 Dev-log](./Dev-log.md)** · **[← Về danh sách mod](../README.md)**
 
 > [!TIP]
 > **Cài bằng link (nên dùng):** trong game vào **Cấu hình → Mods → Cài mod**, dán link dưới vào ô "Dán link tới .zip / .js" rồi bấm **Cài**. Mod cài bằng link có nút **"Kiểm bản mới"** (mở mod trong danh sách Mods): có bản mới thì hiện nút **"Lên bản …"**, bấm là cập nhật, giữ nguyên tùy chọn.
@@ -111,9 +111,9 @@ Dục linh trận phụ thuộc tương quan phẩm trận với phẩm cây, ch
 
 Linh nông sẽ chăm lại các luống cũ chưa chín một lần sau thời gian làm việc tương ứng: Luyện Khí 1 năm, Trúc Cơ 2 năm, Kết Đan 3 năm, Nguyên Anh 4 năm, Hóa Thần 5 năm. Mức giảm áp dụng lên thời gian còn lại, không phải tính lại toàn bộ thời gian đã trôi qua.
 
-## VII-b. Sơn trang (từ 1.4.0)
+## VII-b. Sơn trang
 
-Ao, chuồng, chỗ ủ phải khai trước trong màn **Sơn trang** của game (động phủ → Sơn trang). Con giống thả ở Sơn trang của game, hoặc (từ 1.4.1) chọn ngay ở thẻ **Sơn trang** của mod: cá / linh cầm lấy trong **kho động phủ** (thiếu thì kho động phủ chính), thả từ xa được; nút **Rút về kho** đưa con về kho. Quản gia lo phần còn lại, sản vật cất vào **kho động phủ** (hoặc động phủ chính nếu đã chọn).
+Ao, chuồng, chỗ ủ phải khai trước trong màn **Sơn trang** của game (động phủ → Sơn trang). Con giống thả ở Sơn trang của game, hoặc chọn ngay ở thẻ **Sơn trang** của mod: cá / linh cầm lấy trong **kho động phủ** (thiếu thì kho động phủ chính), thả từ xa được; nút **Rút về kho** đưa con về kho. Quản gia lo phần còn lại, sản vật cất vào **kho động phủ** (hoặc động phủ chính nếu đã chọn).
 
 | Tài | Luyện Khí | Trúc Cơ | Kết Đan | Nguyên Anh | Hóa Thần |
 | --- | --- | --- | --- | --- | --- |
@@ -125,9 +125,8 @@ Ao, chuồng, chỗ ủ phải khai trước trong màn **Sơn trang** của gam
 - **Chuồng linh cầm**: một lứa mỗi năm (trứng gà, lông vịt, lông hạc), quản gia nhặt về kho, không rút ngắn.
 - Game chỉ giữ tối đa 3 ổ, đầy thì phần ra thêm mất. Quản gia đếm đủ số lứa nên **bế quan lâu cũng không mất**. Người chơi vẫn tự thu ở Sơn trang được, không bị cộng trùng.
 - **Ủ chế**: mỗi vò / chảo chọn một công thức và **số mẻ** (0 = ủ mãi, cứ đủ nguyên liệu là ủ). Mẻ xong thì cất vào kho rồi ủ lại ngay. Nguyên liệu lấy ở kho động phủ, **chỉ lấy phần vượt mức tích lũy / giữ giống** của linh nông. Mẻ người chơi tự ủ cũng được quản gia cất và ủ lại; chọn "Không ủ" thì chỉ cất.
-- **Việc vặt** (tưới, đuổi sâu, rắc cốc, vớt lá, bắt sâm oa): mỗi mùa quản gia làm từng việc với tỉ lệ tạp vụ, trượt thì việc đó mất. Từ 1.4.2 có hộp **Không nhận đồ** (chung mọi động phủ): tích món nào (Sơn Sâm, cá / trứng / lông thêm từ vớt lá, rắc cốc) thì quản gia vẫn làm việc nhưng bỏ đồ, không cất vào kho; ao / chuồng ra lứa đều vẫn thu.
+- **Việc vặt** (tưới, đuổi sâu, rắc cốc, vớt lá, bắt sâm oa): mỗi mùa quản gia làm từng việc với tỉ lệ tạp vụ, trượt thì việc đó mất. Có hộp **Không nhận đồ** (chung mọi động phủ): tích món nào (Sơn Sâm, cá / trứng / lông thêm từ vớt lá, rắc cốc) thì quản gia vẫn làm việc nhưng bỏ đồ, không cất vào kho; ao / chuồng ra lứa đều vẫn thu.
 - **Trụ sở đã bật "Giao đệ tử / người nhà chăm"** của game: quản gia để game lo linh điền (gieo, thu, tưới, đuổi sâu), chỉ lo ao, chuồng, ủ chế và việc vặt còn lại.
-- Người đã thuê từ bản cũ được roll bù dưỡng ngư và tạp vụ một lần khi lên 1.4.0.
 
 ## VIII. Nhiều động phủ và động phủ chính
 
@@ -168,48 +167,6 @@ Gói mod gồm mã `main.js` và cấu hình `mod.yaml`; không có tài nguyên
 - Không có thiết lập tự nâng cảnh giới linh nông theo người chơi.
 - Thời gian trôi dài vẫn cần đủ quỹ, giống và kho trống.
 - Khi định gỡ mod, nên thu hoạch và quản lý kho trước, sao lưu tiến độ; không mặc định linh nông và hiệu ứng đang hoạt động sẽ được hoàn nguyên.
-
-## XII. Cập nhật 1.4.3 (24/12/2026)
-
-- Sửa số năm còn lại của cây tự trồng ở động phủ có **Dục linh trận**: màn quản gia nay hiện đúng như màn Sơn trang của game (trước đây hiện dài hơn, vd 60 thay vì 42 năm). Chỉ sai số hiển thị, cây vẫn chín đúng hạn.
-- Sửa lỗi **chăm lại cây cũ** tính Dục linh trận hai lần, làm cây chín sớm hơn mức đúng. Cây đã được chăm lại từ bản trước giữ nguyên năm chín.
-
-### 1.4.2 (22/12/2026)
-
-- Thẻ **Sơn trang → Việc vặt** có hộp **Không nhận đồ** (chung mọi động phủ): chọn món không muốn nhận từ việc vặt (Sơn Sâm từ bắt sâm oa, cá / trứng / lông thêm từ vớt lá, rắc cốc). Quản gia vẫn làm việc nhưng bỏ đồ, kho không còn đầy "rễ cây". Ao / chuồng ra lứa đều vẫn thu như thường.
-
-### 1.4.1 (21/12/2026)
-
-- Thẻ **Sơn trang**: ô trống ở ao / chuồng có hộp chọn cá, linh cầm đang có trong kho động phủ (cả động phủ chính) và nút **Thả**; con đang nuôi có nút **Rút về kho**. Không lấy đồ trong túi.
-
-### 1.4.0 (21/12/2026)
-
-- **Đổi tên thành Động Phủ Quản Gia.** Vẫn là mod cũ (cùng id), cập nhật đè được, người đang thuê giữ nguyên.
-- Quản gia có thêm hai tài **dưỡng ngư** và **tạp vụ**; lo **ao linh ngư, chuồng linh cầm, ủ chế, việc vặt** của Sơn trang mới trong game. Thẻ mới **Sơn trang** trong màn quản lý.
-- Trụ sở giao đệ tử / người nhà chăm thì quản gia để game lo linh điền.
-- Luống quản gia gieo hiện đúng giai đoạn lớn trong Sơn trang của game.
-- Sửa lỗi hiếm: thu hoạch rơi đúng lúc sang năm thì có thể bỏ sót lương năm đó.
-
-### 1.3.2 (16/12/2026)
-
-- Sửa tiếp lỗi hộp **Thuê linh nông** tràn khung: cập nhật mod mà chưa tải lại trang thì giao diện vẫn dùng kiểu cũ; nay tự áp kiểu mới.
-- Nút "Tìm người khác" chuyển lên đầu hộp Thuê, không cần cuộn xuống cuối.
-
-### 1.3.1 (16/12/2026)
-
-- Sửa lỗi hộp **Thuê linh nông** tràn ra ngoài khung, che mất nút "Tìm người khác" và nút Đóng khi có nhiều ứng viên; hộp giờ cuộn được.
-
-### 1.3.0 (15/12/2026)
-
-- **Giao diện mới**: hàng chọn động phủ có chấm tình trạng, ba thẻ Tổng quan / Trồng gì / Động phủ chính, khung cách trồng gập được, hộp thuê dạng thẻ ứng viên, kéo thả ⠿ để đổi thứ tự cây trồng; tối ưu cho điện thoại dọc và ngang (chọn động phủ vuốt ngang, nút to dễ bấm, thanh Lưu dính đáy).
-- **Tích lũy trước**, mục tiêu riêng từng loại, **đủ thì ngừng**, **luôn giữ lại N cây**, **áp cài đặt cho mọi động phủ**, sửa danh sách từ xa, đổi thứ tự ưu tiên, báo trước khi quỹ sắp cạn, ghi lý do luống trống.
-- **Động phủ chính** thay cho cách "gom cây dư" cũ: cây thu hoạch về thẳng động phủ chính, thiếu giống thì lấy từ đó. Sửa lỗi một động phủ báo "thiếu giống" (một loại không bao giờ được trồng lại) dù nơi gom còn nhiều.
-- Giữ các sửa của 1.2.5 (nút Nạp quỹ ở màn Trận nhãn, số năm quỹ tính cả lương).
-
-### 1.2.5 (13/12/2026)
-
-- Sửa lỗi thuê linh nông xong không nạp được quỹ ở màn **Trận nhãn** (game đổi nút "Nạp" thành "Nạp quỹ"); nạp được kể cả khi chưa có trận.
-- Màn **Trận nhãn** hiện số năm quỹ còn đủ tính cả lương linh nông.
 
 ---
 

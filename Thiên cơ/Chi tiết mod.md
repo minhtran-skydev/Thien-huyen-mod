@@ -16,7 +16,7 @@
 > [!NOTE]
 > ZIP không ghi rõ số phiên bản game dùng khi phát triển. Cần xác nhận trước khi tuyên bố hỗ trợ một phiên bản game cụ thể. Ngày phát hành là ngày dự kiến công bố tại repository, không phải ngày tạo bản build; sửa lại nếu công bố vào ngày khác.
 
-**[📥 Tải mod 1.2.3](./thien_co.zip)** · **[← Về danh sách mod](../README.md)**
+**[📥 Tải mod 1.2.3](./thien_co.zip)** · **[📜 Dev-log](./Dev-log.md)** · **[← Về danh sách mod](../README.md)**
 
 > [!TIP]
 > **Cài bằng link (nên dùng):** trong game vào **Cấu hình → Mods → Cài mod**, dán link dưới vào ô "Dán link tới .zip / .js" rồi bấm **Cài**. Mod cài bằng link có nút **"Kiểm bản mới"** (mở mod trong danh sách Mods): có bản mới thì hiện nút **"Lên bản …"**, bấm là cập nhật, giữ nguyên tùy chọn.

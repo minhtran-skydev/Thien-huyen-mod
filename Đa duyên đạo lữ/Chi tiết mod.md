@@ -19,6 +19,8 @@ Sau một thời gian phát triển và làm lại nội dung, Đa Duyên Đạo
 
 > Bản 1.5.4 đã chạy thử trên game web 0.3.6e (bundle `index-BZeNQYOC.js`). Game có thể tự cập nhật; khả năng tương thích với các phiên bản khác cần được kiểm tra lại.
 
+**[📥 Tải mod 1.5.4](./da_duyen_dao_lu.zip)** · **[📜 Dev-log](./Dev-log.md)** · **[← Về danh sách mod](../README.md)**
+
 > [!TIP]
 > **Cài bằng link (nên dùng):** trong game vào **Cấu hình → Mods → Cài mod**, dán link dưới vào ô "Dán link tới .zip / .js" rồi bấm **Cài**. Mod cài bằng link có nút **"Kiểm bản mới"** (mở mod trong danh sách Mods): có bản mới thì hiện nút **"Lên bản …"**, bấm là cập nhật, giữ nguyên tùy chọn.
 >
@@ -114,6 +116,8 @@ Mỗi nhân vật có chỉ số Duyên riêng, phản ánh quá trình đồng 
 
 Duyên được tích lũy thông qua các sự kiện, nhiệm vụ, lựa chọn và hoạt động cùng nàng, từ đó mở ra những nội dung tình cảm mới.
 
+Cảnh thường nhật cho **+1 Duyên** mỗi lần xem, mỗi cảnh tối đa 3 lần trong một kiếp. Các cảnh thường nhật lặp lại của cùng một nàng cách nhau ít nhất 1 năm.
+
 Có hảo cảm cao chưa chắc đã có thể kết duyên. Mỗi mối nhân duyên đều cần được vun đắp qua hành trình riêng của cả hai.
 
 ### Hoà Hợp
@@ -122,7 +126,7 @@ Khi có nhiều đạo lữ, mối quan hệ giữa các nàng cũng trở thàn
 
 Các nàng có thể cùng nhau sinh hoạt, trò chuyện, giúp đỡ lẫn nhau và dần trở nên thân thiết thông qua những sự kiện chung.
 
-Không chỉ cần quan tâm đến tình cảm giữa ngươi và từng nàng, mà còn cần chăm lo đến mối quan hệ giữa các nàng với nhau.
+Không chỉ cần quan tâm đến tình cảm giữa ngươi và từng nàng, mà còn cần chăm lo đến mối quan hệ giữa các nàng với nhau. Duyên Sự Lục hiện Hoà Hợp của từng cặp khi cả hai nàng đã là đạo lữ.
 
 ### Rạn Nứt và Chia Ly
 
@@ -131,6 +135,13 @@ Việc kết thêm đạo lữ không phải lúc nào cũng nhận được s�
 Nếu Hoà Hợp không đủ, một mối nhân duyên có thể rạn nứt. Người chơi sẽ nhận được cảnh báo và có cơ hội hàn gắn trước khi quá muộn.
 
 Những lựa chọn trong giai đoạn này có thể quyết định một người sẽ ở lại hay rời đi.
+
+**Cách hàn gắn:** tới nơi nàng đang rạn nứt với ngươi ở, xem mục **Trước mắt**. Có ba cảnh nối nhau: "Chuyện chưa nói hết", "Ngồi lại cùng nhau", "Một lời hứa".
+
+- Cần Duyên hai nàng đủ 100, hảo cảm từ 90.
+- Hạn là hai năm, quá hạn thì chia ly.
+- Cảnh đầu ra sau khoảng 30 ngày, cảnh cuối sau cảnh thứ hai khoảng 60 ngày. Bế quan không tính ngày.
+- Cảnh cuối chỉ được trả lời một lần.
 
 Mod cũng có những sự kiện ẩn liên quan đến việc cứu vãn nhân duyên và những cuộc gặp gỡ sau chia ly.
 
@@ -197,7 +208,14 @@ Bổ sung tab **Duyên Sự Lục** trong màn hình Nhân vật, giúp người
 
 Cho phép xem lại các phân cảnh đã trải nghiệm, bao gồm cả những cảnh riêng, cảnh nhóm và Hậu Duyên.
 
-Người chơi có thể xem lại lời thoại, phóng to ảnh CG và ôn lại những kỷ niệm đã trải qua mà không làm thay đổi tiến độ hay nhận lại phần thưởng của sự kiện.
+Người chơi có thể xem lại lời thoại, phóng to ảnh CG và ôn lại những kỷ niệm đã trải qua mà không làm thay đổi tiến độ hay nhận lại phần thưởng của sự kiện. Cảnh rạn nứt, cứu vãn, chia ly nằm ở nhóm **Rạn nứt**, chỉ hiện những cảnh đã xem.
+
+### Lùi về mốc
+
+- Dùng được khi kiếp đang chơi đã viên mãn, hoặc là kiếp Hậu Duyên.
+- Chọn được: từ đầu truyện; trước cảnh ngỏ lòng, kết duyên; trước các ngã rẽ cốt truyện của Hoan Hoan, Mặc Diễm, Tuyết Ly; hoặc thử rạn nứt giữa hai nàng tự chọn.
+- Tu vi, đồ đạc, năm tháng, con cái giữ nguyên, các nàng vẫn là đạo lữ. Diệt sát hay chia ly khi chơi lại chỉ xảy ra trong truyện. Bấm **Trở về hiện tại** để lấy lại tiến độ cũ.
+- Mốc chỉ có khi đã chơi qua cảnh đó bằng bản mod có lưu mốc. Chưa có thì lùi về mốc sớm hơn rồi chơi lại tới đó.
 
 ---
 
@@ -252,97 +270,10 @@ Việc sử dụng tính năng chống ghen không đồng nghĩa với việc c
 - Có thể điều chỉnh thời gian chờ giữa các hồi truyện chính.
 - Có thể tắt sự kiện Duyên Thường Nhật khi Duyên đạt tối đa.
 - Có thể chỉnh tần suất Duyên Thường Nhật (×0 – ×3, 0 = tắt hẳn).
+- Cảnh thường nhật chưa xem ra trước (tắt được ở tùy chọn **Ưu tiên cảnh Thường nhật chưa xem**).
 - Khi đã hoàn thành Chuyện chính của cả bốn nàng ở kiếp trước, người chơi có thể lựa chọn bỏ qua chính tuyến ở kiếp sau và tiếp tục trải nghiệm Hậu Duyên.
 
 ---
-
-## 🆕 Cập nhật 1.5.4 (30/12/2026)
-
-- **Lùi về trước các ngã rẽ cốt truyện để chơi nhánh khác.** Nút **Lùi về mốc** có thêm mốc ngay trước năm cảnh:
-  - Kỷ Hoan Hoan: "Ước mơ nào ở phía trước";
-  - Mặc Diễm: "Vai trò trong liên minh", "Kế sách trong bóng tối";
-  - Phượng Tuyết Ly: "Băng tâm trước chân tướng", "Đạo do tâm sinh".
-- Mốc chỉ được lưu khi chơi qua cảnh từ bản này. Ai đã qua rồi thì lùi về mốc sớm hơn, chơi lại tới đó là có.
-- Vẫn như trước: phải viên mãn hoặc đang ở kiếp Hậu Duyên mới lùi được; tu vi, đồ đạc, năm tháng giữ nguyên; bấm **Trở về hiện tại** để lấy lại tiến độ cũ.
-- Cài bằng link: mở mod trong danh sách Mods → **Kiểm bản mới** → **Lên bản 1.5.4**. Save cũ dùng tiếp được.
-
-## Cập nhật 1.5.3 (29/12/2026)
-
-- **Sửa lỗi không hàn gắn được mối duyên rạn nứt.** Trước đây nếu một trong hai nàng là Phượng Tuyết Ly hoặc Mặc Diễm thì cảnh hoà giải không bao giờ mở, hết hai năm là chia ly. Save đang rạn nứt mà nàng chưa rời đi thì cập nhật xong là cứu được.
-  - Tới nơi nàng đang rạn nứt với ngươi ở, xem mục **Trước mắt**. Có ba cảnh nối nhau: "Chuyện chưa nói hết", "Ngồi lại cùng nhau", "Một lời hứa".
-  - Cần Duyên hai nàng đủ 100, hảo cảm từ 90. Cảnh đầu ra sau khoảng 30 ngày, cảnh cuối sau cảnh thứ hai khoảng 60 ngày. Bế quan không tính ngày. Cảnh cuối chỉ được trả lời một lần.
-  - Duyên Sự Lục không còn ghi "Đã trọn mối duyên" khi còn một mối đang rạn nứt.
-- **Cảnh thường nhật chưa xem ra trước.** Trước đây hay lặp lại vài cảnh đầu, ví dụ của Kỷ Hoan Hoan. Cảnh chưa xem vẫn ra được một lần dù Duyên đã đầy. Tắt được ở tùy chọn **Ưu tiên cảnh Thường nhật chưa xem**.
-- **Song tu ở mục đạo lữ có màn chuyển cảnh**, một nàng hay nhiều nàng đều có. Hộp kết quả hiện các CG đã mở, tu vi thêm và cặp nào vừa tăng Hoà hợp.
-- **Duyên Sự Lục hiện Hoà hợp giữa từng cặp** khi cả hai nàng đã là đạo lữ.
-- Cài bằng link: mở mod trong danh sách Mods → **Kiểm bản mới** → **Lên bản mới**. Save cũ dùng tiếp được.
-
-## Cập nhật 1.5.2 (29/12/2026)
-
-- **Cảnh thường nhật nay tăng Duyên:** mỗi lần xem được **+1**, mỗi cảnh tối đa 3 lần trong một kiếp. Cảnh chỉ xem được một lần thì +1. Chọn hoãn thì không cộng.
-- Cảnh đã xem từ trước không cộng bù. Cảnh lặp lại đã xem rồi còn được cộng 2 lần nữa.
-- Cài bằng link: mở mod trong danh sách Mods → **Kiểm bản mới** → **Lên bản mới**. Save cũ dùng tiếp được.
-
-## Cập nhật 1.5.1 (29/12/2026)
-
-- **Duyên Sự Lục chỉ đâu, cảnh hiện ở đó.** Trước đây có nơi tới rồi mà mục Trước mắt trống, ví dụ "Dạ yến" của Mặc Diễm ở U Hùng Sào. Giờ sào huyệt, linh mạch, khoáng mạch, quan ải và động phủ của ngươi đều mở được cảnh.
-- **Di tích đang đóng không phải đợi nữa:** việc khảo sát như "Dấu gốm bên lò" của Thanh Hoà làm được ngay, giống các cảnh truyện.
-- **Nàng đứng chờ khi có chuyện:** nàng đang đi lịch luyện mà có chuyện truyện chờ ngươi thì sẽ ở lại nơi đó. Các cảnh ngỏ lòng, kết duyên cũng vậy. Cảnh Hậu Duyên thì nàng vẫn đi lại như thường.
-- **Duyên Sự Lục nói rõ hơn:** đứng đúng chỗ mà chưa gặp được thì ghi lý do (phải vào thành, phải xem cảnh khác trước…). Việc nàng nhờ đã xong thì chỉ đúng nơi cần tới.
-- Cài bằng link: mở mod trong danh sách Mods → **Kiểm bản mới** → **Lên bản mới**. Save cũ dùng tiếp được.
-
-## Cập nhật 1.5.0 (28/12/2026)
-
-- **Lùi về mốc:** khi kiếp đang chơi đã viên mãn, hoặc là kiếp Hậu Duyên, Duyên Sự Lục có nút đưa riêng cốt truyện về một mốc cũ rồi chơi tiếp như thường:
-  - từ đầu truyện;
-  - ngay trước cảnh ngỏ lòng, kết duyên, hoặc ngã rẽ của Mặc Diễm;
-  - thử rạn nứt giữa hai nàng tự chọn, để chia ly hoặc cứu vãn.
-- **Không mất tiến độ:** tu vi, đồ đạc, năm tháng, con cái giữ nguyên, bốn nàng vẫn là đạo lữ. Diệt sát hay chia ly khi chơi lại chỉ xảy ra trong truyện. Bấm **Trở về hiện tại** để lấy lại tiến độ cũ.
-- **Kho hồi ức giữ mọi cảnh đã xem:** cảnh mới xem khi chơi lại vẫn còn sau khi trở về, bấm vào để đọc lại. Thêm nhóm **Rạn nứt** gồm cảnh rạn nứt, cứu vãn, chia ly và lời từ biệt, chỉ hiện những cảnh đã xem.
-- **Sửa lỗi kiếp sau không có Hậu Duyên:** kiếp mới bắt đầu lúc 12 tuổi nên game không cho nối đạo lữ. Giờ mod chờ tới 18 tuổi rồi tự nối lại. Kiếp đang chơi bị lỗi này mà chưa gặp nàng nào thì cũng được nối.
-- Nhân vật chưa đủ 18 tuổi thì cảnh tình cảm và tuyến Mặc Diễm chưa mở.
-- Mốc trước các cảnh lớn chỉ được lưu từ bản này. Ai viên mãn từ trước thì lúc đầu có "Từ đầu truyện" và "Thử rạn nứt".
-- Cài bằng link: mở mod trong danh sách Mods → **Kiểm bản mới** → **Lên bản mới**. Save cũ dùng tiếp được.
-
-## Cập nhật 1.4.9 (27/12/2026)
-
-- **Cảnh cầu tự trong Hậu Duyên chắc chắn có con.** Cảnh này chỉ có một lần, nên không còn bị hụt vì nàng đang bận, đang dưỡng thương hay vừa cầu tự. Muốn có thêm con thì dùng Cầu tự của game. Trường hợp vẫn không có: người chơi là nữ (game không cho hai người cùng giới), hoặc đã có tin vui.
-- **Cảnh phụ không còn che truyện chính.** Trước đây ở một nơi mỗi nàng chỉ hiện một cảnh, nên có khi cảnh tình cảm hay kết duyên của Thanh Hoà bị một cảnh phụ che mất. Nay truyện chính, tình cảm, đạo đồ và cảnh phụ hiện riêng.
-- **Các nàng luôn tới chỗ hẹn**, kể cả khi đang đi việc riêng hoặc làm việc cho mod khác. Tùy chọn "Vẫn gặp nàng khi mod khác đang giữ" đã bỏ vì nay lúc nào cũng gặp được.
-- **Bốn nàng không còn bị kéo vào chuyện không hợp thân phận** (vd Kỷ Hoan Hoan với "Vườn thuốc bị trộm"), và không còn dính sự kiện ly tán, phản bội của game.
-- **Bỏ giới hạn số đạo lữ** trong mục đạo lữ, danh sách mở nhẹ hơn khi có nhiều đạo lữ.
-- Cài bằng link: mở mod trong danh sách Mods → **Kiểm bản mới** → **Lên bản 1.4.9**. Save cũ dùng tiếp được.
-
-## Cập nhật 1.4.8 (27/12/2026)
-
-- **Sửa lỗi kẹt ở các trận trong cốt truyện** (vd "Đồng minh bất đắc dĩ" của Mặc Diễm): bấm Ra tay mà báo "Chưa mở được trận ở đây" khi cảnh giới của ngươi cao hơn Hóa Thần do cài mod thêm cảnh giới. Nay luôn có đối thủ để đánh; cảnh đang kẹt trong save cũ vẫn chờ ở "Trước mắt", cập nhật xong vào đánh tiếp được.
-- Trận vẫn không mở được vì lý do khác thì thông báo ghi rõ nguyên nhân, chụp lại gửi tác giả là tra được.
-- **Các nàng hiện ảnh toàn thân khi vào trận**, cả khi là đồng minh lẫn đối thủ, thay cho bóng mực chung của game.
-- Bổ sung API cho mod mở rộng (gồm phần của bản 1.4.7, không phát hành riêng).
-- Cài bằng link: mở mod trong danh sách Mods → **Kiểm bản mới** → **Lên bản 1.4.8**. Save cũ dùng tiếp được.
-
-## Cập nhật 1.4.6 (23/12/2026)
-
-- Mod mở rộng (đang thử) giờ mở được cảnh dài trong hộp hội thoại của Đa Duyên: chữ nhiều đoạn, bấm chữ để đi tiếp, tranh của mod đó chiếm trọn khung. Cốt truyện và các nàng của Đa Duyên không đổi.
-- Cài bằng link: mở mod trong danh sách Mods → **Kiểm bản mới** → **Lên bản 1.4.6**. Save cũ dùng tiếp được.
-
-## Cập nhật 1.4.5 (23/12/2026)
-
-- **Các nàng không còn chết oan.** Thanh Hoà, Kỷ Hoan Hoan, Mặc Diễm, Phượng Tuyết Ly (cả khi đã rời tuyến) không còn bỏ mạng vì gặp nạn, xung kích cảnh giới thất bại, bị kẻ khác hạ thủ hay các biến cố khác của thế giới. Thay vào đó nàng **trọng thương 15 năm**, nhật ký ghi "… nhưng may mắn giữ được mạng, đang trọng thương."
-- Nàng vẫn có thể ra đi khi **hết thọ nguyên**, hoặc khi **chính ngươi ra tay** (kể cả nhánh Diệt sát của Mặc Diễm).
-- Nàng đã mất từ trước trong save cũ không sống lại.
-- Cài bằng link: mở mod trong danh sách Mods → **Kiểm bản mới** → **Lên bản 1.4.5**. Save cũ dùng tiếp được.
-
-## Cập nhật 1.4.2 (16/12/2026)
-
-- Sửa lỗi có chuyện đang chờ (Duyên Sự Lục chỉ đường) mà tới nơi không gặp nàng, nàng cũng không tự tìm tới: xảy ra khi nàng đang bị mod khác giữ (vd được Vạn Bảo Các thuê). Nay vẫn gặp nàng như bình thường, không ảnh hưởng việc của mod kia.
-- Tùy chọn mới **Vẫn gặp nàng khi mod khác đang giữ** (mặc định bật). Tắt = luật cũ.
-- Cài bằng link: mở mod trong danh sách Mods → **Kiểm bản mới** → **Lên bản 1.4.2**. Save cũ dùng tiếp được.
-
-## Cập nhật 1.4.1 (16/12/2026)
-
-- Sửa lỗi một cảnh thường nhật (vd "Bánh Bao chạy trước") lặp lại quá nhiều: các cảnh thường nhật lặp lại của cùng một nàng nay cách nhau ít nhất 1 năm (trước đây mỗi cảnh tự tính giờ riêng nên Hoan Hoan gần như năm nào cũng tìm tới).
-- Tùy chọn mới **Tần suất Duyên Thường Nhật (×)** trong màn Mods: 1 = bình thường, 0,5 = gặp thưa gấp đôi, 0 = tắt hẳn. Không ảnh hưởng truyện chính, đạo đồ, Hoà hợp, Hậu Duyên.
 
 ---
 
@@ -350,7 +281,7 @@ Việc sử dụng tính năng chống ghen không đồng nghĩa với việc c
 
 **Trang game:** [Vạn Kiếp Tu Tiên](https://van-kiep-tu-tien.vuhaiquan2k1.workers.dev/)
 
-1. Tải xuống [file mod Đa Duyên Đạo Lữ 1.4.0](./da_duyen_dao_lu.zip).
+1. Tải xuống [file mod Đa Duyên Đạo Lữ](./da_duyen_dao_lu.zip).
 2. Mở Vạn Kiếp Tu Tiên.
 3. Vào **Cấu hình → Mods → Cài mod**.
 4. Chọn file ZIP vừa tải, không cần giải nén.
@@ -358,9 +289,16 @@ Việc sử dụng tính năng chống ghen không đồng nghĩa với việc c
 
 **Khuyến khích bắt đầu một kiếp mới để trải nghiệm trọn vẹn cốt truyện.** Nên sao lưu tiến độ trước khi cài hoặc cập nhật mod.
 
+### Điểm cần chú ý khi chơi
+
+- **Tuổi:** nhân vật chưa đủ 18 tuổi thì cảnh tình cảm và tuyến Mặc Diễm chưa mở. Ở kiếp Hậu Duyên, mod chờ tới 18 tuổi rồi tự nối lại đạo lữ.
+- **Bốn nàng không chết vì biến cố:** gặp nạn, đột phá thất bại hay bị kẻ khác hạ thủ thì nàng trọng thương 15 năm. Nàng vẫn có thể ra đi khi hết thọ nguyên, hoặc khi chính ngươi ra tay.
+- **Tìm nàng:** Duyên Sự Lục chỉ đâu thì cảnh hiện ở đó. Đứng đúng chỗ mà chưa gặp được thì có ghi lý do.
+- **Cảnh cầu tự trong Hậu Duyên** chỉ có một lần và chắc chắn có con, trừ khi người chơi là nữ hoặc đã có tin vui. Muốn có thêm con thì dùng Cầu tự của game.
+
 ### Lưu ý tương thích
 
-- Phiên bản game đối chiếu khi phát triển: **0.3.1**.
+- Phiên bản game đối chiếu khi phát triển: **0.3.6e**.
 - Các phiên bản game mới có thể thay đổi API hoặc cơ chế nội bộ khiến mod cần cập nhật.
 - Nếu dùng cùng mod Vạn Kiếp · Tiên Duyên, hãy kết đạo lữ với linh thú trước rồi mới kết thêm người khác. Khi có nhiều đạo lữ, sử dụng mục tương tác đạo lữ tại nơi chốn để song tu với linh thú.
 
@@ -384,4 +322,4 @@ Cảm ơn các đạo hữu đã quan tâm và ủng hộ Đa Duyên Đạo Lữ
 
 — **Thiên Huyên**
 
-[Quay lại trang giới thiệu](./README.md)
+[Quay lại trang giới thiệu](../README.md)

@@ -7,7 +7,7 @@
 | Mod | Phiên bản | Ngày phát hành | Bản game khi phát triển | Phân loại |
 | :--- | :---: | :---: | :---: | :---: |
 | [Đa Duyên Đạo Lữ](./%C4%90a%20duy%C3%AAn%20%C4%91%E1%BA%A1o%20l%E1%BB%AF/Chi%20ti%E1%BA%BFt%20mod.md) | **1.5.4** — V1 | 30/12/2026 | 0.3.6e | 🔞 NSFW / 18+ |
-| [Vạn Bảo Các](./V%E1%BA%A1n%20b%E1%BA%A3o%20c%C3%A1c/Chi%20ti%E1%BA%BFt%20mod.md) | **3.6.0** | 27/12/2026 | 0.3.5 | Kinh thương / quản lý |
+| [Vạn Bảo Các](./V%E1%BA%A1n%20b%E1%BA%A3o%20c%C3%A1c/Chi%20ti%E1%BA%BFt%20mod.md) | **3.7.0** | 30/12/2026 | 0.3.6e | Kinh thương / quản lý |
 | [Thiên Cơ Phù](./Thi%C3%AAn%20c%C6%A1/Chi%20ti%E1%BA%BFt%20mod.md) | **1.2.3** | 12/12/2026 | Chưa xác nhận | Đổi luật đột phá |
 | [Động Phủ Quản Gia](./Linh%20%C4%91i%E1%BB%81n%20qu%E1%BA%A3n%20gia/Chi%20ti%E1%BA%BFt%20mod.md) (tên cũ Linh Điền Quản Gia) | **1.4.3** | 24/12/2026 | 0.3.4 | Quản lý động phủ |
 | [Song Tu Vô Hạn](./Song%20tu%20v%C3%B4%20h%E1%BA%A1n/Chi%20ti%E1%BA%BFt%20mod.md) | **1.0.0** | 21/12/2026 | 0.3.4 | Đổi luật song tu |
@@ -37,20 +37,23 @@ Bản mở rộng hệ thống nhân duyên với bốn tuyến truyện độc 
 
 - [Giới thiệu mod](./%C4%90a%20duy%C3%AAn%20%C4%91%E1%BA%A1o%20l%E1%BB%AF/Chi%20ti%E1%BA%BFt%20mod.md)
 - [Thông tin chi tiết](./%C4%90a%20duy%C3%AAn%20%C4%91%E1%BA%A1o%20l%E1%BB%AF/Chi%20ti%E1%BA%BFt%20mod.md)
+- [Dev-log: các bản cập nhật](./%C4%90a%20duy%C3%AAn%20%C4%91%E1%BA%A1o%20l%E1%BB%AF/Dev-log.md)
 - [Thư mục phát hành](./%C4%90a%20duy%C3%AAn%20%C4%91%E1%BA%A1o%20l%E1%BB%AF/)
 
 ### 🏮 Vạn Bảo Các
 
-Xây dựng thương hội từ tiệm nhỏ đến nhiều chi nhánh; tự động mua bán, đấu giá, cầm đồ, xưởng chế tác ra món đủ hạng Hạ / Trung / Thượng, nhân sự, biến cố, người quen và di sản xuyên kiếp. **Từ 3.6.0** màn luyện chế của game dùng được nguyên liệu trong kho của Các. Chiêu bài 寶 đánh dấu tiệm trên bản đồ.
+Xây dựng thương hội từ tiệm nhỏ đến nhiều chi nhánh; tự động mua bán, đấu giá, cầm đồ, xưởng chế tác ra món đủ hạng Hạ / Trung / Thượng, nhân sự, biến cố, người quen và di sản xuyên kiếp. Chưởng quỹ tự điều phối hàng và lo việc nhỏ, Hộ viện giữ tiệm, Tiêu đầu đòi lại hàng bị cướp. Màn luyện chế của game dùng được nguyên liệu trong kho của Các. Chiêu bài 寶 đánh dấu tiệm trên bản đồ.
 
 - [Thông tin chi tiết](./V%E1%BA%A1n%20b%E1%BA%A3o%20c%C3%A1c/Chi%20ti%E1%BA%BFt%20mod.md)
-- [Tải ZIP 3.6.0](./V%E1%BA%A1n%20b%E1%BA%A3o%20c%C3%A1c/van_bao_cac.zip)
+- [Dev-log: các bản cập nhật](./V%E1%BA%A1n%20b%E1%BA%A3o%20c%C3%A1c/Dev-log.md)
+- [Tải ZIP 3.7.0](./V%E1%BA%A1n%20b%E1%BA%A3o%20c%C3%A1c/van_bao_cac.zip)
 
 ### ☯️ Thiên Cơ Phù
 
 Bốn loại phù và phù phương giúp khởi quẻ xem căn cơ nếu đột phá thành công, hoặc thôi diễn tìm thời điểm quẻ Thượng. Thôi diễn tiêu hao thọ nguyên và có rủi ro thiên khiển; mod đổi luật, Tỉ thí bị khóa.
 
 - [Thông tin chi tiết](./Thi%C3%AAn%20c%C6%A1/Chi%20ti%E1%BA%BFt%20mod.md)
+- [Dev-log: các bản cập nhật](./Thi%C3%AAn%20c%C6%A1/Dev-log.md)
 - [Tải ZIP 1.2.3](./Thi%C3%AAn%20c%C6%A1/thien_co.zip)
 
 ### 🌾 Động Phủ Quản Gia (tên cũ Linh Điền Quản Gia)
@@ -58,6 +61,7 @@ Bốn loại phù và phù phương giúp khởi quẻ xem căn cơ nếu đột
 Thuê quản gia trông động phủ. **Từ 1.4.0** quản gia lo cả Sơn trang mới của game: tự thu cá ở ao linh ngư (rút ngắn chu kỳ theo tài dưỡng ngư), nhặt trứng / lông ở chuồng (thả cá, linh cầm từ kho động phủ ngay trong màn mod), ủ rượu sao trà theo số mẻ đặt trước, làm việc vặt mỗi mùa (chọn được món không nhận, vd Sơn Sâm); bế quan lâu không mất phần ổ đầy. Linh điền như cũ: tự chăm linh điền, thu hoạch và gieo lại luân phiên, rút ngắn thời gian chín tối đa 80% khi kết hợp các hiệu ứng. Tích lũy theo mục tiêu, giữ lại giống, gom thu hoạch về một động phủ chính (thiếu giống thì lấy từ đó). Lương trả từ quỹ trận nhãn; hỗ trợ cung ứng linh dược cho xưởng Vạn Bảo Các.
 
 - [Thông tin chi tiết](./Linh%20%C4%91i%E1%BB%81n%20qu%E1%BA%A3n%20gia/Chi%20ti%E1%BA%BFt%20mod.md)
+- [Dev-log: các bản cập nhật](./Linh%20%C4%91i%E1%BB%81n%20qu%E1%BA%A3n%20gia/Dev-log.md)
 - [Tải ZIP 1.4.3](./Linh%20%C4%91i%E1%BB%81n%20qu%E1%BA%A3n%20gia/linh_dien_quan_gia.zip)
 
 ### 💞 Song Tu Vô Hạn
@@ -65,6 +69,7 @@ Thuê quản gia trông động phủ. **Từ 1.4.0** quản gia lo cả Sơn tr
 Bỏ hạn "5 năm mới song tu một lần": song tu với đạo lữ lúc nào cũng được. Chỉnh thời gian mỗi lần song tu ở màn Mods (0–5 năm, mặc định 1 năm như game). Áp cho song tu của game và Diên long đảo phượng của Đa Duyên Đạo Lữ; mod đổi luật, Tỉ thí bị khóa.
 
 - [Thông tin chi tiết](./Song%20tu%20v%C3%B4%20h%E1%BA%A1n/Chi%20ti%E1%BA%BFt%20mod.md)
+- [Dev-log: các bản cập nhật](./Song%20tu%20v%C3%B4%20h%E1%BA%A1n/Dev-log.md)
 - [Tải ZIP 1.0.0](./Song%20tu%20v%C3%B4%20h%E1%BA%A1n/song_tu_vo_han.zip)
 
 ### 💗 Hảo Cảm Thần Tốc
@@ -72,6 +77,7 @@ Bỏ hạn "5 năm mới song tu một lần": song tu với đạo lữ lúc n�
 Hảo cảm NPC tăng gấp 10 (chỉnh được 1–100 ở màn Mods): trò chuyện +1 thành +10, tặng quà, luận đạo, sự kiện cũng nhân theo; bị trừ thì như game. Trò chuyện, tặng quà không còn dừng ở 40 hảo cảm, kết bằng hữu không cần quen 5 năm (tắt được). Mod đổi luật, Tỉ thí bị khóa.
 
 - [Thông tin chi tiết](./H%E1%BA%A3o%20c%E1%BA%A3m%20th%E1%BA%A7n%20t%E1%BB%91c/Chi%20ti%E1%BA%BFt%20mod.md)
+- [Dev-log: các bản cập nhật](./H%E1%BA%A3o%20c%E1%BA%A3m%20th%E1%BA%A7n%20t%E1%BB%91c/Dev-log.md)
 - [Tải ZIP 1.0.1](./H%E1%BA%A3o%20c%E1%BA%A3m%20th%E1%BA%A7n%20t%E1%BB%91c/hao_cam_than_toc.zip)
 
 ### 👶 Cầu Tự Như Ý
@@ -79,6 +85,7 @@ Hảo cảm NPC tăng gấp 10 (chỉnh được 1–100 ở màn Mods): trò ch
 Tăng tỉ lệ có con khi Cầu tự với đạo lữ, chỉnh riêng từng cảnh giới ở màn Mods (vd Hóa Thần 3% thành 30%), và nới giới hạn tuổi cầu tự từ 40% lên 90% thọ nguyên (chỉnh được, có mức không giới hạn). Dùng chung được với Đa Duyên Đạo Lữ; mod đổi luật, Tỉ thí bị khóa.
 
 - [Thông tin chi tiết](./C%E1%BA%A7u%20t%E1%BB%B1%20nh%C6%B0%20%C3%BD/Chi%20ti%E1%BA%BFt%20mod.md)
+- [Dev-log: các bản cập nhật](./C%E1%BA%A7u%20t%E1%BB%B1%20nh%C6%B0%20%C3%BD/Dev-log.md)
 - [Tải ZIP 1.0.0](./C%E1%BA%A7u%20t%E1%BB%B1%20nh%C6%B0%20%C3%BD/cau_tu_nhu_y.zip)
 
 ### Kết hợp các mod

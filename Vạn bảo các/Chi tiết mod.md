@@ -1,22 +1,22 @@
-# 🏮 VẠN BẢO CÁC 3.6.0
+# 🏮 VẠN BẢO CÁC 3.7.0
 
 > Từ một tiệm nhỏ nơi thôn dã đến thương hội lưu danh vạn cổ.
 
 | Thông tin | Chi tiết |
 | --- | --- |
 | Game | Vạn Kiếp Tu Tiên |
-| Phiên bản mod | **3.6.0** |
-| Ngày phát hành tại repository | 27/12/2026 |
-| Phiên bản game đối chiếu | 0.3.5 |
+| Phiên bản mod | **3.7.0** |
+| Ngày phát hành tại repository | 30/12/2026 |
+| Phiên bản game đối chiếu | 0.3.6e |
 | Mod API | 1 |
 | Tác giả | Thiên Huyên |
-| Dung lượng ZIP | 7,606,144 byte |
+| Dung lượng ZIP | 7,613,752 byte |
 | Phân loại | Kinh thương / quản lý |
 
 > [!NOTE]
-> Bản 3.6.0 đã chạy thử trên bản web của game 0.3.5, ở cỡ màn máy tính và điện thoại. Chưa thử trên điện thoại thật.
+> Bản 3.7.0 đã chạy thử trên bản web của game 0.3.6e, ở cỡ màn máy tính và điện thoại. Chưa thử trên điện thoại thật.
 
-**[📥 Tải mod 3.6.0](./van_bao_cac.zip)** · **[← Về danh sách mod](../README.md)**
+**[📥 Tải mod 3.7.0](./van_bao_cac.zip)** · **[📜 Dev-log](./Dev-log.md)** · **[← Về danh sách mod](../README.md)**
 
 > [!TIP]
 > **Cài bằng link (nên dùng):** trong game vào **Cấu hình → Mods → Cài mod**, dán link dưới vào ô "Dán link tới .zip / .js" rồi bấm **Cài**. Mod cài bằng link có nút **"Kiểm bản mới"** (mở mod trong danh sách Mods): có bản mới thì hiện nút **"Lên bản …"**, bấm là cập nhật, giữ nguyên tùy chọn.
@@ -43,7 +43,7 @@ Mod còn có những biến cố kinh thương, tuyến người quen và di s�
 | Nguyên Anh | 4 | Như trên |
 | Hóa Thần | 5 | Như trên |
 
-Tiệm đầu là tiệm chính; các tiệm sau là chi nhánh. Có thể truy cập bằng mục **Vạn Bảo Các** tại nơi chốn hoặc tab **Cửa hàng** trong màn Nhân vật. Bản đồ có chiêu bài 寶 đánh dấu tiệm (giữ nguyên cỡ khi thu phóng, vẫn hiện khi game ẩn bớt địa điểm) và nút xem vị trí.
+Tiệm đầu là tiệm chính; các tiệm sau là chi nhánh. Có thể truy cập bằng khung **Vạn Bảo Các** nằm trên cùng màn nơi chốn hoặc tab **Cửa hàng** trong màn Nhân vật. Bản đồ có chiêu bài 寶 đánh dấu tiệm (giữ nguyên cỡ khi thu phóng, vẫn hiện khi game ẩn bớt địa điểm) và nút xem vị trí.
 
 | Nơi mở | Phí niêm yết mặc định (linh thạch) | Phí tiệm đầu khi bật hỗ trợ 90% |
 | --- | ---: | ---: |
@@ -59,7 +59,7 @@ Mỗi kiếp có hỗ trợ 90% phí mở tiệm đầu tiên, và phí nấc đ
 - **Gửi bán:** gửi hàng ở tiệm bất kỳ, đặt giá và bán dần theo nhu cầu tại chợ địa phương. Giá thông thường trong khoảng 60–100% giá gốc; giá bán ảnh hưởng tốc độ tiêu thụ. Có công cụ đặt giá hàng loạt.
 - **Luân chuyển hàng:** chi nhánh thiếu hàng có thể lấy từ kho chính; dư hàng thì chuyển về. Nguồn hàng, nhu cầu, uy tín và địa điểm ảnh hưởng kết quả.
 - **Thu mua:** khách tới bán vật phẩm với mức giá thu 40–70%; tiệm xét vốn và khả năng bán có lời. Uy danh cao mở nguồn hàng phẩm cấp cao hơn. Đồ thu mua vào kho có thể xem hoặc lấy.
-- **Buôn đặc sản:** tùy chọn mua rẻ ở chợ nơi có tiệm và vận chuyển tới chi nhánh xa để bán. Có rủi ro cướp hàng; có thể thuê hộ vệ và truy đuổi khi tới nơi.
+- **Buôn đặc sản:** tùy chọn mua rẻ ở chợ nơi có tiệm và vận chuyển tới chi nhánh xa để bán. Có rủi ro cướp hàng; có thể thuê hộ vệ, để Tiêu đầu đòi lại hoặc tự truy đuổi khi tới nơi.
 - **Ký gửi mua:** đặt nhu cầu, giá trần và tích lũy hàng dài hạn thay vì bán. Người chơi chọn kho nhận hàng.
 - **Treo giá:** tu sĩ có thể mang đến món Tiên/Thần và đồ ngự linh được đặt mua. Đồ ngự linh phẩm thấp có thể được mang tới theo lô, giúp gom các món khó tìm.
 
@@ -74,6 +74,7 @@ Tiền thuê và sửa tiệm bị giới hạn theo doanh thu năm; không bán
 - Tìm vật phẩm ở các kho từ Tổng quan; tích trữ cả nguyên liệu Tiên/Thần theo cơ chế của Các.
 - Đơn đặt hàng đến từ quý nhân, tông môn, quan phủ hoặc thương đoàn; có mức Dễ, Vừa, Khó.
 - Dùng nút **Gom cho đơn** để chuẩn bị vật phẩm. Khi giao tay, hệ thống có thể lấy thêm phần thiếu từ túi người chơi (không tính món khóa). Đơn nhận cả đồ tự luyện có hạng và pháp khí tự luyện; đồ hạng Thượng chỉ bị lấy khi bấm **Giao cả đồ hạng Thượng**.
+- Một số đơn đòi đúng hạng Thượng của món xưởng chế được: số món ít hơn, thưởng tính theo giá hạng Thượng, hạng khác không giao thay được.
 - Chưởng quỹ có thể hỗ trợ tự nhận đơn theo cơ chế nhân sự.
 
 ## V. Uy danh, uy tín và Đấu giá hội
@@ -108,7 +109,7 @@ Thuê đan sư, phù sư, khí sư, trận sư với cấp nghề từ Đồ t�
 
 Thợ có thể sử dụng phương họ đã biết, phương người chơi đã học hoặc quyển phương gửi trong xưởng, miễn đúng nghề và đủ bậc. Giao việc theo số mẻ hoặc liên tục, chuẩn bị nguyên liệu và linh thạch cần thiết.
 
-### Hạng của món thợ làm ra (từ bản 3.6.0)
+### Hạng của món thợ làm ra
 
 Mẻ thành cho ra món hạng Hạ, Trung hoặc Thượng. Món càng thấp hơn sức thợ thì càng dễ ra Thượng:
 
@@ -124,14 +125,14 @@ Mẻ thành cho ra món hạng Hạ, Trung hoặc Thượng. Món càng thấp h
 
 Thợ có dòng **Thượng thủ** ra Thượng nhiều hơn nữa. Hộp **Giao việc** ghi sẵn tỉ lệ hạng của từng phương. Mức giữ kho tính chung cả ba hạng. Món game không chia hạng thì chỉ có thành hoặc hỏng.
 
-### Tự luyện chế bằng nguyên liệu của Các (từ bản 3.6.0)
+### Tự luyện chế bằng nguyên liệu của Các
 
 - **Màn luyện chế của game**, mở ở đâu cũng tính cả kho tổng và Bảo khố. Đốt lò lấy trong túi trước, thiếu mới lấy kho tổng rồi tới Bảo khố. Phần kho tổng đang giữ cho đơn hàng thì không lấy. Nâng cấp và phân giải vẫn chỉ dùng đồ trong túi.
 - **Lò riêng**: đứng ở tiệm có xưởng, bấm **Vào lò riêng luyện chế** ở khung nơi chốn, hoặc vào **Chế tác → Xưởng**. Nơi kín nên không có mùi đan. Xưởng cho mượn lò Huyền phẩm; đeo lò tốt hơn thì dùng lò của bạn. Vẽ phù và khắc trận vẫn cần bút của mình.
 
-### Điểm mới ở bản 3.5.9
+### Thứ tự chế tác
 
-Mỗi thợ được chọn **thứ tự chế tác riêng**, không còn dùng một thiết lập chung:
+Mỗi thợ có **thứ tự chế tác riêng**:
 
 | Chế độ | Cách hoạt động |
 | --- | --- |
@@ -140,23 +141,48 @@ Mỗi thợ được chọn **thứ tự chế tác riêng**, không còn dùng 
 
 Có thể chọn nhiều phương, dùng nút lên/xuống đổi thứ tự. Số mẻ 0 nghĩa là liên tục, ưu tiên duy trì lượng tồn kho phù hợp thay vì sản xuất vô hạn một món.
 
-### Sửa lỗi ở bản 3.5.11
-
-- Mục **Chức vụ** làm mới ngay sau khi Giao hoặc Cho nghỉ (trước đây vẫn hiện nội dung cũ dù đã giao chức thành công).
-- Sửa hộp **gửi đấu giá hàng loạt** cho cả túi và kho tổng; danh sách tự làm mới khi gửi hoặc rút lô.
-
-### Sáu chức vụ quản lý
+### Bảy chức vụ quản lý
 
 | Chức vụ | Vai trò chính |
 | --- | --- |
-| Chưởng quỹ | Quản lý từng tiệm, tăng sức bán; hỗ trợ đấu giá và đơn hàng |
+| Chưởng quỹ | Quản lý từng tiệm, tăng sức bán, điều phối hàng, lo việc nhỏ quá hạn; hỗ trợ đấu giá và đơn hàng |
+| Hộ viện | Mỗi tiệm một người, đuổi côn đồ, trộm và ma tu |
 | Giám bảo sư | Thu mua có lợi hơn, hạn chế hàng giả |
 | Đấu giá sư | Cải thiện mức giá tranh mua lô đấu giá |
-| Tiêu đầu | Giảm nguy cơ đoàn hàng bị cướp |
+| Tiêu đầu | Giảm nguy cơ đoàn hàng bị cướp, đòi lại hàng đã mất |
 | Trướng phòng | Giảm thuê và phí sửa tiệm |
 | Tổng quản xưởng | Giảm mẻ hỏng, tăng kinh nghiệm thợ |
 
 Khách, thợ và người giữ chức là NPC của game. Có cơ chế huấn luyện người nhà, linh vật, ưu khuyết điểm, tiền lương, nghỉ việc, bị lôi kéo hoặc qua đời. Không nên giao quyền quản lý cho người có hiềm khích hoặc tâm địa hiểm mà không theo dõi.
+
+### Chưởng quỹ tự lo tiệm
+
+Mỗi Chưởng quỹ lo tiệm của mình, mỗi năm một lần. Năm đầu chỉ báo trước, năm sau mới làm. Mặc định bật, tắt ở **Cơ nghiệp → Các tiệm**.
+
+| Trình độ | Rút hàng ế về kho tổng | Lấy hàng kho tổng ra bán |
+| --- | --- | --- |
+| Kém | Sau 2 năm ế liền | 3 năm một lần, 2 loại |
+| Khá | Ngay năm ế | 2 năm một lần, 5 loại |
+| Giỏi | Ngay năm ế, rút cả hàng bán dưới vốn | Mỗi năm, 10 loại |
+
+- Trình độ tùy cảnh giới và tính nết của người giữ chức.
+- Chỉ lấy món bán có lời từ 10% trở lên. Món chưa từng đặt giá thì chỉ lấy tới Địa phẩm (chỉnh được).
+- Không đụng tới Bảo khố, hàng giữ cho đơn, nguyên liệu xưởng đang dùng, nhóm hàng đã khóa và món bạn tự ngừng bán.
+- Biến cố nhỏ hoặc vụ đối thủ bạn để quá hạn thì Chưởng quỹ của tiệm đó xử lý thay, có thể tốn quỹ. Chuỗi nhiều chặng, chí bảo, cầm đồ và chuyện người quen vẫn chờ bạn.
+
+> [!IMPORTANT]
+> Món không muốn bán thì cất vào **Bảo khố**. Hàng để ở kho tổng có thể được Chưởng quỹ đem ra bán.
+
+### Hộ viện
+
+- Tự đuổi côn đồ phá tiệm. Gặp trộm hoặc ma tu thì có thêm lựa chọn để Hộ viện lo.
+- Cảnh giới càng cao càng dễ thắng. Thua thì dưỡng thương 1–2 năm, không chết.
+- Tán tu sa cơ có thể giữ lại làm Hộ viện khi tiệm chưa có ai.
+
+### Tiêu đầu đòi hàng bị cướp
+
+- Toán cướp có cảnh giới ngẫu nhiên, không cao hơn bạn. Tiêu đầu ngang hoặc cao hơn chúng thì tự đòi lại đủ hàng.
+- Tiêu đầu yếu hơn, hoặc chưa có Tiêu đầu, thì có thông báo để bạn tự đuổi trước hạn. Quá hạn thì mất hàng.
 
 ### Kết hợp Linh Điền Quản Gia
 
@@ -211,6 +237,7 @@ Gói mod có **93 tệp hình ảnh**, gồm tranh biến cố, tranh tiệm và
 | Giảm độ khó giao chiến tới Kết Đan | Bật |
 | Hỗ trợ phí lần đầu | Bật |
 | Luyện chế dùng nguyên liệu trong kho | Bật |
+| Chưởng quỹ điều phối hàng, lo việc nhỏ quá hạn (ở Cơ nghiệp → Các tiệm) | Bật |
 | Thông báo | Bật; trên giữa; tự ẩn sau 7 giây |
 | Dấu tiệm trên bản đồ | Chiêu bài + vòng vàng (có thể chọn chỉ vòng hoặc tắt) |
 
@@ -218,67 +245,8 @@ Có thể tùy chỉnh loại thông báo (kết toán, biến cố, tiệm/th�
 
 Khuyến nghị: bắt đầu bằng tiệm nhỏ, giữ vốn lưu động, kiểm tra kho và sổ sách sau các kỳ bế quan dài, đừng bỏ qua việc có hạn ở Trước mắt. Bảo khố phù hợp để giữ món quý không muốn xưởng hoặc đơn hàng sử dụng. Khi bạn tự luyện chế, nguyên liệu trong Bảo khố vẫn được dùng tới; không muốn thì tắt **Luyện chế dùng nguyên liệu trong kho**.
 
-## XIII. Cập nhật 3.6.0 (27/12/2026)
-
-- **Thợ xưởng ra món có hạng** Hạ / Trung / Thượng. Thợ bậc cao chế món thấp thì dễ ra Thượng (bảng ở mục VII).
-- **Luyện chế dùng được đồ trong Các**: màn luyện chế của game tính cả kho tổng và Bảo khố, không cần về tiệm lấy đồ.
-- **Lò riêng** ở tiệm có xưởng: nơi kín, có sẵn lò Huyền phẩm cho mượn.
-- **Đơn đòi hạng Thượng**: một số đơn hàng đòi đúng hạng Thượng của món xưởng chế được. Số món ít hơn, thưởng tính theo giá hạng Thượng, hạng khác không giao thay được.
-- Đứng ở nơi có tiệm thì khung **Vạn Bảo Các** nằm trên cùng màn nơi chốn, trước mục Trước mắt, vào là thấy nút **Vào tiệm**.
-
-### Bản trước: 3.5.13 (25/12/2026)
-
-Đang dùng 3.5.11 thì bản này gồm luôn mọi sửa lỗi của 3.5.12 (xem mục Bản trước bên dưới).
-
-**Gói thuốc giấy xanh dễ gặp hơn**
-
-- Trước đây chỉ khách cũ của tiệm mới gửi nên gần như không ai gặp. Giờ mọi người đã quen đều gửi được khi có người thân hoặc bạn đang trọng thương, ưu tiên đan sư rồi tới khách cũ.
-- Gói luôn đi kèm một đơn đặt hàng cần linh dược, và hai gói cách nhau ít nhất 10 năm. Đơn cần linh dược không nhiều nên đây vẫn là chuyện hiếm.
-
-**Nữ tán tu dành dụm mua pháp bảo**
-
-- Nàng chưa đủ tiền mua món đã nhờ giữ thì mỗi năm để dành thêm, lâu nhất 10 năm là đủ, miễn món còn ở quầy. Giá giữ như lúc hẹn; bạn hạ mức giá bán của món đó thì nàng cũng được giảm.
-- Đủ tiền thì có thông báo, bạn tới tiệm mở **Trước mắt** để bán. Thẻ người và sổ khách ghi nàng đã để dành được bao nhiêu.
-
-**Sửa lỗi**
-
-- Tiệm bày cả nghìn loại hàng vẫn có thể bị game nhắc `modData … KB` ở bản 3.5.12. Giờ bảng hàng cũng được xếp gọn khi cần: tiệm thử với 1.520 loại hàng giảm từ khoảng 87.000 xuống dưới 22.000 ký tự, không mất món nào.
-- Cảnh chọn pháp bảo và tiếng gõ cửa sau hiện đủ hội thoại và đoạn kết, không còn đóng ngay khi bấm.
-- Nút lựa chọn dài tự xuống dòng, không còn bị cắt chữ.
-- Tiệm sử không ghi lặp dòng về gói thuốc.
-
 > [!IMPORTANT]
-> Đã chơi bằng 3.5.13 thì đừng mở lại save bằng bản cũ hơn. Bản 3.5.11 sẽ hiện thiếu nhật ký, sổ khách, bảng giá và cất hàng đang bày về kho tổng. Tiệm có cả nghìn loại hàng thì 3.5.11 tạm không thấy hàng, còn 3.5.12 báo phải cập nhật. Cập nhật lại lên 3.5.13 thì dữ liệu hiện đủ như trước.
-
-### Bản trước: 3.5.12 (25/12/2026)
-
-Sửa các lỗi phát sinh khi game lên 0.3.5 và một số lỗi có từ trước.
-
-**Hai lỗi người chơi báo**
-
-- **Dữ liệu lưu quá lớn** (nhật ký mod báo `modData … KB, nên giữ dưới 64 KB`): khi dữ liệu dài, nhật ký, Tiệm sử, sổ khách và bảng giá được nén lại. Save chơi lâu giảm còn khoảng một phần ba, không mất mục nào. Sau khi cập nhật, dữ liệu tự nhỏ lại ở lần thao tác với tiệm hoặc lần kết toán năm đầu tiên.
-- **Game tự tắt mod** (nhật ký mod báo `Lỗi ở hiệu ứng van_bao_cac_… : ctx chỉ đọc`): đã sửa.
-
-**Người quen chốn cũ**
-
-- Người quen ở hoang dã, linh mạch, di tích giờ hiện ở **Trước mắt**. Người ở trong bí cảnh đang đóng thì bấm gặp từ khung Vạn Bảo Các.
-- Tuyến nữ tán tu không còn kẹt khi nàng lên Nguyên Anh, hoặc khi nàng giữ món đắt quá túi tiền. Đan chừa cho nàng không bị chở sang tiệm khác bán.
-- Cảnh nàng hỏi về chuyến hàng sắp đi và các đoạn sau đó giờ hiện được (trước đây gần như không bao giờ ra). Cảnh này có khi bạn gửi hàng từ kho tổng lúc đang đứng ở tiệm gửi.
-- Cảnh **Ghé thăm cùng nhau** trong chuyện gói thuốc hiện được cả khi hai người ở khác nơi.
-- Hai người quen ở cùng một nơi không còn bị lẫn tên trong hội thoại.
-
-**Buôn bán và đi lại**
-
-- Đơn đặt hàng nhận đồ tự luyện có hạng và pháp khí tự luyện.
-- Truyền tống tới nơi có cổng thu phí thì dừng ở cổng, không vào thẳng trong thành.
-- Độ ế của chợ, trận truyền tống của phe thù địch và bậc nghề của thợ tính đúng theo game mới.
-- Bảng giá tự dọn những mã không còn dùng. Khối **Vào tiệm** cập nhật số ngay.
-
-### Bản trước: 3.5.11 (15/12/2026)
-
-- **Chiêu bài trên bản đồ**: nơi có tiệm treo biển sơn son chữ **寶** trên cột gỗ, quanh icon thành là vòng vàng đôi đính ngọc. Kéo xa vẫn nổi rõ như động phủ, giữ nguyên cỡ khi thu phóng, vẫn hiện cả khi bật giới hạn "Địa điểm quanh mình".
-- Tiệm chính biển to, đỉnh cột treo đồng tiền vàng; chi nhánh biển nhỏ; tiệm tạm ngừng vì loạn biển xám viền đỏ. Chiêu bài nằm phía trên bên trái, không đè cờ động phủ của game.
-- Tùy chọn mới **Dấu tiệm trên bản đồ**: chiêu bài + vòng vàng / chỉ vòng vàng / tắt.
+> Đã chơi bằng bản mới thì đừng mở lại save bằng bản 3.5.12 trở xuống: nhật ký, sổ khách, bảng giá và hàng đang bày có thể hiện thiếu. Cập nhật lại lên bản mới nhất thì dữ liệu hiện đủ như trước.
 
 ---
 

@@ -13,7 +13,7 @@
 | Dung lượng ZIP | 2,291 byte |
 | Phân loại | Đổi luật song tu |
 
-**[📥 Tải mod 1.0.0](./song_tu_vo_han.zip)** · **[← Về danh sách mod](../README.md)**
+**[📥 Tải mod 1.0.0](./song_tu_vo_han.zip)** · **[📜 Dev-log](./Dev-log.md)** · **[← Về danh sách mod](../README.md)**
 
 > [!TIP]
 > **Cài bằng link (nên dùng):** trong game vào **Cấu hình → Mods → Cài mod**, dán link dưới vào ô "Dán link tới .zip / .js" rồi bấm **Cài**. Mod cài bằng link có nút **"Kiểm bản mới"** (mở mod trong danh sách Mods): có bản mới thì hiện nút **"Lên bản …"**, bấm là cập nhật, giữ nguyên tùy chọn.

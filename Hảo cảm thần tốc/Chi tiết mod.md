@@ -13,7 +13,7 @@
 | Dung lượng ZIP | 2,147 byte |
 | Phân loại | Đổi luật hảo cảm |
 
-**[📥 Tải mod 1.0.1](./hao_cam_than_toc.zip)** · **[← Về danh sách mod](../README.md)**
+**[📥 Tải mod 1.0.1](./hao_cam_than_toc.zip)** · **[📜 Dev-log](./Dev-log.md)** · **[← Về danh sách mod](../README.md)**
 
 > [!TIP]
 > **Cài bằng link (nên dùng):** trong game vào **Cấu hình → Mods → Cài mod**, dán link dưới vào ô "Dán link tới .zip / .js" rồi bấm **Cài**. Mod cài bằng link có nút **"Kiểm bản mới"** (mở mod trong danh sách Mods): có bản mới thì hiện nút **"Lên bản …"**, bấm là cập nhật, giữ nguyên tùy chọn.
@@ -54,13 +54,6 @@ Mod đổi luật: khi bật, **Tỉ thí bị khóa**.
 - Hảo cảm trong mod [Đa Duyên Đạo Lữ](../%C4%90a%20duy%C3%AAn%20%C4%91%E1%BA%A1o%20l%E1%BB%AF/Chi%20ti%E1%BA%BFt%20mod.md) cộng qua cùng cách của game cũng được nhân; giới hạn riêng theo cốt truyện của Đa Duyên không đổi.
 - Vài sự kiện hiếm đặt thẳng số hảo cảm nên không được nhân.
 - Mod can thiệp mã bên trong game: game cập nhật có thể làm mod ngừng chạy.
-
----
-
-## 🔄 Cập nhật
-
-- **1.0.1 (28/12/2026)**: đối chiếu với game 0.3.5l, hết dòng cảnh báo "Bản game mới đã sửa … doiHaoCam mà mod này thay". Cách tính hảo cảm không đổi.
-- **1.0.0 (24/12/2026)**: bản đầu.
 
 ---
 

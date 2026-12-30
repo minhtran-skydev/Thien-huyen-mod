@@ -13,7 +13,7 @@
 | Dung lượng ZIP | 3,541 byte |
 | Phân loại | Đổi luật cầu tự |
 
-**[📥 Tải mod 1.0.0](./cau_tu_nhu_y.zip)** · **[← Về danh sách mod](../README.md)**
+**[📥 Tải mod 1.0.0](./cau_tu_nhu_y.zip)** · **[📜 Dev-log](./Dev-log.md)** · **[← Về danh sách mod](../README.md)**
 
 > [!TIP]
 > **Cài bằng link (nên dùng):** trong game vào **Cấu hình → Mods → Cài mod**, dán link dưới vào ô "Dán link tới .zip / .js" rồi bấm **Cài**. Mod cài bằng link có nút **"Kiểm bản mới"** (mở mod trong danh sách Mods): có bản mới thì hiện nút **"Lên bản …"**, bấm là cập nhật, giữ nguyên tùy chọn.
@@ -60,12 +60,6 @@ Mod đổi luật: khi bật, **Tỉ thí bị khóa**.
 
 - Dùng chung được với [Đa Duyên Đạo Lữ](../%C4%90a%20duy%C3%AAn%20%C4%91%E1%BA%A1o%20l%E1%BB%AF/Chi%20ti%E1%BA%BFt%20mod.md): cầu tự thường theo số đặt ở mod này, cảnh cầu tự trong cốt truyện vẫn chắc có con. Màn Mods sẽ ghi **"Mod đè nhau: 1 cặp"** giữa hai mod; hai bên vẫn chạy nối nhau, thứ tự nào cũng được.
 - Mod can thiệp mã bên trong game: game cập nhật có thể làm mod ngừng chạy.
-
----
-
-## 🔄 Cập nhật
-
-- **1.0.0 (28/12/2026)**: bản đầu.
 
 ---
 
