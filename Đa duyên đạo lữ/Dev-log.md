@@ -9,6 +9,14 @@
 
 ---
 
+## 1.5.5 (30/12/2026)
+
+- **Lùi về mốc nay có sẵn đủ 15 mốc.** Trước đây mốc chỉ có khi bạn chơi qua cảnh đó bằng bản mới, nên ai xem hết từ trước mở ra thấy trống. Giờ chỉ cần viên mãn hoặc đang ở kiếp Hậu Duyên là chọn được ngay.
+- **Chỉ lùi truyện của một nàng.** Chọn mốc của nàng nào thì truyện của nàng ấy lùi lại, các nàng khác giữ nguyên, không phải chơi lại cảnh của họ. Danh sách mốc chia theo từng nàng.
+- Mốc chưa từng lưu thì Duyên và các lựa chọn trước cảnh đó được đặt sẵn. Mốc đã lưu thì theo đúng lần bạn đã chơi.
+- Kết duyên lại với nàng vừa lùi về không gây rạn nứt với các nàng khác. Muốn xem rạn nứt thì dùng mục **Thử rạn nứt**.
+- Trong lần chơi lại, cảnh Hậu Duyên riêng của nàng ấy cũng tính là chưa xem. Bấm **Trở về hiện tại** là lấy lại đúng tiến độ cũ.
+
 ## 1.5.4 (30/12/2026)
 
 - **Lùi về trước các ngã rẽ cốt truyện để chơi nhánh khác.** Nút **Lùi về mốc** có thêm mốc ngay trước năm cảnh:

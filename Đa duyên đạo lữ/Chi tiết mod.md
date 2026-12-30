@@ -1,4 +1,4 @@
-# 🌸 ĐA DUYÊN ĐẠO LỮ 1.5.4
+# 🌸 ĐA DUYÊN ĐẠO LỮ 1.5.5
 
 > ⚠️ **NSFW / 18+:** Mod có chứa nội dung và hình ảnh dành cho người trưởng thành (18+). Vui lòng cân nhắc trước khi trải nghiệm.
 
@@ -10,16 +10,16 @@ Sau một thời gian phát triển và làm lại nội dung, Đa Duyên Đạo
 | --- | --- |
 | Game | Vạn Kiếp Tu Tiên |
 | Tên mod | Đa Duyên Đạo Lữ |
-| Phiên bản mod | **1.5.4** |
+| Phiên bản mod | **1.5.5** |
 | Phiên bản game đối chiếu khi phát triển | **0.3.6e** |
 | Mod API | 1 |
 | Tác giả | Thiên Huyên |
 | Dung lượng | Khoảng 63,5 MB |
 | Nhãn nội dung | NSFW / 18+ |
 
-> Bản 1.5.4 đã chạy thử trên game web 0.3.6e (bundle `index-BZeNQYOC.js`). Game có thể tự cập nhật; khả năng tương thích với các phiên bản khác cần được kiểm tra lại.
+> Bản 1.5.5 đã chạy thử trên game web 0.3.6f (bundle `index-CGVqG59T.js`). Game có thể tự cập nhật; khả năng tương thích với các phiên bản khác cần được kiểm tra lại.
 
-**[📥 Tải mod 1.5.4](./da_duyen_dao_lu.zip)** · **[📜 Dev-log](./Dev-log.md)** · **[← Về danh sách mod](../README.md)**
+**[📥 Tải mod 1.5.5](./da_duyen_dao_lu.zip)** · **[📜 Dev-log](./Dev-log.md)** · **[← Về danh sách mod](../README.md)**
 
 > [!TIP]
 > **Cài bằng link (nên dùng):** trong game vào **Cấu hình → Mods → Cài mod**, dán link dưới vào ô "Dán link tới .zip / .js" rồi bấm **Cài**. Mod cài bằng link có nút **"Kiểm bản mới"** (mở mod trong danh sách Mods): có bản mới thì hiện nút **"Lên bản …"**, bấm là cập nhật, giữ nguyên tùy chọn.
@@ -215,7 +215,8 @@ Người chơi có thể xem lại lời thoại, phóng to ảnh CG và ôn l�
 - Dùng được khi kiếp đang chơi đã viên mãn, hoặc là kiếp Hậu Duyên.
 - Chọn được: từ đầu truyện; trước cảnh ngỏ lòng, kết duyên; trước các ngã rẽ cốt truyện của Hoan Hoan, Mặc Diễm, Tuyết Ly; hoặc thử rạn nứt giữa hai nàng tự chọn.
 - Tu vi, đồ đạc, năm tháng, con cái giữ nguyên, các nàng vẫn là đạo lữ. Diệt sát hay chia ly khi chơi lại chỉ xảy ra trong truyện. Bấm **Trở về hiện tại** để lấy lại tiến độ cũ.
-- Mốc chỉ có khi đã chơi qua cảnh đó bằng bản mod có lưu mốc. Chưa có thì lùi về mốc sớm hơn rồi chơi lại tới đó.
+- Có sẵn 15 mốc, chia theo từng nàng, không cần đã lưu từ trước. Lùi về mốc của nàng nào thì chỉ truyện của nàng ấy lùi lại, truyện của các nàng khác giữ nguyên.
+- Mốc nào bạn chưa chơi qua bằng bản mod có lưu mốc thì được dựng sẵn: Duyên và các lựa chọn trước cảnh đó theo một lối đi thường gặp, có thể khác lần bạn đã chơi.
 
 ---
 
