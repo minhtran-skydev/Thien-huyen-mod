@@ -6,7 +6,7 @@
 
 | Mod | Phiên bản | Ngày phát hành | Bản game khi phát triển | Phân loại |
 | :--- | :---: | :---: | :---: | :---: |
-| [Đa Duyên Đạo Lữ](./%C4%90a%20duy%C3%AAn%20%C4%91%E1%BA%A1o%20l%E1%BB%AF/Chi%20ti%E1%BA%BFt%20mod.md) | **1.5.3** — V1 | 29/12/2026 | 0.3.6a | 🔞 NSFW / 18+ |
+| [Đa Duyên Đạo Lữ](./%C4%90a%20duy%C3%AAn%20%C4%91%E1%BA%A1o%20l%E1%BB%AF/Chi%20ti%E1%BA%BFt%20mod.md) | **1.5.4** — V1 | 30/12/2026 | 0.3.6e | 🔞 NSFW / 18+ |
 | [Vạn Bảo Các](./V%E1%BA%A1n%20b%E1%BA%A3o%20c%C3%A1c/Chi%20ti%E1%BA%BFt%20mod.md) | **3.6.0** | 27/12/2026 | 0.3.5 | Kinh thương / quản lý |
 | [Thiên Cơ Phù](./Thi%C3%AAn%20c%C6%A1/Chi%20ti%E1%BA%BFt%20mod.md) | **1.2.3** | 12/12/2026 | Chưa xác nhận | Đổi luật đột phá |
 | [Động Phủ Quản Gia](./Linh%20%C4%91i%E1%BB%81n%20qu%E1%BA%A3n%20gia/Chi%20ti%E1%BA%BFt%20mod.md) (tên cũ Linh Điền Quản Gia) | **1.4.3** | 24/12/2026 | 0.3.4 | Quản lý động phủ |
