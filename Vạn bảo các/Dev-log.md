@@ -9,6 +9,18 @@
 
 ---
 
+## 3.8.0 (31/12/2026)
+
+Cảm ơn đạo hữu trên Discord đã góp ý về chủ dược.
+
+- **Chủ dược**: Các mua, bán được chủ dược mới của game, có nguồn hàng riêng vì chợ không bày.
+- **Đan sư luyện đan Cực phẩm**: để chủ dược ở kho tổng rồi giao luyện đan đột phá. Chọn cách dùng ở tab Xưởng → Thiết lập.
+- **Ký gửi mua có hạn chờ**: chợ không có hàng mãi thì người của Các tìm riêng, chậm nhất 2 / 3 / 5 / 8 / 12 / 25 / 50 năm theo phẩm, món không chợ nào bán thì gấp đôi. Giá 1,2 lần giá gốc cộng phí 5%. Tích trữ nguyên liệu cho xưởng cũng có hạn này.
+- **Nói rõ vì sao chưa có hàng** ở từng dòng đặt, kèm nút nâng giá trần. Dòng đã đặt từ bản cũ vẫn chạy, hạn đếm từ lần kết toán đầu tiên.
+- Dị hỏa và đồ riêng của sự kiện không đặt mua được nữa vì Các không tìm được.
+- **Người quen chốn cũ** hiện thành dòng riêng ở Trước mắt.
+- Sửa lỗi: đồ ngự linh đặt mua mà không gom ở chợ; bế quan dài thì chợ chỉ được dò vài lần; chủ dược cất trong kho của Các mà tự luyện thì không bị trừ.
+
 ## 3.7.0 (30/12/2026)
 
 Cảm ơn góp ý của các đạo hữu trên Discord về Chưởng quỹ.

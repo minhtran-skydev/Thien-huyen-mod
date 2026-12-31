@@ -7,7 +7,7 @@
 | Mod | Phiên bản | Ngày phát hành | Bản game khi phát triển | Phân loại |
 | :--- | :---: | :---: | :---: | :---: |
 | [Đa Duyên Đạo Lữ](./%C4%90a%20duy%C3%AAn%20%C4%91%E1%BA%A1o%20l%E1%BB%AF/Chi%20ti%E1%BA%BFt%20mod.md) | **1.5.5** — V1 | 30/12/2026 | 0.3.6f | 🔞 NSFW / 18+ |
-| [Vạn Bảo Các](./V%E1%BA%A1n%20b%E1%BA%A3o%20c%C3%A1c/Chi%20ti%E1%BA%BFt%20mod.md) | **3.7.0** | 30/12/2026 | 0.3.6e | Kinh thương / quản lý |
+| [Vạn Bảo Các](./V%E1%BA%A1n%20b%E1%BA%A3o%20c%C3%A1c/Chi%20ti%E1%BA%BFt%20mod.md) | **3.8.0** | 31/12/2026 | 0.3.7a | Kinh thương / quản lý |
 | [Thiên Cơ Phù](./Thi%C3%AAn%20c%C6%A1/Chi%20ti%E1%BA%BFt%20mod.md) | **1.2.3** | 12/12/2026 | Chưa xác nhận | Đổi luật đột phá |
 | [Động Phủ Quản Gia](./Linh%20%C4%91i%E1%BB%81n%20qu%E1%BA%A3n%20gia/Chi%20ti%E1%BA%BFt%20mod.md) (tên cũ Linh Điền Quản Gia) | **1.4.3** | 24/12/2026 | 0.3.4 | Quản lý động phủ |
 | [Song Tu Vô Hạn](./Song%20tu%20v%C3%B4%20h%E1%BA%A1n/Chi%20ti%E1%BA%BFt%20mod.md) | **1.0.0** | 21/12/2026 | 0.3.4 | Đổi luật song tu |
@@ -42,11 +42,11 @@ Bản mở rộng hệ thống nhân duyên với bốn tuyến truyện độc 
 
 ### 🏮 Vạn Bảo Các
 
-Xây dựng thương hội từ tiệm nhỏ đến nhiều chi nhánh; tự động mua bán, đấu giá, cầm đồ, xưởng chế tác ra món đủ hạng Hạ / Trung / Thượng, nhân sự, biến cố, người quen và di sản xuyên kiếp. Chưởng quỹ tự điều phối hàng và lo việc nhỏ, Hộ viện giữ tiệm, Tiêu đầu đòi lại hàng bị cướp. Màn luyện chế của game dùng được nguyên liệu trong kho của Các. Chiêu bài 寶 đánh dấu tiệm trên bản đồ.
+Xây dựng thương hội từ tiệm nhỏ đến nhiều chi nhánh; tự động mua bán, đấu giá, cầm đồ, xưởng chế tác ra món đủ hạng Hạ / Trung / Thượng, nhân sự, biến cố, người quen và di sản xuyên kiếp. Chưởng quỹ tự điều phối hàng và lo việc nhỏ, Hộ viện giữ tiệm, Tiêu đầu đòi lại hàng bị cướp. Màn luyện chế của game dùng được nguyên liệu trong kho của Các. Ký gửi mua có hạn chờ nên món hiếm cũng có ngày về; mua, bán được chủ dược và cho đan sư luyện đan Cực phẩm. Chiêu bài 寶 đánh dấu tiệm trên bản đồ.
 
 - [Thông tin chi tiết](./V%E1%BA%A1n%20b%E1%BA%A3o%20c%C3%A1c/Chi%20ti%E1%BA%BFt%20mod.md)
 - [Dev-log: các bản cập nhật](./V%E1%BA%A1n%20b%E1%BA%A3o%20c%C3%A1c/Dev-log.md)
-- [Tải ZIP 3.7.0](./V%E1%BA%A1n%20b%E1%BA%A3o%20c%C3%A1c/van_bao_cac.zip)
+- [Tải ZIP 3.8.0](./V%E1%BA%A1n%20b%E1%BA%A3o%20c%C3%A1c/van_bao_cac.zip)
 
 ### ☯️ Thiên Cơ Phù
 

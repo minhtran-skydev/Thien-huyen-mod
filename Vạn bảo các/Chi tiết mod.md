@@ -1,22 +1,22 @@
-# 🏮 VẠN BẢO CÁC 3.7.0
+# 🏮 VẠN BẢO CÁC 3.8.0
 
 > Từ một tiệm nhỏ nơi thôn dã đến thương hội lưu danh vạn cổ.
 
 | Thông tin | Chi tiết |
 | --- | --- |
 | Game | Vạn Kiếp Tu Tiên |
-| Phiên bản mod | **3.7.0** |
-| Ngày phát hành tại repository | 30/12/2026 |
-| Phiên bản game đối chiếu | 0.3.6e |
+| Phiên bản mod | **3.8.0** |
+| Ngày phát hành tại repository | 31/12/2026 |
+| Phiên bản game đối chiếu | 0.3.7a |
 | Mod API | 1 |
 | Tác giả | Thiên Huyên |
-| Dung lượng ZIP | 7,613,752 byte |
+| Dung lượng ZIP | 7,619,481 byte |
 | Phân loại | Kinh thương / quản lý |
 
 > [!NOTE]
-> Bản 3.7.0 đã chạy thử trên bản web của game 0.3.6e, ở cỡ màn máy tính và điện thoại. Chưa thử trên điện thoại thật.
+> Bản 3.8.0 đã chạy thử trên bản web của game 0.3.7a, ở cỡ màn máy tính và điện thoại. Chưa thử trên điện thoại thật.
 
-**[📥 Tải mod 3.7.0](./van_bao_cac.zip)** · **[📜 Dev-log](./Dev-log.md)** · **[← Về danh sách mod](../README.md)**
+**[📥 Tải mod 3.8.0](./van_bao_cac.zip)** · **[📜 Dev-log](./Dev-log.md)** · **[← Về danh sách mod](../README.md)**
 
 > [!TIP]
 > **Cài bằng link (nên dùng):** trong game vào **Cấu hình → Mods → Cài mod**, dán link dưới vào ô "Dán link tới .zip / .js" rồi bấm **Cài**. Mod cài bằng link có nút **"Kiểm bản mới"** (mở mod trong danh sách Mods): có bản mới thì hiện nút **"Lên bản …"**, bấm là cập nhật, giữ nguyên tùy chọn.
@@ -61,6 +61,10 @@ Mỗi kiếp có hỗ trợ 90% phí mở tiệm đầu tiên, và phí nấc đ
 - **Thu mua:** khách tới bán vật phẩm với mức giá thu 40–70%; tiệm xét vốn và khả năng bán có lời. Uy danh cao mở nguồn hàng phẩm cấp cao hơn. Đồ thu mua vào kho có thể xem hoặc lấy.
 - **Buôn đặc sản:** tùy chọn mua rẻ ở chợ nơi có tiệm và vận chuyển tới chi nhánh xa để bán. Có rủi ro cướp hàng; có thể thuê hộ vệ, để Tiêu đầu đòi lại hoặc tự truy đuổi khi tới nơi.
 - **Ký gửi mua:** đặt nhu cầu, giá trần và tích lũy hàng dài hạn thay vì bán. Người chơi chọn kho nhận hàng.
+  - Chợ không có hàng mãi thì người của Các tìm riêng, giá 1,2 lần giá gốc cộng phí 5%. Chậm nhất: Phàm 2 năm, Hoàng 3, Huyền 5, Địa 8, Thiên 12, Tiên 25, Thần 50. Món không chợ nào bán thì gấp đôi.
+  - Giá trần thấp hơn mức đó, hoặc quỹ thiếu, thì Các không mua. Từng dòng đặt ghi rõ vì sao năm qua chưa có hàng và có nút nâng giá trần.
+  - Đồ Tiên / Thần vẫn cần đủ uy danh. Dị hỏa và đồ riêng của sự kiện thì không đặt được.
+- **Chủ dược:** mua, bán như món thường, giá gốc bằng 5 lần đan đột phá cùng cửa. Không chợ nào bày nên hàng do người đem tới, mỗi năm một ít; bật **Chỉ hiện chủ dược** ở tab Ký gửi mua để tìm nhanh. Chỉ đặt được vị của cửa kế tiếp trở xuống.
 - **Treo giá:** tu sĩ có thể mang đến món Tiên/Thần và đồ ngự linh được đặt mua. Đồ ngự linh phẩm thấp có thể được mang tới theo lô, giúp gom các món khó tìm.
 
 Tiền thuê và sửa tiệm bị giới hạn theo doanh thu năm; không bán thì không phát sinh các khoản thuê/sửa theo cơ chế này. Tuy vậy, buôn đặc sản, nhân sự, nâng cấp, cầm đồ, biến cố và các khoản đầu tư khác vẫn có chi phí hoặc rủi ro. Không nên hiểu là mọi hoạt động đều bảo đảm sinh lời.
@@ -124,6 +128,12 @@ Mẻ thành cho ra món hạng Hạ, Trung hoặc Thượng. Món càng thấp h
 | 6 phẩm | 2% | 46% | 52% |
 
 Thợ có dòng **Thượng thủ** ra Thượng nhiều hơn nữa. Hộp **Giao việc** ghi sẵn tỉ lệ hạng của từng phương. Mức giữ kho tính chung cả ba hạng. Món game không chia hạng thì chỉ có thành hoặc hỏng.
+
+### Luyện đan Cực phẩm bằng chủ dược
+
+- Để chủ dược ở **kho tổng** (không phải Bảo khố), giao đan sư luyện đan đột phá chính. Mẻ thành ra 1 / 2 / 3 viên Cực phẩm theo hạng Hạ / Trung / Thượng, cất vào kho tổng. Mẻ hỏng không mất chủ dược.
+- Tab **Xưởng → Thiết lập** chọn: đợi đủ ba vị mới dùng (mặc định), có vị nào dùng vị đó, hoặc không dùng. Vị còn non / đã nứt vẫn dùng được.
+- Chủ dược và đan Cực phẩm không bị Chưởng quỹ, đơn hàng hay biến cố tự lấy đi.
 
 ### Tự luyện chế bằng nguyên liệu của Các
 
