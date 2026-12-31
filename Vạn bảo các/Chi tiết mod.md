@@ -6,11 +6,11 @@
 | --- | --- |
 | Game | Vạn Kiếp Tu Tiên |
 | Phiên bản mod | **3.8.0** |
-| Ngày phát hành tại repository | 31/12/2026 |
+| Ngày phát hành tại repository | 01/01/2027 |
 | Phiên bản game đối chiếu | 0.3.7a |
 | Mod API | 1 |
 | Tác giả | Thiên Huyên |
-| Dung lượng ZIP | 7,619,481 byte |
+| Dung lượng ZIP | 7,623,717 byte |
 | Phân loại | Kinh thương / quản lý |
 
 > [!NOTE]
@@ -63,8 +63,10 @@ Mỗi kiếp có hỗ trợ 90% phí mở tiệm đầu tiên, và phí nấc đ
 - **Ký gửi mua:** đặt nhu cầu, giá trần và tích lũy hàng dài hạn thay vì bán. Người chơi chọn kho nhận hàng.
   - Chợ không có hàng mãi thì người của Các tìm riêng, giá 1,2 lần giá gốc cộng phí 5%. Chậm nhất: Phàm 2 năm, Hoàng 3, Huyền 5, Địa 8, Thiên 12, Tiên 25, Thần 50. Món không chợ nào bán thì gấp đôi.
   - Giá trần thấp hơn mức đó, hoặc quỹ thiếu, thì Các không mua. Từng dòng đặt ghi rõ vì sao năm qua chưa có hàng và có nút nâng giá trần.
+  - **Ưu tiên** một dòng thì Các mua dòng đó trước và để dành quỹ cho lô kế tiếp của nó. Dòng khác, tích trữ xưởng, thu mua, buôn đặc sản và cho vay cầm đồ không dùng phần này. Đặt ưu tiên món đắt thì các việc đó có thể chậm lại.
+  - Hộp **Bế quan** của game báo trước dòng nào chưa chắc có hàng (giá trần thấp, quỹ thiếu, chưa đủ uy danh hoặc cảnh giới), kèm nút nâng giá trần. Quỹ chỉ tính phần đang có, chưa tính tiền bán hàng sắp tới. Tắt được trong tùy chọn mod.
   - Đồ Tiên / Thần vẫn cần đủ uy danh. Dị hỏa và đồ riêng của sự kiện thì không đặt được.
-- **Chủ dược:** mua, bán như món thường, giá gốc bằng 5 lần đan đột phá cùng cửa. Không chợ nào bày nên hàng do người đem tới, mỗi năm một ít; bật **Chỉ hiện chủ dược** ở tab Ký gửi mua để tìm nhanh. Chỉ đặt được vị của cửa kế tiếp trở xuống.
+- **Chủ dược:** mua, bán như món thường, giá gốc bằng 5 lần đan đột phá cùng cửa. Không chợ nào bày nên hàng do người đem tới, mỗi năm một ít; bật **Chỉ hiện chủ dược** ở tab Ký gửi mua để tìm nhanh. Chỉ đặt được vị của cửa kế tiếp trở xuống. Nút **Gom đủ bộ** đặt một lần các vị còn thiếu của một cửa, hàng về kho tổng.
 - **Treo giá:** tu sĩ có thể mang đến món Tiên/Thần và đồ ngự linh được đặt mua. Đồ ngự linh phẩm thấp có thể được mang tới theo lô, giúp gom các món khó tìm.
 
 Tiền thuê và sửa tiệm bị giới hạn theo doanh thu năm; không bán thì không phát sinh các khoản thuê/sửa theo cơ chế này. Tuy vậy, buôn đặc sản, nhân sự, nâng cấp, cầm đồ, biến cố và các khoản đầu tư khác vẫn có chi phí hoặc rủi ro. Không nên hiểu là mọi hoạt động đều bảo đảm sinh lời.
