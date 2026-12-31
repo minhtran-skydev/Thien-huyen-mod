@@ -1,4 +1,4 @@
-# 🌸 ĐA DUYÊN ĐẠO LỮ 1.5.8
+# 🌸 ĐA DUYÊN ĐẠO LỮ 1.5.9
 
 > ⚠️ **NSFW / 18+:** Mod có chứa nội dung và hình ảnh dành cho người trưởng thành (18+). Vui lòng cân nhắc trước khi trải nghiệm.
 
@@ -10,16 +10,16 @@ Sau một thời gian phát triển và làm lại nội dung, Đa Duyên Đạo
 | --- | --- |
 | Game | Vạn Kiếp Tu Tiên |
 | Tên mod | Đa Duyên Đạo Lữ |
-| Phiên bản mod | **1.5.8** |
+| Phiên bản mod | **1.5.9** |
 | Phiên bản game đối chiếu khi phát triển | **0.3.7a** |
 | Mod API | 1 |
 | Tác giả | Thiên Huyên |
 | Dung lượng | Khoảng 63,5 MB |
 | Nhãn nội dung | NSFW / 18+ |
 
-> Bản 1.5.8 đã chạy thử trên game web 0.3.7a (bundle `index-ObDbc0kF.js`). Game có thể tự cập nhật; khả năng tương thích với các phiên bản khác cần được kiểm tra lại.
+> Bản 1.5.9 đã chạy thử trên game web 0.3.7a (bundle `index-ObDbc0kF.js`). Game có thể tự cập nhật; khả năng tương thích với các phiên bản khác cần được kiểm tra lại.
 
-**[📥 Tải mod 1.5.8](./da_duyen_dao_lu.zip)** · **[📜 Dev-log](./Dev-log.md)** · **[← Về danh sách mod](../README.md)**
+**[📥 Tải mod 1.5.9](./da_duyen_dao_lu.zip)** · **[📜 Dev-log](./Dev-log.md)** · **[← Về danh sách mod](../README.md)**
 
 > [!TIP]
 > **Cài bằng link (nên dùng):** trong game vào **Cấu hình → Mods → Cài mod**, dán link dưới vào ô "Dán link tới .zip / .js" rồi bấm **Cài**. Mod cài bằng link có nút **"Kiểm bản mới"** (mở mod trong danh sách Mods): có bản mới thì hiện nút **"Lên bản …"**, bấm là cập nhật, giữ nguyên tùy chọn.

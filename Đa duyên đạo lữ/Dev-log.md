@@ -9,6 +9,12 @@
 
 ---
 
+## 1.5.9 (01/01/2027)
+
+- **Hệ tu của bốn nàng đúng theo truyện.** Trước đây game tự bốc ngẫu nhiên, nên có người thấy Mặc Diễm là Phù tu, Kỷ Hoan Hoan dắt cả đàn ngự thú, Thanh Hoà đi luyện thi. Giờ: Thanh Hoà **Đan tu** (game chưa có Y tu), Kỷ Hoan Hoan **Phù tu**, Phượng Tuyết Ly **Băng tu**, Mặc Diễm **Ma tu**. Chiêu và đồ nàng mang vào trận theo đúng hệ tu đó.
+- **Bản lưu đang chơi tự sửa**, chỉ cần đi tới một nơi hoặc để thời gian trôi. Đồ và linh thú bạn đã tặng hay truyền dạy vẫn còn; đồ và linh thú nàng tự có theo hệ tu cũ thì được thay.
+- Nàng còn là phàm nhân thì chưa có hệ tu, lên Luyện Khí mới hiện.
+
 ## 1.5.8 (01/01/2027)
 
 - **Nhắc rõ các bước hàn gắn rạn nứt.** Xem xong "Chuyện chưa nói hết", đầu **Duyên Sự Lục** sẽ có khối **Rạn nứt**: đang ở bước mấy trên 3, còn chờ bao nhiêu ngày, thiếu Duyên hay hảo cảm của ai, tới đâu để gặp.
