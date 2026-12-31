@@ -1,4 +1,4 @@
-# 🌸 ĐA DUYÊN ĐẠO LỮ 1.5.5
+# 🌸 ĐA DUYÊN ĐẠO LỮ 1.5.8
 
 > ⚠️ **NSFW / 18+:** Mod có chứa nội dung và hình ảnh dành cho người trưởng thành (18+). Vui lòng cân nhắc trước khi trải nghiệm.
 
@@ -10,16 +10,16 @@ Sau một thời gian phát triển và làm lại nội dung, Đa Duyên Đạo
 | --- | --- |
 | Game | Vạn Kiếp Tu Tiên |
 | Tên mod | Đa Duyên Đạo Lữ |
-| Phiên bản mod | **1.5.5** |
-| Phiên bản game đối chiếu khi phát triển | **0.3.6e** |
+| Phiên bản mod | **1.5.8** |
+| Phiên bản game đối chiếu khi phát triển | **0.3.7a** |
 | Mod API | 1 |
 | Tác giả | Thiên Huyên |
 | Dung lượng | Khoảng 63,5 MB |
 | Nhãn nội dung | NSFW / 18+ |
 
-> Bản 1.5.5 đã chạy thử trên game web 0.3.6f (bundle `index-CGVqG59T.js`). Game có thể tự cập nhật; khả năng tương thích với các phiên bản khác cần được kiểm tra lại.
+> Bản 1.5.8 đã chạy thử trên game web 0.3.7a (bundle `index-ObDbc0kF.js`). Game có thể tự cập nhật; khả năng tương thích với các phiên bản khác cần được kiểm tra lại.
 
-**[📥 Tải mod 1.5.5](./da_duyen_dao_lu.zip)** · **[📜 Dev-log](./Dev-log.md)** · **[← Về danh sách mod](../README.md)**
+**[📥 Tải mod 1.5.8](./da_duyen_dao_lu.zip)** · **[📜 Dev-log](./Dev-log.md)** · **[← Về danh sách mod](../README.md)**
 
 > [!TIP]
 > **Cài bằng link (nên dùng):** trong game vào **Cấu hình → Mods → Cài mod**, dán link dưới vào ô "Dán link tới .zip / .js" rồi bấm **Cài**. Mod cài bằng link có nút **"Kiểm bản mới"** (mở mod trong danh sách Mods): có bản mới thì hiện nút **"Lên bản …"**, bấm là cập nhật, giữ nguyên tùy chọn.
@@ -136,7 +136,7 @@ Nếu Hoà Hợp không đủ, một mối nhân duyên có thể rạn nứt. N
 
 Những lựa chọn trong giai đoạn này có thể quyết định một người sẽ ở lại hay rời đi.
 
-**Cách hàn gắn:** tới nơi nàng đang rạn nứt với ngươi ở, xem mục **Trước mắt**. Có ba cảnh nối nhau: "Chuyện chưa nói hết", "Ngồi lại cùng nhau", "Một lời hứa".
+**Cách hàn gắn:** tới nơi nàng đang rạn nứt với ngươi ở, xem mục **Trước mắt**. Có ba cảnh nối nhau: "Chuyện chưa nói hết", "Ngồi lại cùng nhau", "Một lời hứa". Xem xong cảnh đầu, **Duyên Sự Lục** sẽ có khối **Rạn nứt** ghi đang ở bước mấy, còn chờ bao nhiêu ngày, thiếu điều gì và tới đâu.
 
 - Cần Duyên hai nàng đủ 100, hảo cảm từ 90.
 - Hạn là hai năm, quá hạn thì chia ly.
@@ -299,7 +299,7 @@ Việc sử dụng tính năng chống ghen không đồng nghĩa với việc c
 
 ### Lưu ý tương thích
 
-- Phiên bản game đối chiếu khi phát triển: **0.3.6e**.
+- Phiên bản game đối chiếu khi phát triển: **0.3.7a**.
 - Các phiên bản game mới có thể thay đổi API hoặc cơ chế nội bộ khiến mod cần cập nhật.
 - Nếu dùng cùng mod Vạn Kiếp · Tiên Duyên, hãy kết đạo lữ với linh thú trước rồi mới kết thêm người khác. Khi có nhiều đạo lữ, sử dụng mục tương tác đạo lữ tại nơi chốn để song tu với linh thú.
 

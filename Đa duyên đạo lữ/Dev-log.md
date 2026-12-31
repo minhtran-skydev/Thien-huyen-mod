@@ -9,6 +9,13 @@
 
 ---
 
+## 1.5.8 (01/01/2027)
+
+- **Nhắc rõ các bước hàn gắn rạn nứt.** Xem xong "Chuyện chưa nói hết", đầu **Duyên Sự Lục** sẽ có khối **Rạn nứt**: đang ở bước mấy trên 3, còn chờ bao nhiêu ngày, thiếu Duyên hay hảo cảm của ai, tới đâu để gặp.
+- Xem xong "Ngồi lại cùng nhau" thì chưa phải đã xong: còn "Một lời hứa", tới sau chừng 60 ngày (bế quan, đột phá không tính). Mod nay báo điều này ngay sau cảnh, và báo lần nữa khi đủ ngày.
+- Trả lời "Một lời hứa" mà chưa giữ được nàng thì mod nói rõ, không còn im lặng.
+- Cảnh truyện, việc khảo sát và lời từ biệt đang chờ nay là dòng riêng ở **Trước mắt**: bấm là mở thẳng, nơi đang đóng vẫn hiện (cần game từ 0.3.6). Phần này làm từ bản 1.5.6, không phát hành riêng.
+
 ## 1.5.5 (30/12/2026)
 
 - **Lùi về mốc nay có sẵn đủ 15 mốc.** Trước đây mốc chỉ có khi bạn chơi qua cảnh đó bằng bản mới, nên ai xem hết từ trước mở ra thấy trống. Giờ chỉ cần viên mãn hoặc đang ở kiếp Hậu Duyên là chọn được ngay.
