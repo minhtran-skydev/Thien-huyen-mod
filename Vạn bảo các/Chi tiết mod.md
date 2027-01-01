@@ -1,22 +1,22 @@
-# 🏮 VẠN BẢO CÁC 3.8.0
+# 🏮 VẠN BẢO CÁC 3.8.1
 
 > Từ một tiệm nhỏ nơi thôn dã đến thương hội lưu danh vạn cổ.
 
 | Thông tin | Chi tiết |
 | --- | --- |
 | Game | Vạn Kiếp Tu Tiên |
-| Phiên bản mod | **3.8.0** |
+| Phiên bản mod | **3.8.1** |
 | Ngày phát hành tại repository | 01/01/2027 |
-| Phiên bản game đối chiếu | 0.3.7a |
+| Phiên bản game đối chiếu | 0.3.7c |
 | Mod API | 1 |
 | Tác giả | Thiên Huyên |
-| Dung lượng ZIP | 7,623,717 byte |
+| Dung lượng ZIP | 7,625,372 byte |
 | Phân loại | Kinh thương / quản lý |
 
 > [!NOTE]
-> Bản 3.8.0 đã chạy thử trên bản web của game 0.3.7a, ở cỡ màn máy tính và điện thoại. Chưa thử trên điện thoại thật.
+> Bản 3.8.1 đã chạy thử trên bản web của game 0.3.7c, ở cỡ màn máy tính và điện thoại. Chưa thử trên điện thoại thật.
 
-**[📥 Tải mod 3.8.0](./van_bao_cac.zip)** · **[📜 Dev-log](./Dev-log.md)** · **[← Về danh sách mod](../README.md)**
+**[📥 Tải mod 3.8.1](./van_bao_cac.zip)** · **[📜 Dev-log](./Dev-log.md)** · **[← Về danh sách mod](../README.md)**
 
 > [!TIP]
 > **Cài bằng link (nên dùng):** trong game vào **Cấu hình → Mods → Cài mod**, dán link dưới vào ô "Dán link tới .zip / .js" rồi bấm **Cài**. Mod cài bằng link có nút **"Kiểm bản mới"** (mở mod trong danh sách Mods): có bản mới thì hiện nút **"Lên bản …"**, bấm là cập nhật, giữ nguyên tùy chọn.
@@ -166,6 +166,8 @@ Có thể chọn nhiều phương, dùng nút lên/xuống đổi thứ tự. S�
 | Tổng quản xưởng | Giảm mẻ hỏng, tăng kinh nghiệm thợ |
 
 Khách, thợ và người giữ chức là NPC của game. Có cơ chế huấn luyện người nhà, linh vật, ưu khuyết điểm, tiền lương, nghỉ việc, bị lôi kéo hoặc qua đời. Không nên giao quyền quản lý cho người có hiềm khích hoặc tâm địa hiểm mà không theo dõi.
+
+Ai đang giữ chức thì được **ghim trong Nhân mạch**, để game không xóa người đó khi kiếp quá đông người. Thôi chức thì mod tự bỏ ghim. Người bạn tự ghim thì mod không đụng tới. Nếu bạn bỏ ghim người đang giữ chức, mod không ghim lại và game có thể xóa người đó.
 
 ### Chưởng quỹ tự lo tiệm
 

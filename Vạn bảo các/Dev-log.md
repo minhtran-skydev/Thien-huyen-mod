@@ -9,6 +9,16 @@
 
 ---
 
+## 3.8.1 (01/01/2027)
+
+Cảm ơn đạo hữu trên Discord đã báo lỗi.
+
+- **Sửa lỗi tab Cơ nghiệp → Các tiệm báo "Mod lỗi: Mod"**: xảy ra khi Chưởng quỹ không còn trong bản lưu. Kiếp có hơn 600 người còn sống thì game xóa bớt người quen nhạt, kể cả người đang làm cho Các.
+- **Sửa lỗi tiệm ngừng kết toán năm**: cũng do nguyên nhân trên, gặp khi đúng lúc đó đối thủ đang hạ giá hoặc tung tin. Lên bản mới là tiệm tự kết toán bù.
+- **Người giữ chức được ghim trong Nhân mạch** để game không xóa nữa. Thôi chức thì tự bỏ ghim, người bạn tự ghim thì giữ nguyên.
+- Chưởng quỹ đã mất khỏi bản lưu thì chức để trống, giao người khác được ngay.
+- Hết cảnh báo vàng ở màn Mods trên game 0.3.7c.
+
 ## 3.8.0 (31/12/2026, bổ sung 01/01/2027)
 
 > Ai đã lên 3.8.0 ngày 31/12 thì bấm **Kiểm bản mới** lần nữa để nhận phần bổ sung, số bản vẫn là 3.8.0.
