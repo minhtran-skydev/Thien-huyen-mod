@@ -9,6 +9,14 @@
 
 ---
 
+## 1.6.0 (01/01/2027)
+
+- **Tỏ lòng và kết đạo lữ được với sư phụ, đồ đệ.** Bấm nút "Tỏ lòng" / "Ngỏ ý" ở thẻ người, hoặc nút Tỏ tình / Kết đạo lữ của mod ở **Nhân mạch**. Tỏ lòng thì vẫn là sư đồ; kết đạo lữ xong mới bỏ danh phận cũ, sau đó bái sư phụ khác được.
+- **Đang có tình ý với người khác vẫn bấm "Tỏ lòng" của game được.** Trước đây nút bị mờ, phải dùng nút Tỏ tình của mod.
+- Vẫn không được: người dưới 18 tuổi, người nhà, giới luật tông môn cấm, sư phụ / đồ đệ đã có đạo lữ khác. Bốn nàng của mod vẫn đi theo truyện riêng.
+- Nút Tỏ tình của mod với người dưới 18 tuổi giờ báo rõ là không được. Trước đây mod báo nhận lời mà không có tình ý.
+- Đã chạy thử trên game 0.3.7c. Cảnh báo vàng "Bản game mới đã sửa core/character/nhan_mach · chuyenCua" ở màn Mods không làm hỏng mod, lên bản này là hết.
+
 ## 1.5.9 (01/01/2027)
 
 - **Hệ tu của bốn nàng đúng theo truyện.** Trước đây game tự bốc ngẫu nhiên, nên có người thấy Mặc Diễm là Phù tu, Kỷ Hoan Hoan dắt cả đàn ngự thú, Thanh Hoà đi luyện thi. Giờ: Thanh Hoà **Đan tu** (game chưa có Y tu), Kỷ Hoan Hoan **Phù tu**, Phượng Tuyết Ly **Băng tu**, Mặc Diễm **Ma tu**. Chiêu và đồ nàng mang vào trận theo đúng hệ tu đó.

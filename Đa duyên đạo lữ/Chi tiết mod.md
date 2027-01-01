@@ -1,4 +1,4 @@
-# 🌸 ĐA DUYÊN ĐẠO LỮ 1.5.9
+# 🌸 ĐA DUYÊN ĐẠO LỮ 1.6.0
 
 > ⚠️ **NSFW / 18+:** Mod có chứa nội dung và hình ảnh dành cho người trưởng thành (18+). Vui lòng cân nhắc trước khi trải nghiệm.
 
@@ -10,16 +10,16 @@ Sau một thời gian phát triển và làm lại nội dung, Đa Duyên Đạo
 | --- | --- |
 | Game | Vạn Kiếp Tu Tiên |
 | Tên mod | Đa Duyên Đạo Lữ |
-| Phiên bản mod | **1.5.9** |
-| Phiên bản game đối chiếu khi phát triển | **0.3.7a** |
+| Phiên bản mod | **1.6.0** |
+| Phiên bản game đối chiếu khi phát triển | **0.3.7c** |
 | Mod API | 1 |
 | Tác giả | Thiên Huyên |
 | Dung lượng | Khoảng 63,5 MB |
 | Nhãn nội dung | NSFW / 18+ |
 
-> Bản 1.5.9 đã chạy thử trên game web 0.3.7a (bundle `index-ObDbc0kF.js`). Game có thể tự cập nhật; khả năng tương thích với các phiên bản khác cần được kiểm tra lại.
+> Bản 1.6.0 đã chạy thử trên game web 0.3.7c (bundle `index-BzMJO9rU.js`). Game có thể tự cập nhật; khả năng tương thích với các phiên bản khác cần được kiểm tra lại.
 
-**[📥 Tải mod 1.5.9](./da_duyen_dao_lu.zip)** · **[📜 Dev-log](./Dev-log.md)** · **[← Về danh sách mod](../README.md)**
+**[📥 Tải mod 1.6.0](./da_duyen_dao_lu.zip)** · **[📜 Dev-log](./Dev-log.md)** · **[← Về danh sách mod](../README.md)**
 
 > [!TIP]
 > **Cài bằng link (nên dùng):** trong game vào **Cấu hình → Mods → Cài mod**, dán link dưới vào ô "Dán link tới .zip / .js" rồi bấm **Cài**. Mod cài bằng link có nút **"Kiểm bản mới"** (mở mod trong danh sách Mods): có bản mới thì hiện nút **"Lên bản …"**, bấm là cập nhật, giữ nguyên tùy chọn.
@@ -227,7 +227,7 @@ Tiếp tục duy trì và mở rộng những tính năng của các phiên bả
 ### Đa Duyên
 
 - Không giới hạn một đạo lữ.
-- Tỏ tình và kết duyên với NPC thông thường khi đủ điều kiện.
+- Tỏ tình và kết duyên với NPC thông thường khi đủ điều kiện, kể cả **sư phụ** và **đồ đệ**. Kết xong thì danh phận sư đồ cũ tự bỏ, bái sư phụ khác được.
 - Hoá giải tình oán với đạo lữ từng rời đi vì ghen.
 - Hạn chế việc đạo lữ cũ tự động bỏ đi khi kết thêm người mới theo cơ chế ghen mặc định của game.
 - Mỗi đạo lữ có mục tương tác riêng.
