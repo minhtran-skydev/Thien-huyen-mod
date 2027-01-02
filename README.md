@@ -214,4 +214,4 @@ Nếu thấy các mod hữu ích, đạo hữu có thể quét mã QR bên dư�
 
 Mọi ủng hộ đều tùy tâm. Đa tạ các đạo hữu!
 
-<img src="https://pub-77a053fe84d64584924b3f5407564bb9.r2.dev/ung-ho-2a4c73f2.png" alt="Mã QR Techcombank ủng hộ chủ mod Thiên Huyên" width="360">
+<img src="https://pub-77a053fe84d64584924b3f5407564bb9.r2.dev/qr-23c20d5d.png" alt="Mã QR Techcombank ủng hộ chủ mod Thiên Huyên" width="360">
