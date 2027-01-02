@@ -205,3 +205,13 @@ Không đăng công khai dữ liệu cá nhân hoặc hình ảnh nhạy cảm. 
 Cảm ơn các đạo hữu đã quan tâm và ủng hộ các dự án của Thiên Huyên. ❤️
 
 **— Thiên Huyên**
+
+---
+
+## ❤️ Tiếp thêm linh thạch cho chủ mod
+
+Nếu thấy các mod hữu ích, đạo hữu có thể quét mã QR bên dưới để ủng hộ mình mua thêm token AI. Mình sẽ dùng số token này để sửa lỗi và phát triển tính năng mới cho các mod.
+
+Mọi ủng hộ đều tùy tâm. Đa tạ các đạo hữu!
+
+<img src="https://pub-77a053fe84d64584924b3f5407564bb9.r2.dev/ung-ho-2a4c73f2.png" alt="Mã QR Techcombank ủng hộ chủ mod Thiên Huyên" width="360">
